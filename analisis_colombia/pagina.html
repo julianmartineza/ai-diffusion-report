@@ -1,0 +1,489 @@
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Colombia y la IA generativa · T2 2026</title>
+<!-- AV:CABEZA -->
+<style>
+  :root{ --col: var(--res); }
+  .lead{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;margin:6px 0 34px}
+  .pasa{background:var(--surface);border:1px solid var(--ring);border-radius:var(--r);padding:18px 22px}
+  .pasa h2{font:600 12px/1 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin:0 0 12px}
+  .pasa ul{margin:0;padding-left:18px}
+  .pasa li{margin:0 0 8px;max-width:95ch}
+  .pasa li b{color:var(--ink)}
+  .kpi .val small{font:500 15px var(--sans);color:var(--muted);margin-left:4px}
+  .hl{color:var(--res);font-weight:600}
+  .finding .switch{margin-top:2px}
+  .why summary{cursor:pointer;font-weight:600;color:var(--ink)}
+  .why p{margin:8px 0 0}
+  .chart.tall{height:560px}
+  .leyenda{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:12.5px;color:var(--ink-2);margin:2px 0 6px}
+  .leyenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+  table.t td.izq{text-align:left}
+  table.t a{color:var(--ink-2)}
+  .ctrl{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;margin:14px 0 6px}
+  .ctrl label{font:600 11px/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-right:6px}
+  .ctrl select{font:500 13.5px var(--sans);color:var(--ink);background:var(--surface-2);border:1px solid var(--ring);border-radius:8px;padding:6px 10px}
+  .resumen{font-size:14px;color:var(--ink-2);background:var(--surface-2);border-radius:10px;padding:10px 14px;margin:8px 0 4px}
+  .resumen b{color:var(--ink)}
+  .cierre{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0 0 28px}
+  .cierre .card h2{font:600 15px/1.3 var(--sans);margin:0 0 8px}
+  .cierre ul{margin:0;padding-left:18px;font-size:14.5px}
+  .cierre li{margin-bottom:6px}
+  .seccion{font:600 12px/1 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:40px 0 14px}
+  @media (max-width:860px){.cierre{grid-template-columns:1fr}.chart.tall{height:640px}}
+</style>
+</head><body>
+<div class="wrap">
+
+<header class="mast">
+  <p class="kicker">Análisis · IA generativa en Colombia · T2 2026</p>
+  <h1>Colombia es el segundo país de América Latina en uso de IA y la usa sobre todo para trabajar y estudiar</h1>
+  <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con el Anthropic Economic Index (uso de Claude en 109 de ellas) y el PIB per cápita de cada país para ver dónde está Colombia, qué tan rápido avanza y para qué usa la IA.</p>
+  <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · Anthropic · Our World in Data</span><span>Cifras en formato es-CO</span></div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<div class="lead">
+  <div class="pasa">
+    <h2>Lo que está pasando</h2>
+    <ul>
+      <li><b>1 de cada 4 colombianos de 15 a 64 años (25,9 %) usó IA generativa en el T2 2026.</b> El promedio mundial es 18,8 % y el del Sur Global, 16,2 %.</li>
+      <li><b>Es el 2.º de América Latina y el Caribe, detrás de Costa Rica (29,7 %), y le está recortando distancia:</b> la brecha bajó de 4,7 a 3,8 puntos en cuatro mediciones.</li>
+      <li><b>Usa más IA de lo que su ingreso predice:</b> por su PIB per cápita se esperaría alrededor de 23,2 %, y está en 25,9 %.</li>
+      <li><b>En Claude, el uso personal es de los más bajos del mundo:</b> 24,5 % de las conversaciones, el 7.º valor más bajo de 109 países. El resto es trabajo (45,4 %) y estudio (30,1 %). Perú, Ecuador y Bolivia muestran el mismo patrón.</li>
+      <li><b>La adopción es amplia y la intensidad de uso es la esperada:</b> Colombia usa Claude lo que su adopción general predice. Uruguay, Chile y Argentina tienen menos usuarios de IA, pero los que hay la usan con más intensidad.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- ============ H1 ============ -->
+<article class="finding card" id="h1">
+  <span class="num">HALLAZGO 1 · RANKING</span>
+  <h2>Colombia es el 2.º país de la región en uso de IA, con 25,9 % de la población en edad de trabajar</h2>
+  <p class="sub">América Latina y el Caribe, 23 países. % de personas de 15 a 64 años que usaron un producto de IA generativa en el periodo.</p>
+  <div class="switch" role="tablist"><span class="tag">Ver</span>
+    <button class="btn" data-h1="q2_26" aria-pressed="true">Uso T2 2026</button>
+    <button class="btn" data-h1="g12" aria-pressed="false">Crecimiento desde S1 2025</button>
+    <button class="btn" data-h1="gq" aria-pressed="false">Crecimiento último trimestre</button>
+  </div>
+  <div class="chart tall" id="c1"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras horizontales ordenadas:</b> el mensaje es un ranking, y comparar longitudes sobre una misma base es la lectura más precisa (Camm p.136-137; Essentials p.126). Son horizontales porque hay más de 8 países con nombres largos (Olafusi p.83). Colombia va en color y el resto en gris de contexto (Essentials p.135-136).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p id="h1-dice">25,9 % en el T2 2026, detrás de Costa Rica (29,7 %) y apenas por encima de República Dominicana (25,8 %) y Uruguay (25,7 %). En el mundo es el puesto 39 de 147 economías.</p></div>
+    <div><h3>Qué significa</h3><p>Colombia está en el grupo de cabeza de la región y por encima del promedio mundial (18,8 %), aunque todavía lejos del Norte Global (28,8 %). El 2.º puesto es frágil: tres países están a menos de 1 punto.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Las diferencias de décimas entre Colombia, Rep. Dominicana y Uruguay están dentro del margen de un modelo de estimación. La medida es "ha usado IA", no frecuencia ni profundidad de uso. Venezuela, Surinam y Guyana tienen cifras idénticas (11,3 %), probablemente una estimación común.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t1"></div></details>
+  <p class="source">Fuente: Microsoft AI Economy Institute, AI Diffusion Report T2 2026 (data/AI_Diffusion_Q22026_Update.csv). Promedio mundial y Norte Global: mismo informe, ponderados por población.</p>
+</article>
+
+<!-- ============ H2 ============ -->
+<article class="finding card" id="h2">
+  <span class="num">HALLAZGO 2 · TENDENCIA</span>
+  <h2>Colombia crece el doble de rápido que el país típico: +1,4 puntos en el último trimestre frente a +0,7 de la mediana mundial</h2>
+  <p class="sub">% de la población de 15 a 64 años que usó IA generativa, por periodo de medición.</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-h2="nivel" aria-pressed="true">Trayectoria</button>
+    <button class="btn" data-h2="brecha" aria-pressed="false">Brecha con Costa Rica</button>
+  </div>
+  <div class="chart md" id="c2"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Líneas con el tiempo en el eje X:</b> es una tendencia, y con pocas series se ve si avanzan juntas o se separan (Camm p.131-133). Las líneas no se suavizan porque solo hay cuatro mediciones. El eje arranca en 10 % para que se vean las diferencias de ritmo; el nivel está en el hallazgo 1.</p>
+    <p><b>Pestaña "Brecha":</b> cuando el mensaje es una diferencia, se grafica la diferencia y no las dos series para que el lector reste (Essentials p.128-129).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Colombia pasó de 20,4 % (S1 2025) a 25,9 % (T2 2026): +5,5 puntos, el puesto 28 de 146 en crecimiento. En el último trimestre sumó 1,4 puntos, el puesto 16. La brecha con Costa Rica bajó de 4,7 a 3,8 puntos.</p></div>
+    <div><h3>Qué significa</h3><p>Colombia no solo está arriba: avanza más rápido que la mayoría de la región. Solo El Salvador (+1,8) y Argentina (+1,5) crecieron más en el último trimestre. Al ritmo del último trimestre (+1,4 pp), alcanzaría el nivel actual de Costa Rica (29,7 %) en unos tres trimestres.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Los dos primeros periodos son semestres y los dos últimos, trimestres. Una ventana más larga capta más usuarios, así que los cambios entre periodos no son del todo comparables. La proyección es una extrapolación simple, no un pronóstico.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t2"></div></details>
+  <p class="source">Fuente: Microsoft AI Economy Institute, AI Diffusion Reports S1 2025 a T2 2026. Mediana calculada sobre 146 economías.</p>
+</article>
+
+<!-- ============ H3 ============ -->
+<article class="finding card" id="h3">
+  <span class="num">HALLAZGO 3 · CORRELACIÓN</span>
+  <h2>Por su nivel de ingreso se esperaría que el 23,2 % usara IA; en Colombia lo hace el 25,9 %</h2>
+  <p class="sub">Cada punto es un país: PIB per cápita (escala logarítmica) frente al uso de IA en el T2 2026. La línea punteada es lo que predice el ingreso.</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-h3="todos" aria-pressed="true">Todos los países</button>
+    <button class="btn" data-h3="latam" aria-pressed="false">Solo América Latina</button>
+  </div>
+  <div class="leyenda"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>América Latina y el Caribe</span><span><i style="background:var(--ctx)"></i>Resto del mundo</span><span>╌ <span id="r3"></span></span></div>
+  <div class="chart" id="c3"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Dispersión con línea de tendencia:</b> el mensaje es "el uso sube con el ingreso, y Colombia está por encima de lo esperado". La variable explicativa va en X (Camm p.128-130; Albright p.117). El PIB va en escala logarítmica porque se reparte en varios órdenes de magnitud (práctica común). Lo que importa es la distancia vertical de Colombia a la línea.</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>El ingreso explica buena parte del uso de IA (r = 0,78, 139 países). Colombia queda 2,7 puntos por encima de la línea, en el puesto 47 de 139 en "sobre-desempeño". En la región la superan Jamaica (+7,4) y Costa Rica (+5,7).</p></div>
+    <div><h3>Qué significa</h3><p>La adopción colombiana no se explica solo por riqueza. Hay algo adicional, como conectividad, población joven urbana o idioma, que la empuja. Chile, México y Brasil, con ingresos parecidos o mayores, quedan por debajo de lo esperado.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>El PIB es de 2022, en dólares internacionales de 2011 (Maddison, vía Our World in Data): sirve para comparar países, no como cifra actual. Correlación no es causalidad. La medida de Microsoft ya ajusta por penetración de internet.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t3"></div></details>
+  <p class="source">Fuentes: Microsoft AI Diffusion Report T2 2026; PIB y población 2022 de Our World in Data (owid/co2-data, basado en Maddison Project). Recta: mínimos cuadrados de uso sobre log₁₀(PIB per cápita).</p>
+</article>
+
+<!-- ============ H4 ============ -->
+<article class="finding card" id="h4">
+  <span class="num">HALLAZGO 4 · COMPOSICIÓN</span>
+  <h2>En Claude, los colombianos casi no hacen consultas personales: 75 % de su uso es trabajo o estudio</h2>
+  <p class="sub">Distribución de las conversaciones con Claude por propósito. Países de América Latina con datos y la mediana mundial (109 países).</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-h4="mezcla" aria-pressed="true">Mezcla de uso</button>
+    <button class="btn" data-h4="ingreso" aria-pressed="false">Uso personal vs ingreso</button>
+  </div>
+  <div class="leyenda" id="ley4"></div>
+  <div class="chart tall" id="c4"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras apiladas al 100 %:</b> el mensaje es la composición de cada país, con solo tres partes que suman el todo (Essentials p.126; Camm p.142 la admite con pocas partes). Están ordenadas por uso personal, que es el hallazgo. El trabajo va primero para que su base sea común.</p>
+    <p><b>Pestaña "vs ingreso":</b> dispersión, porque el uso personal sube con el ingreso (r = 0,62) y hay que ver si Colombia se aparta de eso (Camm p.128-130).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Colombia: 45,4 % trabajo, 30,1 % estudio y 24,5 % personal. La mediana mundial de uso personal es 36,2 %. Colombia es el 7.º valor más bajo de 109, y por su ingreso se esperaría 36,2 %: queda 11,7 puntos por debajo. Perú (22,0 %), Ecuador (22,7 %) y Bolivia (23,0 %) tienen el mismo patrón.</p></div>
+    <div><h3>Qué significa</h3><p>En Colombia la IA avanzada se usa como herramienta productiva y de formación, no de entretenimiento. Coincide con Microsoft, que ve el aprendizaje sobrerrepresentado en el Sur Global (+29 % aprendizaje autodirigido y +32 % tareas académicas frente a la mezcla global). Es una señal de demanda de formación y casos de uso laborales.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Es un solo producto (Claude) con una base de usuarios de nicho y temprana: no representa a todos los usuarios de IA del país. La clasificación de propósito la hace un modelo de Anthropic. No se publica el número de conversaciones por país.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t4"></div></details>
+  <p class="source">Fuente: Anthropic Economic Index, datos por país publicados en anthropic.com/economic-index (actualización del 26 de junio de 2026). Patrón del Sur Global: Microsoft AI Diffusion Report T2 2026, p. 5.</p>
+</article>
+
+<!-- ============ H5 ============ -->
+<article class="finding card" id="h5">
+  <span class="num">HALLAZGO 5 · CORRELACIÓN</span>
+  <h2>Colombia usa Claude con la intensidad que predice su adopción; Uruguay, Chile y Argentina lo usan más intensamente con menos usuarios</h2>
+  <p class="sub">Eje X: % de la población que usó IA (Microsoft). Eje Y: índice de uso de Claude por persona (1 = uso proporcional a su población en edad de trabajar; escala logarítmica).</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-h5="disp" aria-pressed="true">Adopción vs intensidad</button>
+    <button class="btn" data-h5="rank" aria-pressed="false">Índice Claude en la región</button>
+  </div>
+  <div class="leyenda"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>América Latina y el Caribe</span><span><i style="background:var(--ctx)"></i>Resto del mundo</span><span>╌ <span id="r5"></span></span></div>
+  <div class="chart" id="c5"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Dispersión con tendencia:</b> se pregunta si dos medidas van juntas y quién se aparta (Camm p.128-130). El índice va en escala logarítmica porque es una razón, y 0,5 y 2 están igual de lejos de 1 (práctica común).</p>
+    <p><b>Pestaña "Índice en la región":</b> barras ordenadas con una línea de referencia en 1 para el ranking exacto (Camm p.136-137).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Colombia tiene un índice de 1,18: usa Claude 18 % más de lo que le correspondería por población. Es el puesto 46 de 109, frente al 39 en adopción general, y queda prácticamente sobre la línea. Uruguay (1,89), Chile (1,84) y Argentina (1,48) tienen menos adopción general pero más intensidad.</p></div>
+    <div><h3>Qué significa</h3><p>La hipótesis de una adopción "amplia pero superficial" no se sostiene a nivel mundial. Dentro de la región, sin embargo, el Cono Sur saca más provecho por usuario. El margen para Colombia está en profundizar el uso, no solo en sumar usuarios.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>El índice refleja un solo proveedor, y la cuota de mercado de cada herramienta varía por país (precio, idioma, promoción local). El índice de Anthropic no cubre 37 de las 146 economías de Microsoft, entre ellas China, Rusia y Venezuela.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t5"></div></details>
+  <p class="source">Fuentes: Microsoft AI Diffusion Report T2 2026; Anthropic Economic Index (usage_per_capita_index, junio 2026). 109 países con datos en ambas fuentes. Recta: log₁₀(índice) sobre uso Microsoft.</p>
+</article>
+
+<!-- ============ H6 ============ -->
+<article class="finding card" id="h6">
+  <span class="num">HALLAZGO 6 · CONTEXTO</span>
+  <h2>Las personas van por delante de las empresas: 1 de cada 4 colombianos usa IA, pero pocas empresas la tienen integrada con estrategia</h2>
+  <p class="sub">Otros estudios recientes sobre Colombia. Cada uno mide algo distinto, con muestras y métodos propios: se leen uno por uno, no se suman ni se comparan entre sí.</p>
+  <div id="t6"></div>
+  <details class="why"><summary>Por qué una tabla y no una gráfica</summary>
+    <p>Las cifras tienen unidades, muestras y definiciones distintas. Ponerlas en barras sugeriría que son comparables. Con unidades mixtas, lo correcto es una tabla (Essentials p.125; Camm p.117).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Según la definición, la adopción empresarial va de 12,7 % (IA en procesos productivos, ILIA 2026) a 42 % (alguna adopción, AWS). Solo 18 % de las empresas tiene una estrategia integral, y 37,7 % la ha integrado, aunque 61 % la declara prioritaria.</p></div>
+    <div><h3>Qué significa</h3><p>Hay una brecha entre el uso individual, que es alto y crece rápido, y la integración en las empresas, que es baja y sin estrategia. Ese hueco es la oportunidad: llevar a procesos lo que los empleados ya hacen por su cuenta.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Estas cifras vienen de notas de prensa y resúmenes, no de los microdatos. Las encuestas a empresas suelen sesgarse hacia firmas grandes y digitalizadas. No hay una cifra reciente del DANE.</p></div>
+  </div>
+</article>
+
+<!-- ============ Explorador ============ -->
+<p class="seccion">Explorador</p>
+<article class="card finding" id="explorador">
+  <h2 style="margin-top:0">Explora los 146 países con todas las métricas</h2>
+  <p class="sub">Filtra por región, grupo de ingreso o disponibilidad de datos de Claude, elige la métrica y cómo agrupar. Colombia siempre va resaltada cuando está en la selección.</p>
+  <div id="filtros"></div>
+  <div class="ctrl">
+    <span><label for="met">Métrica</label><select id="met"></select></span>
+    <span><label for="vista">Ver</label><select id="vista">
+      <option value="pais">Países (ranking)</option>
+      <option value="region">Mediana por región</option>
+      <option value="ingreso">Mediana por grupo de ingreso</option>
+    </select></span>
+  </div>
+  <div class="resumen" id="resumen"></div>
+  <div class="chart tall" id="cx"></div>
+  <details class="data"><summary>Ver los datos de la selección</summary><div id="tx"></div></details>
+  <p class="source">Fuentes: las mismas de los hallazgos 1 a 5. Grupos de ingreso: cuartiles del PIB per cápita 2022 entre los 139 países con dato. Se excluye la Guayana Francesa (territorio francés). Venezuela, Surinam y Guyana tienen valores idénticos en todos los periodos, lo que sugiere una estimación común: tómelos con cautela.</p>
+</article>
+
+<div class="cierre">
+  <div class="card"><h2>Lo que estos datos no dicen</h2><ul>
+    <li><b>Nada por región dentro de Colombia.</b> Microsoft publica condados y estados solo para EE. UU. No sabemos si Bogotá o Medellín explican la cifra.</li>
+    <li><b>Ni frecuencia ni calidad de uso.</b> "Usó IA en el periodo" cuenta igual a quien la usa a diario y a quien la probó una vez.</li>
+    <li><b>Ni el efecto en productividad o empleo.</b> Son medidas de uso, no de impacto.</li>
+    <li><b>Claude no es toda la IA.</b> Los hallazgos 4 y 5 describen a los usuarios de un producto, con su propio sesgo de adopción.</li>
+  </ul></div>
+  <div class="card"><h2>Método</h2><ul>
+    <li>Microsoft: % de personas de 15 a 64 años que usaron un producto de IA generativa, estimado con telemetría anónima y ajustado por cuota de dispositivos, internet y población.</li>
+    <li>Anthropic: datos por país extraídos de la página pública del índice (junio 2026). Se unieron por código ISO-3 (109 países en común).</li>
+    <li>Ingreso: PIB per cápita 2022 (Maddison vía Our World in Data). Relaciones con regresión lineal sobre el logaritmo, con el r de Pearson.</li>
+    <li>Las cifras del texto se recalcularon contra los datos embebidos en esta página.</li>
+  </ul></div>
+</div>
+
+<footer class="foot">
+  <p><b>Fuentes.</b>
+  Microsoft AI Economy Institute, <i>AI Diffusion Report</i> S1 2025, S2 2025, T1 2026 y T2 2026 ·
+  Anthropic, <a href="https://www.anthropic.com/economic-index">Anthropic Economic Index</a> (junio 2026) ·
+  Our World in Data, <a href="https://github.com/owid/co2-data">owid/co2-data</a> (PIB y población, Maddison Project) ·
+  Estudios empresariales: ver la tabla del hallazgo 6.</p>
+  <p>Análisis preparado con datos públicos. Diciembre de 2026.</p>
+</footer>
+</div>
+
+<!-- AV:JS -->
+<script>
+const FILAS = /*AV:FILAS*/[];
+const v = (n) => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const N1 = new Intl.NumberFormat("es-CO",{minimumFractionDigits:1,maximumFractionDigits:1});
+const N2 = new Intl.NumberFormat("es-CO",{minimumFractionDigits:2,maximumFractionDigits:2});
+const pc = (x) => x==null ? "—" : N1.format(x) + " %";
+const pp = (x) => x==null ? "—" : (x>0?"+":"") + N1.format(x) + " pp";
+const ix = (x) => x==null ? "—" : N2.format(x);
+const usd = (x) => x==null ? "—" : "US$" + new Intl.NumberFormat("es-CO",{maximumFractionDigits:0}).format(x);
+const LAT = "América Latina y el Caribe";
+const lat = FILAS.filter(r => r.region === LAT);
+const col = FILAS.find(r => r.iso === "COL");
+const med = (a) => { const s = a.filter(x => x!=null).sort((x,y)=>x-y); if(!s.length) return null; const m = s.length/2; return s.length%2 ? s[Math.floor(m)] : (s[m-1]+s[m])/2; };
+const charts = {};
+function ch(id){ const el = document.getElementById(id); return echarts.getInstanceByDom(el) || echarts.init(el, null, {renderer:"svg"}); }
+function baseOpt(){
+  return { animationDuration:600, textStyle:{fontFamily:v("--sans"), color:v("--ink-2")},
+    tooltip:{ backgroundColor:v("--surface"), borderColor:v("--axis"), borderWidth:1, padding:[8,12], textStyle:{color:v("--ink"),fontSize:12.5}, extraCssText:"border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.12)"},
+    grid:{left:8,right:30,top:30,bottom:8,containLabel:true} };
+}
+const axV = (extra) => Object.assign({type:"value", axisLine:{show:false}, axisTick:{show:false}, axisLabel:{color:v("--muted"),fontSize:11.5}, splitLine:{lineStyle:{color:v("--grid")}}, nameTextStyle:{color:v("--muted"),fontSize:11.5}}, extra||{});
+const axC = (data, extra) => Object.assign({type:"category", data, axisLine:{lineStyle:{color:v("--axis")}}, axisTick:{show:false}, axisLabel:{color:v("--ink-2"),fontSize:12,interval:0}}, extra||{});
+function linreg(xs, ys){ const n=xs.length, mx=xs.reduce((a,b)=>a+b,0)/n, my=ys.reduce((a,b)=>a+b,0)/n; let sxy=0,sxx=0,syy=0; xs.forEach((x,i)=>{sxy+=(x-mx)*(ys[i]-my);sxx+=(x-mx)**2;syy+=(ys[i]-my)**2}); const m=sxy/sxx; return {m, c:my-m*mx, r:sxy/Math.sqrt(sxx*syy)}; }
+function tabla(cab, filas){ return `<table class="t"><thead><tr>${cab.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${filas.map(r=>`<tr>${r.map((c,i)=>`<td${i===0?' class="izq"':''}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`; }
+function tabs(attr, fn){ document.querySelectorAll(`[data-${attr}]`).forEach(b => b.onclick = () => { document.querySelectorAll(`[data-${attr}]`).forEach(x=>x.setAttribute("aria-pressed", x===b)); fn(b.dataset[attr]); }); }
+const estado = {h1:"q2_26", h2:"nivel", h3:"todos", h4:"mezcla", h5:"disp"};
+
+// ---------------- KPIs
+function kpis(){
+  const sp = [col.h1_25, col.h2_25, col.q1_26, col.q2_26];
+  document.getElementById("kpis").innerHTML = [
+    {lab:"Uso de IA, T2 2026", val:"25,9 %", d:`<b class="up">+1,4 pp</b> vs T1 2026 · mundo 18,8 %`, spark:true},
+    {lab:"Puesto mundial", val:"39 <small>de 147</small>", d:"Economías medidas por Microsoft"},
+    {lab:"Puesto en América Latina", val:"2.º <small>de 23</small>", d:"Detrás de Costa Rica (29,7 %)"},
+    {lab:"Crecimiento desde S1 2025", val:"+5,5 pp", d:`Puesto 28 de 146 · mediana mundial +3,0 pp`},
+  ].map((k,i)=>`<div class="kpi"><div class="lab">${k.lab}</div><div class="val">${k.val}</div><div class="delta">${k.d}</div>${k.spark?'<div class="spark" id="sp"></div>':''}</div>`).join("");
+  const c = ch("sp"); c.setOption({grid:{left:2,right:2,top:4,bottom:4}, xAxis:{type:"category",show:false,data:["S1 25","S2 25","T1 26","T2 26"]}, yAxis:{type:"value",show:false,min:18},
+    series:[{type:"line",data:sp,smooth:false,symbol:"circle",symbolSize:5,lineStyle:{color:v("--res"),width:2},itemStyle:{color:v("--res")}}], tooltip:{trigger:"axis",valueFormatter:pc}}, true);
+}
+
+// ---------------- H1
+const MET1 = {q2_26:{t:"Uso T2 2026", f:pc, ref:[{v:18.8,l:"Mundo 18,8 %"},{v:28.8,l:"Norte Global 28,8 %"}]},
+              g12:{t:"Crecimiento S1 2025 → T2 2026", f:pp, ref:[{v:3.0,l:"Mediana mundial +3,0 pp"}]},
+              gq:{t:"Crecimiento T1 → T2 2026", f:pp, ref:[{v:0.7,l:"Mediana mundial +0,7 pp"}]}};
+function h1(){
+  const m = estado.h1, M = MET1[m];
+  const it = lat.map(r=>({p:r.pais, v:r[m]})).sort((a,b)=>a.v-b.v);
+  const o = baseOpt(); o.grid.right = 70; o.grid.top = 36;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=M.f;
+  o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia" ? `{b|${s}}` : s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+  o.xAxis = axV({min:0, name: m==="q2_26" ? "% de la población de 15 a 64 años" : "puntos porcentuales", nameLocation:"middle", nameGap:26, axisLabel:{color:v("--muted"),formatter:(x)=>N1.format(x).replace(",0","")}});
+  o.grid.bottom = 24;
+  o.series = [{type:"bar", name:M.t, barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.p==="Colombia" ? v("--res") : v("--ctx"), borderRadius:[0,4,4,0]}})),
+    label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>M.f(p.value)},
+    markLine:{silent:true, symbol:"none", lineStyle:{color:v("--ink-2"),type:[4,4],width:1}, label:{color:v("--ink-2"),fontSize:11,position:"end",formatter:(p)=>p.data.l},
+      data: M.ref.map(r=>({xAxis:r.v, l: innerWidth<640 ? r.l.split(" ")[0] : r.l}))}}];
+  ch("c1").setOption(o, true);
+  const ord = lat.slice().sort((a,b)=>b[m]-a[m]);
+  document.getElementById("t1").innerHTML = tabla(["País","Uso T2 2026","Crec. desde S1 2025","Crec. último trimestre"], ord.map(r=>[r.pais, pc(r.q2_26), pp(r.g12), pp(r.gq)]));
+}
+
+// ---------------- H2
+const H2P = ["Colombia","Costa Rica","Chile","México","Brasil"];
+function h2(){
+  const X = ["S1 2025","S2 2025","T1 2026","T2 2026"], K=["h1_25","h2_25","q1_26","q2_26"];
+  const colores = {"Colombia":v("--res"),"Costa Rica":v("--s1"),"Chile":v("--s3"),"México":v("--s4"),"Brasil":v("--s5")};
+  const o = baseOpt();
+  if (estado.h2==="nivel"){
+    const series = H2P.map(p=>{ const r = FILAS.find(x=>x.pais===p); return {nombre:p, valores:K.map(k=>r[k])}; });
+    series.push({nombre:"Mediana mundial", valores:K.map(k=>med(FILAS.map(r=>r[k])))});
+    o.tooltip.trigger="axis"; o.tooltip.valueFormatter=pc; o.grid.right=150; o.grid.bottom=10;
+    o.xAxis = axC(X,{boundaryGap:false}); o.yAxis = axV({min:10, name:"% población 15-64", axisLabel:{color:v("--muted"),formatter:(x)=>x+" %"}});
+    o.series = series.map(s=>{ const c = colores[s.nombre] || v("--muted"); const foco = s.nombre==="Colombia";
+      return {type:"line", name:s.nombre, data:s.valores, smooth:false, symbol:"circle", symbolSize: foco?8:5, z: foco?5:2,
+        lineStyle:{color:c, width: foco?3.2:1.8, type: s.nombre==="Mediana mundial"?[5,4]:"solid"}, itemStyle:{color:c},
+        endLabel:{show:true, formatter:(p)=>`${s.nombre}  ${pc(p.value)}`, color: foco?v("--ink"):v("--ink-2"), fontWeight: foco?700:400, fontSize:12, distance:8},
+        labelLayout:{moveOverlap:"shiftY"}, emphasis:{focus:"series"}}; });
+    document.getElementById("t2").innerHTML = tabla(["", ...X], series.map(s=>[s.nombre, ...s.valores.map(pc)]));
+  } else {
+    const cr = FILAS.find(x=>x.pais==="Costa Rica");
+    const gap = K.map(k=>+(cr[k]-col[k]).toFixed(1));
+    o.tooltip.trigger="axis"; o.tooltip.valueFormatter=(x)=>N1.format(x)+" pp";
+    o.xAxis = axC(X); o.yAxis = axV({min:0, name:"pp que Costa Rica le saca a Colombia", axisLabel:{color:v("--muted"),formatter:(x)=>N1.format(x)}});
+    o.grid.top = 40;
+    o.series = [{type:"bar", data:gap, barMaxWidth:46, itemStyle:{color:v("--s1"), borderRadius:[4,4,0,0]}, label:{show:true,position:"top",color:v("--ink"),fontWeight:600,formatter:(p)=>N1.format(p.value)+" pp"}}];
+    document.getElementById("t2").innerHTML = tabla(["Periodo","Costa Rica","Colombia","Brecha"], X.map((x,i)=>[x, pc(cr[K[i]]), pc(col[K[i]]), N1.format(gap[i])+" pp"]));
+  }
+  ch("c2").setOption(o, true);
+}
+
+// ---------------- dispersión genérica
+function disp(id, pts, op){
+  // pts: [{x,y,p,grupo}] grupo: col|lat|otro
+  const o = baseOpt(); o.grid.top=20; o.grid.right=30; o.grid.bottom=30; o.grid.left=22;
+  o.tooltip.trigger="item";
+  o.tooltip.formatter = (p)=> p.seriesType==="scatter" ? `<b>${p.data.p}</b><br>${op.xn}: ${op.fx(p.data.value[0])}<br>${op.yn}: ${op.fy(p.data.value[1])}` : "";
+  o.xAxis = axV({type: op.xlog?"log":"value", logBase:10, name:op.xn, nameLocation:"middle", nameGap:30, scale:true, min:op.xmin, max:op.xmax, axisLabel:{color:v("--muted"),formatter:op.fxa||op.fx}, splitLine:{lineStyle:{color:v("--grid")}}});
+  o.yAxis = axV({type: op.ylog?"log":"value", logBase:10, name:op.yn, nameLocation:"middle", nameGap: op.ylog?44:40, nameRotate:90, scale:true, min:op.ymin, max:op.ymax, axisLabel:{color:v("--muted"),formatter:op.fya||op.fy}});
+  const tx = (x)=> op.xlog?Math.log10(x):x, ty=(y)=>op.ylog?Math.log10(y):y;
+  const fit = linreg(pts.map(q=>tx(q.x)), pts.map(q=>ty(q.y)));
+  const xs = pts.map(q=>q.x), x0 = op.xmin ?? Math.min(...xs), x1 = op.xmax ?? Math.max(...xs);
+  const yAt = (x)=>{ const yy = fit.c + fit.m*tx(x); return op.ylog? 10**yy : yy; };
+  const grupo = (g)=>({col:{c:v("--res"),s:14,z:6}, lat:{c:v("--s4"),s:9,z:4}, otro:{c:v("--ctx"),s:7,z:2}})[g];
+  const mk = (g)=>({type:"scatter", z:grupo(g).z, symbolSize:grupo(g).s, data: pts.filter(q=>q.grupo===g).map(q=>({value:[q.x,q.y], p:q.p, label: op.pos && op.pos[q.p] ? {position:op.pos[q.p]} : undefined})),
+      itemStyle:{color:grupo(g).c, opacity: g==="otro"?.75:.95, borderColor:v("--surface"), borderWidth:1},
+      label:{show: g!=="otro", position: g==="col"?(op.colPos||"top"):"right", distance: g==="col"?10:5, formatter:(p)=> (g==="col" || !op.etiquetas || op.etiquetas.includes(p.data.p)) ? p.data.p : "", color: g==="col"?v("--ink"):v("--ink-2"), fontSize: g==="col"?13:11, fontWeight: g==="col"?700:400},
+      labelLayout:{hideOverlap:true}, emphasis:{scale:1.5}});
+  o.series = [mk("otro"), mk("lat"), mk("col"),
+    {type:"line", silent:true, symbol:"none", z:3, data: (op.xlog? [x0, Math.sqrt(x0*x1), x1] : [x0, (x0+x1)/2, x1]).map(x=>[x,yAt(x)]), lineStyle:{color:v("--ink"),width:1.4,type:[6,4]}}];
+  if (op.rEl) document.getElementById(op.rEl).textContent = `Tendencia (r = ${N2.format(fit.r)})`;
+  if (op.anot){ const c = pts.find(q=>q.grupo==="col"); if(c){ const ye = yAt(c.x);
+    o.series.push({type:"line", silent:true, symbol:"none", z:5, data:[[c.x,ye],[c.x,c.y]], lineStyle:{color:v("--res"),width:2,type:[2,3]},
+      markPoint:{symbol:"circle", symbolSize:7, itemStyle:{color:v("--surface"),borderColor:v("--res"),borderWidth:2}, label:{show:true, position:op.anotPos||"left", distance:8, color:v("--ink"), fontSize:11.5, fontWeight:600, backgroundColor:v("--surface"), borderColor:v("--axis"), borderWidth:1, padding:[4,7], borderRadius:6, formatter: op.anot(ye, c.y)}, data:[{coord:[c.x,ye]}]}}); } }
+  ch(id).setOption(o, true);
+  return fit;
+}
+const g = (r)=> r.iso==="COL" ? "col" : (r.region===LAT ? "lat" : "otro");
+
+// ---------------- H3
+function h3(){
+  const base = FILAS.filter(r=>r.gdp_pc!=null);
+  const todos = estado.h3==="todos";
+  const pts = (todos ? base : base.filter(r=>r.region===LAT)).map(r=>({x:r.gdp_pc, y:r.q2_26, p:r.pais, grupo:g(r)}));
+  // la recta siempre se estima con todos los países (lo que "predice el ingreso" a nivel mundial)
+  const fitAll = linreg(base.map(r=>Math.log10(r.gdp_pc)), base.map(r=>r.q2_26));
+  const f = disp("c3", pts, {xlog:true, xn:"PIB per cápita 2022 (US$ PPA de 2011, escala log)", yn:"% que usó IA, T2 2026", fx:usd, fxa:(x)=> x>=1000? "US$"+Math.round(x/1000)+" mil" : "US$"+x, fy:pc, fya:(y)=>y+" %",
+    xmin: todos?500:1000, xmax: todos?150000:30000, ymin:0, ymax: todos?80:35, rEl:"r3",
+    etiquetas: todos ? ["Jamaica","Costa Rica","Chile","México","Brasil","Paraguay","Haití","Cuba"] : null,
+    anot:(ye,y)=>`Esperado ${pc(ye)} · real ${pc(y)}`, anotPos:"right"});
+  if (!todos){ // reemplazar la recta por la mundial para no cambiar la referencia
+    const o = ch("c3").getOption(); const ln = o.series[3];
+    ln.data = [1000, Math.sqrt(1000*30000), 30000].map(x=>[x, fitAll.c+fitAll.m*Math.log10(x)]);
+    document.getElementById("r3").textContent = `Tendencia mundial (r = ${N2.format(fitAll.r)})`;
+    const c = col, ye = fitAll.c+fitAll.m*Math.log10(c.gdp_pc);
+    o.series[4].data = [[c.gdp_pc, ye],[c.gdp_pc, c.q2_26]]; o.series[4].markPoint.data=[{coord:[c.gdp_pc, ye]}];
+    o.series[4].markPoint.label.formatter = `Esperado ${pc(ye)} · real ${pc(c.q2_26)}`;
+    ch("c3").setOption(o, true);
+  }
+  const res = base.map(r=>({r, e: fitAll.c+fitAll.m*Math.log10(r.gdp_pc)})).filter(o=>o.r.region===LAT).sort((a,b)=>(b.r.q2_26-b.e)-(a.r.q2_26-a.e));
+  document.getElementById("t3").innerHTML = tabla(["País (América Latina)","PIB per cápita","Uso T2 2026","Esperado por ingreso","Diferencia"], res.map(o=>[o.r.pais, usd(o.r.gdp_pc), pc(o.r.q2_26), pc(o.e), pp(o.r.q2_26-o.e)]));
+}
+
+// ---------------- H4
+function h4(){
+  const ley = document.getElementById("ley4");
+  if (estado.h4==="mezcla"){
+    ley.innerHTML = `<span><i style="background:var(--s1)"></i>Trabajo</span><span><i style="background:var(--s3)"></i>Estudio</span><span><i style="background:var(--s4)"></i>Personal</span>`;
+    const mundo = {pais:"Mediana mundial (109)", work:med(FILAS.map(r=>r.work)), coursework:med(FILAS.map(r=>r.coursework)), personal:med(FILAS.map(r=>r.personal))};
+    const filas = lat.filter(r=>r.personal!=null).concat([mundo]).map(r=>{ const t = r.work+r.coursework+r.personal; return {p:r.pais, w:100*r.work/t, c:100*r.coursework/t, s:100*r.personal/t}; })
+      .sort((a,b)=>b.s-a.s); // invertido para eje horizontal: el menor uso personal queda arriba
+    const o = baseOpt(); o.grid.right=20; o.grid.bottom=24;
+    o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=pc;
+    o.yAxis = axC(filas.map(f=>f.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia"?`{b|${s}}`: s.startsWith("Mediana")?`{m|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}, m:{fontStyle:"italic",color:v("--muted")}}}});
+    o.xAxis = axV({min:0,max:100, name:"% de las conversaciones", nameLocation:"middle", nameGap:26, axisLabel:{color:v("--muted"),formatter:(x)=>x+" %"}});
+    const op = (p)=> (p==="Colombia"||p.startsWith("Mediana")) ? 1 : .55;
+    const ser = (k,nombre,c)=>({type:"bar", name:nombre, stack:"t", barMaxWidth:24, data: filas.map(f=>({value:+f[k].toFixed(1), itemStyle:{color:c, opacity:op(f.p)}})),
+      label:{show:true, color:"#fff", fontSize:11, formatter:(p)=> p.value>=9 ? Math.round(p.value)+" %" : ""}});
+    o.series = [ser("w","Trabajo",v("--s1")), ser("c","Estudio",v("--s3")), ser("s","Personal",v("--s4"))];
+    ch("c4").setOption(o, true);
+    document.getElementById("t4").innerHTML = tabla(["País","Trabajo","Estudio","Personal"], filas.slice().reverse().map(f=>[f.p, pc(f.w), pc(f.c), pc(f.s)]));
+  } else {
+    ley.innerHTML = `<span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>América Latina y el Caribe</span><span><i style="background:var(--ctx)"></i>Resto del mundo</span><span>╌ <span id="r4"></span></span>`;
+    const base = FILAS.filter(r=>r.personal!=null && r.gdp_pc!=null);
+    disp("c4", base.map(r=>({x:r.gdp_pc, y:r.personal, p:r.pais, grupo:g(r)})), {xlog:true, xn:"PIB per cápita 2022 (US$ PPA de 2011, escala log)", yn:"% de conversaciones personales en Claude", fx:usd, fxa:(x)=> x>=1000? "US$"+Math.round(x/1000)+" mil" : "US$"+x, fy:pc, fya:(y)=>y+" %", xmin:1000, xmax:150000, ymin:15, ymax:55, rEl:"r4", etiquetas:["Perú","Ecuador","Bolivia","Brasil","Uruguay","Haití"],
+      anot:(ye,y)=>`Esperado ${pc(ye)} · real ${pc(y)}`, anotPos:"bottom"});
+    const fit = linreg(base.map(r=>Math.log10(r.gdp_pc)), base.map(r=>r.personal));
+    const rs = base.map(r=>({r, e:fit.c+fit.m*Math.log10(r.gdp_pc)})).sort((a,b)=>(a.r.personal-a.e)-(b.r.personal-b.e)).slice(0,12);
+    document.getElementById("t4").innerHTML = "<p>Los 12 países con uso personal más por debajo de lo que predice su ingreso:</p>" + tabla(["País","Uso personal","Esperado por ingreso","Diferencia"], rs.map(o=>[o.r.pais, pc(o.r.personal), pc(o.e), pp(o.r.personal-o.e)]));
+  }
+}
+
+// ---------------- H5
+function h5(){
+  const base = FILAS.filter(r=>r.aui!=null);
+  if (estado.h5==="disp"){
+    disp("c5", base.map(r=>({x:r.q2_26, y:r.aui, p:r.pais, grupo:g(r)})), {ylog:true, xn:"% que usó IA, T2 2026 (Microsoft)", yn:"Índice de uso de Claude por persona (log)", fx:pc, fxa:(x)=>x+" %", fy:ix, fya:(y)=>N2.format(y).replace(/,00$/,""), xmin:0, xmax:80, ymin:0.05, ymax:10, rEl:"r5", colPos:"bottom", pos:{"Chile":"left","Argentina":"left","Uruguay":"top"}, etiquetas:["Uruguay","Chile","Argentina","Costa Rica","México","Rep. Dominicana","Perú","Honduras"],
+      anot:(ye,y)=>`Esperado ${ix(ye)} · real ${ix(y)}`, anotPos:"right"});
+  } else {
+    const it = lat.filter(r=>r.aui!=null).map(r=>({p:r.pais,v:r.aui})).sort((a,b)=>a.v-b.v);
+    const o = baseOpt(); o.grid.right=60; o.grid.bottom=24;
+    o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=ix;
+    o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia"?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+    o.xAxis = axV({min:0, name:"índice (1 = proporcional a su población)", nameLocation:"middle", nameGap:26});
+    o.series = [{type:"bar", barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.p==="Colombia"?v("--res"):v("--ctx"), borderRadius:[0,4,4,0]}})),
+      label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>ix(p.value)},
+      markLine:{silent:true, symbol:"none", lineStyle:{color:v("--ink-2"),type:[4,4],width:1}, label:{color:v("--ink-2"),fontSize:11,position:"end",formatter:"Uso proporcional (1,0)"}, data:[{xAxis:1}]}}];
+    ch("c5").setOption(o, true);
+  }
+  const ord = base.slice().sort((a,b)=>b.aui-a.aui).map((r,i)=>({r,i:i+1})).filter(o=>o.r.region===LAT);
+  document.getElementById("t5").innerHTML = tabla(["País","Uso IA (Microsoft)","Índice Claude","Puesto Claude (de 109)"], ord.map(o=>[o.r.pais, pc(o.r.q2_26), ix(o.r.aui), o.i]));
+}
+
+// ---------------- H6 (tabla)
+function h6(){
+  const F = [
+    ["Uso individual de IA generativa (personas de 15 a 64 años)","25,9 %","Microsoft AI Diffusion, T2 2026","Telemetría ajustada","#h1"],
+    ["Empresas con IA en procesos productivos","12,7 %","ILIA 2026 (CEPAL y CENIA)","Índice regional; Colombia 4.º de 20 (56,8/100)","https://ecosistemastartup.com/colombia-solo-127-de-empresas-usa-ia-segun-ilia-2026/"],
+    ["Empresas que adoptaron IA (2025 → 2026)","34 % → 42 %","Strand Partners para AWS, julio 2026","Encuesta a empresas","https://www.infobae.com/tecno/2026/08/03/colombia-adopta-ia-a-toda-velocidad-una-empresa-cada-cinco-minutos-se-suma-a-la-tendencia/"],
+    ["Empresas con estrategia integral de IA","18 %","Strand Partners para AWS, julio 2026","Encuesta a empresas","https://www.infobae.com/tecno/2026/08/03/colombia-adopta-ia-a-toda-velocidad-una-empresa-cada-cinco-minutos-se-suma-a-la-tendencia/"],
+    ["IA como prioridad estratégica / IA integrada","61 % / 37,7 %","Endeavor, Colombia AI Pulse","Encuesta a 493 profesionales","https://colombia.endeavor.org/colombia-ai-pulse/"],
+    ["Empresas de software con IA en producción","66,3 %","Fedesoft y Cenisoft, abril-mayo 2026","104 empresas del sector TI","https://www.elcolombiano.com/tecnologia/empresas-software-colombia-agentes-ia-fedesoft-2026-HO42080412"],
+  ];
+  document.getElementById("t6").innerHTML = tabla(["Indicador","Valor","Fuente","Base"], F.map(f=>[f[0], `<b>${f[1]}</b>`, `<a href="${f[4]}" target="_blank" rel="noopener">${f[2]}</a>`, f[3]]));
+}
+
+// ---------------- Explorador
+const MX = {q2_26:{t:"Uso de IA T2 2026 (%)", f:pc}, g12:{t:"Crecimiento S1 2025 → T2 2026 (pp)", f:pp}, gq:{t:"Crecimiento último trimestre (pp)", f:pp},
+  aui:{t:"Índice de uso de Claude por persona", f:ix}, work:{t:"Claude: % trabajo", f:pc}, coursework:{t:"Claude: % estudio", f:pc}, personal:{t:"Claude: % personal", f:pc}, gdp_pc:{t:"PIB per cápita 2022 (US$ PPA 2011)", f:usd}};
+const selMet = document.getElementById("met");
+selMet.innerHTML = Object.entries(MX).map(([k,m])=>`<option value="${k}">${m.t}</option>`).join("");
+selMet.onchange = explorar; document.getElementById("vista").onchange = explorar;
+AVD.cargar(FILAS, {dims:["region","ingreso","claude"]});
+AVD.barra(document.getElementById("filtros"), {dims:["region","ingreso","claude"], etiquetas:{region:"Región", ingreso:"Ingreso (cuartil PIB pc)", claude:"Datos de Claude"}});
+function explorar(){
+  const k = selMet.value, M = MX[k], vista = document.getElementById("vista").value;
+  const fs = AVD.filas().filter(r=>r[k]!=null);
+  const o = baseOpt(); o.grid.right=70; o.grid.bottom=24;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=M.f;
+  const ordenados = fs.slice().sort((a,b)=>b[k]-a[k]);
+  const posCol = ordenados.findIndex(r=>r.iso==="COL");
+  let it, cab, filasT;
+  if (vista==="pais"){
+    let top = ordenados.slice(0,25);
+    if (posCol>=25) top = top.slice(0,24).concat([ordenados[posCol]]);
+    it = top.map(r=>({p:r.pais + (ordenados.indexOf(r)>=25 ? ` (#${ordenados.indexOf(r)+1})` : ""), v:r[k], c: r.iso==="COL"})).reverse();
+    cab = ["#","País","Región",M.t]; filasT = ordenados.map((r,i)=>[i+1, r.pais, r.region, M.f(r[k])]);
+  } else {
+    const gr = AVD.agrupar(fs, vista, {m:(gg)=>med(gg.map(r=>r[k])), n:"cuenta"});
+    it = gr.map(x=>({p:`${x.clave} (n=${x.n})`, v:x.m, c: col && fs.includes(col) && String(col[vista])===x.clave, n:x.n})).sort((a,b)=>a.v-b.v);
+    cab = [vista==="region"?"Región":"Grupo de ingreso","Países","Mediana"]; filasT = gr.map(x=>[x.clave, x.n, M.f(x.m)]);
+  }
+  o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0,width:190,overflow:"truncate", formatter:(s)=> s.startsWith("Colombia")?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+  const vals = it.map(x=>x.v); const neg = vals.some(x=>x<0);
+  o.xAxis = axV({min: neg?undefined:0, name:M.t, nameLocation:"middle", nameGap:26});
+  o.series = [{type:"bar", barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.c?v("--res"):(vista==="pais"?v("--ctx"):v("--s1")), opacity: (x.n!==undefined && x.n<5)?.45:1, borderRadius:[0,4,4,0]}})),
+    label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>M.f(p.value)}}];
+  ch("cx").setOption(o, true);
+  const m = med(fs.map(r=>r[k]));
+  if (!fs.length){ document.getElementById("resumen").innerHTML = "Ningún país de la selección tiene dato para esta métrica (los países sin datos de Claude no tienen las métricas de Claude)."; ch("cx").clear(); document.getElementById("tx").innerHTML=""; return; }
+  document.getElementById("resumen").innerHTML = `Selección: <b>${fs.length} países</b> con dato · mediana <b>${M.f(m)}</b>` +
+    (posCol>=0 ? ` · Colombia: <b>${M.f(col[k])}</b>, puesto <b>${posCol+1} de ${fs.length}</b>` : " · Colombia no está en la selección") +
+    (vista!=="pais" ? " · Las barras con menos de 5 países van atenuadas." : "");
+  document.getElementById("tx").innerHTML = tabla(cab, filasT);
+}
+AVD.alCambiar(explorar);
+
+// ---------------- tema y arranque
+function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); explorar(); }
+tabs("h1", (x)=>{estado.h1=x; h1();}); tabs("h2", (x)=>{estado.h2=x; h2();}); tabs("h3", (x)=>{estado.h3=x; h3();});
+tabs("h4", (x)=>{estado.h4=x; h4();}); tabs("h5", (x)=>{estado.h5=x; h5();});
+(function(){ const bar=document.createElement("div"); bar.className="toolbar"; const b=document.createElement("button"); b.className="btn"; b.textContent="◐ Tema";
+  b.onclick=()=>{ const r=document.documentElement, osc = r.dataset.theme ? r.dataset.theme==="dark" : matchMedia("(prefers-color-scheme: dark)").matches; r.dataset.theme = osc?"light":"dark"; todo(); };
+  bar.appendChild(b); document.body.appendChild(bar); })();
+matchMedia("(prefers-color-scheme: dark)").addEventListener("change", todo);
+addEventListener("resize", ()=>document.querySelectorAll(".chart,.spark").forEach(el=>{const c=echarts.getInstanceByDom(el); c&&c.resize();}));
+h6(); todo();
+</script></body></html>
