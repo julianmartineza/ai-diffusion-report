@@ -1,147 +1,147 @@
-pais,pais_en,iso,region,ingreso,claude,h1_25,h2_25,q1_26,q2_26,g12,gq,gdp_pc,aui,work,coursework,personal,autom,oai_work,oai_doing,oai_writing,oai_multimedia,oai_fem,oai_2534,oai_rank,oai_rank_gap
-Emiratos Árabes Unidos,United Arab Emirates,ARE,Asia,Alto (Q4),Con datos de Claude,59.4,64.0,70.1,73.3,13.9,3.2,76127.0,2.84,54.63,9.09,36.28,50.28,37.2,48.7,29.4,6.8,47.1,46.8,4.0,-7.6
-Singapur,Singapore,SGP,Asia,Alto (Q4),Con datos de Claude,58.6,60.9,63.4,64.3,5.7,0.9,81736.0,5.81,46.75,10.97,42.28,46.3,44.1,44.2,28.4,6.6,46.9,43.1,2.0,-10.4
-Noruega,Norway,NOR,Europa,Alto (Q4),Con datos de Claude,45.3,46.4,48.6,49.4,4.1,0.8,88390.0,4.04,31.17,26.38,42.45,41.26,25.2,38.0,20.0,5.6,50.2,32.5,8.0,-7.0
-Irlanda,Ireland,IRL,Europa,Alto (Q4),Con datos de Claude,41.7,44.6,48.4,49.9,8.2,1.5,60350.0,3.23,36.26,15.8,47.94,46.74,28.6,41.3,20.8,5.4,52.8,34.3,18.0,4.7
-Francia,France,FRA,Europa,Alto (Q4),Con datos de Claude,40.9,44.0,47.8,49.6,8.7,1.8,40309.0,3.97,34.23,17.65,48.11,45.6,26.1,41.7,20.2,6.3,55.2,34.7,13.0,-1.1
-España,Spain,ESP,Europa,Alto (Q4),Con datos de Claude,39.7,41.8,44.2,45.1,5.4,0.9,33979.0,2.69,42.28,19.22,38.5,48.1,27.5,42.5,18.7,7.2,55.4,33.2,21.0,5.2
-New Zealand,New Zealand,NZL,Oceanía,Alto (Q4),Con datos de Claude,37.6,40.5,43.0,44.1,6.5,1.1,39091.0,4.84,43.16,19.57,37.27,46.33,35.8,43.0,26.7,5.5,54.5,34.6,30.0,13.3
-Reino Unido,United Kingdom,GBR,Europa,Alto (Q4),Con datos de Claude,36.4,38.9,42.2,43.7,7.3,1.5,38358.0,3.35,39.02,17.5,43.47,44.81,31.3,43.1,22.6,6.2,52.3,33.9,28.0,10.5
-Netherlands,Netherlands,NLD,Europa,Alto (Q4),Con datos de Claude,36.3,38.9,42.1,43.5,7.2,1.4,49128.0,3.9,40.82,14.64,44.54,45.27,30.0,45.1,21.8,7.0,51.5,36.6,3.0,-15.8
-Qatar,Qatar,QAT,Asia,Alto (Q4),Con datos de Claude,35.7,38.3,41.8,43.5,7.8,1.7,131991.0,1.66,50.85,11.65,37.51,48.08,32.3,46.7,28.3,6.4,41.9,44.2,23.0,4.2
-Australia,Australia,AUS,Oceanía,Alto (Q4),Con datos de Claude,34.5,36.9,39.5,40.7,6.2,1.2,51305.0,6.4,42.67,20.69,36.64,45.5,37.6,44.3,26.1,5.6,54.7,36.1,15.0,-5.0
-Belgium,Belgium,BEL,Europa,Alto (Q4),Con datos de Claude,33.5,36.0,39.0,40.3,6.8,1.3,42062.0,3.8,32.84,28.26,38.9,42.7,26.4,42.7,22.0,5.9,54.0,34.5,22.0,0.3
-Israel,Israel,ISR,Asia,Alto (Q4),Con datos de Claude,33.9,36.1,38.1,38.7,4.8,0.6,36990.0,3.05,53.32,9.42,37.26,51.94,24.2,43.0,18.7,6.2,48.8,32.4,6.0,-17.4
-Switzerland,Switzerland,CHE,Europa,Alto (Q4),Con datos de Claude,32.4,34.8,37.8,39.1,6.7,1.3,63623.0,5.02,38.78,17.3,43.92,44.15,30.9,43.4,25.6,5.8,52.5,33.7,5.0,-17.6
-Canadá,Canada,CAN,Norteamérica,Alto (Q4),Con datos de Claude,33.5,35.0,37.3,38.5,5.0,1.2,45369.0,4.13,42.11,8.25,49.64,47.33,31.5,41.9,23.6,5.7,53.5,34.6,19.0,-5.2
-Corea del Sur,South Korea,KOR,Asia,Alto (Q4),Con datos de Claude,25.9,30.7,37.1,40.6,14.7,3.5,41280.0,3.78,47.24,14.9,37.86,43.76,32.0,38.7,21.8,5.2,59.8,33.2,14.0,-6.9
-Sweden,Sweden,SWE,Europa,Alto (Q4),Con datos de Claude,31.2,33.3,36.1,37.3,6.1,1.2,47125.0,2.98,38.11,16.93,44.96,44.3,27.0,39.7,20.6,5.4,50.9,34.6,9.0,-16.1
-Austria,Austria,AUT,Europa,Alto (Q4),Con datos de Claude,29.1,31.4,34.1,35.4,6.3,1.3,43997.0,2.61,37.2,18.17,44.62,45.94,26.2,42.4,22.2,5.6,53.8,36.7,25.0,-0.9
-Hungary,Hungary,HUN,Europa,Alto (Q4),Con datos de Claude,27.9,29.8,32.2,33.3,5.4,1.1,29469.0,1.07,37.87,17.02,45.11,48.1,20.3,39.0,15.7,6.3,52.5,35.1,32.0,4.4
-Taiwan,Taiwan,TWN,Asia,Alto (Q4),Con datos de Claude,26.4,28.4,31.8,33.8,7.4,2.0,53282.0,2.08,47.06,12.04,40.9,49.66,33.7,42.0,22.8,7.4,47.8,37.4,47.0,20.2
-Estados Unidos,United States,USA,Norteamérica,Alto (Q4),Con datos de Claude,26.3,28.3,31.3,33.0,6.7,1.7,57075.0,3.87,41.32,8.94,49.74,49.59,32.1,43.5,22.2,7.0,53.5,33.2,33.0,4.5
-Denmark,Denmark,DNK,Europa,Alto (Q4),Con datos de Claude,26.6,28.7,31.2,32.4,5.8,1.2,50726.0,3.57,35.36,25.31,39.33,42.27,29.5,42.1,23.6,5.2,53.9,33.3,24.0,-5.3
-Alemania,Germany,DEU,Europa,Alto (Q4),Con datos de Claude,26.5,28.6,31.1,32.3,5.8,1.2,46495.0,2.4,37.62,13.65,48.73,45.22,25.8,41.7,22.3,6.6,52.8,36.8,10.0,-20.6
-Poland,Poland,POL,Europa,Alto (Q4),Con datos de Claude,26.4,28.5,31.0,32.3,5.9,1.3,32070.0,1.33,41.77,12.31,45.92,47.85,24.4,44.1,18.4,6.4,58.8,39.3,36.0,5.4
-Italia,Italy,ITA,Europa,Alto (Q4),Con datos de Claude,25.8,27.8,30.2,31.4,5.6,1.2,35828.0,1.7,42.89,16.19,40.93,46.36,29.8,42.6,21.9,6.7,55.6,33.4,62.0,29.7
-Czech Republic,Czech Republic,CZE,Europa,Alto (Q4),Con datos de Claude,26.0,27.8,30.1,31.2,5.2,1.1,32133.0,1.84,39.61,15.29,45.1,48.52,22.4,39.8,17.3,5.8,59.9,34.6,26.0,-7.9
-Bulgaria,Bulgaria,BGR,Europa,Medio-alto (Q3),Con datos de Claude,25.4,27.3,29.7,30.7,5.3,1.0,20274.0,1.36,46.14,10.66,43.2,48.61,22.2,42.3,16.5,6.8,47.2,34.1,38.0,2.8
-Jordan,Jordan,JOR,Asia,Medio-bajo (Q2),Con datos de Claude,25.4,27.0,29.7,31.2,5.8,1.5,8820.0,0.64,37.1,30.02,32.88,48.93,21.6,44.1,18.4,7.8,51.4,35.7,60.0,26.1
-Finland,Finland,FIN,Europa,Alto (Q4),Con datos de Claude,25.6,27.3,29.5,30.6,5.0,1.1,40607.0,2.19,38.49,12.85,48.67,45.91,29.6,40.4,21.0,6.5,52.1,35.8,12.0,-24.0
-Saudi Arabia,Saudi Arabia,SAU,Asia,Alto (Q4),Con datos de Claude,23.7,26.2,29.4,31.4,7.7,2.0,56686.0,0.93,47.26,16.59,36.16,48.61,23.1,45.0,21.8,7.2,44.0,44.3,34.0,1.7
-Slovenia,Slovenia,SVN,Europa,Alto (Q4),Con datos de Claude,24.6,26.5,29.0,30.1,5.5,1.1,32803.0,2.13,41.55,18.19,40.27,48.69,24.7,40.8,17.5,5.8,58.5,32.8,11.0,-25.9
-Costa Rica,Costa Rica,CRI,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,25.1,26.5,28.5,29.7,4.6,1.2,15811.0,1.57,45.48,21.21,33.31,48.93,31.6,49.1,21.3,9.9,56.6,37.0,37.0,-0.7
-Lebanon,Lebanon,LBN,Asia,Medio-bajo (Q2),Con datos de Claude,24.8,25.7,27.3,27.7,2.9,0.4,8485.0,0.96,43.89,25.52,30.59,45.52,22.2,46.5,19.7,7.6,57.0,36.0,48.0,8.6
-Oman,Oman,OMN,Asia,Alto (Q4),Con datos de Claude,22.6,24.2,26.5,27.6,5.0,1.1,37494.0,0.73,43.16,25.03,31.81,50.08,27.3,49.6,25.8,7.7,48.9,42.2,57.0,16.7
-Vietnam,Vietnam,VNM,Asia,Medio-bajo (Q2),Con datos de Claude,21.2,23.5,26.5,27.9,6.7,1.4,8365.0,0.53,53.13,20.38,26.5,51.38,34.3,48.6,28.9,7.1,51.6,39.4,70.0,31.4
-Portugal,Portugal,PRT,Europa,Alto (Q4),Con datos de Claude,22.4,24.2,26.4,27.4,5.0,1.0,28387.0,3.32,43.8,17.91,38.29,47.49,31.4,44.8,22.2,7.4,56.0,36.9,20.0,-21.1
-Slovakia,Slovakia,SVK,Europa,Alto (Q4),Con datos de Claude,22.1,23.8,26.1,27.1,5.0,1.0,27472.0,1.43,37.27,18.05,44.68,48.3,21.6,44.0,16.6,6.2,57.4,36.5,41.0,-1.8
-Croatia,Croatia,HRV,Europa,Medio-alto (Q3),Con datos de Claude,21.8,23.7,26.1,27.2,5.4,1.1,26180.0,1.8,43.57,13.53,42.9,49.03,22.5,42.5,16.5,5.6,58.1,35.8,16.0,-25.9
-Rep. Dominicana,Dominican Republic,DOM,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,22.0,22.7,24.8,25.8,3.8,1.0,17023.0,0.67,46.5,18.37,35.13,52.1,27.7,50.0,21.6,9.2,59.0,40.2,59.0,14.5
-Uruguay,Uruguay,URY,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.9,22.5,24.6,25.7,4.8,1.1,20368.0,1.89,46.76,17.11,36.13,48.01,28.4,43.7,18.2,9.6,59.0,37.0,29.0,-16.3
-Colombia,Colombia,COL,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.4,22.0,24.5,25.9,5.5,1.4,14355.0,1.18,45.4,30.08,24.52,50.02,37.6,53.2,25.5,10.4,59.9,39.5,56.0,12.4
-Lithuania,Lithuania,LTU,Europa,Alto (Q4),Con datos de Claude,21.0,22.4,24.3,25.1,4.1,0.8,30109.0,2.28,38.72,17.48,43.8,47.99,27.0,43.3,19.2,5.8,51.8,38.1,7.0,-40.0
-Serbia,Serbia,SRB,Europa,Medio-alto (Q3),Con datos de Claude,19.7,21.5,24.1,25.3,5.6,1.2,17204.0,1.31,46.02,11.66,42.32,45.59,21.1,38.8,15.9,5.8,59.7,35.9,35.0,-11.2
-Jamaica,Jamaica,JAM,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,22.2,22.1,24.0,25.0,2.8,1.0,7051.0,0.66,43.29,18.73,37.98,49.49,34.8,50.4,24.7,8.9,63.0,44.0,82.0,34.2
-Panamá,Panama,PAN,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.3,21.5,23.3,24.2,3.9,0.9,21533.0,1.28,44.87,22.08,33.05,50.85,31.0,52.9,22.1,11.8,57.7,37.2,52.0,2.5
-South Africa,South Africa,ZAF,África,Medio-bajo (Q2),Con datos de Claude,19.3,21.1,23.1,23.9,4.6,0.8,11600.0,0.46,44.13,25.67,30.2,51.43,40.3,48.8,28.0,8.0,56.5,33.2,88.0,36.8
-Chile,Chile,CHL,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,19.6,20.8,22.7,24.0,4.4,1.3,22929.0,1.84,47.89,21.73,30.38,48.82,35.7,49.3,21.9,9.3,56.7,37.8,44.0,-6.4
-Japón,Japan,JPN,Asia,Alto (Q4),Con datos de Claude,16.7,19.1,22.5,24.7,8.0,2.2,38197.0,1.91,47.0,5.85,47.15,47.45,28.4,34.0,19.3,5.1,45.6,33.1,43.0,-5.7
-Bosnia And Herzegovina,Bosnia And Herzegovina,BIH,Europa,Medio-alto (Q3),Con datos de Claude,18.2,19.5,22.1,23.2,5.0,1.1,14687.0,0.61,43.38,14.91,41.71,50.91,17.6,42.4,15.0,6.0,61.1,36.6,42.0,-10.9
-Argentina,Argentina,ARG,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,17.8,19.6,21.9,23.4,5.6,1.5,18827.0,1.48,46.87,19.32,33.81,47.87,28.8,47.6,18.7,10.4,60.6,34.6,51.0,-1.1
-Malaysia,Malaysia,MYS,Asia,Medio-alto (Q3),Con datos de Claude,18.3,19.7,21.8,22.6,4.3,0.8,25294.0,0.87,46.28,19.82,33.9,47.2,34.7,47.8,27.9,7.2,51.3,37.7,46.0,-8.2
-Kuwait,Kuwait,KWT,Asia,Alto (Q4),Con datos de Claude,17.7,19.1,21.1,22.6,4.9,1.5,47709.0,0.92,40.06,15.11,44.83,48.86,19.5,47.7,19.0,7.9,46.9,41.7,53.0,-1.2
-Greece,Greece,GRC,Europa,Medio-alto (Q3),Con datos de Claude,17.7,19.1,20.8,21.5,3.8,0.7,25344.0,1.51,47.13,13.57,39.3,47.81,24.5,39.0,17.1,5.8,52.5,33.4,27.0,-29.3
-Georgia,Georgia,GEO,Asia,Medio-alto (Q3),Con datos de Claude,17.3,18.2,20.5,21.6,4.3,1.1,18586.0,1.8,41.99,12.29,45.72,48.09,17.3,42.7,18.2,5.9,57.6,37.0,17.0,-38.4
-Philippines,Philippines,PHL,Asia,Medio-bajo (Q2),Con datos de Claude,17.1,18.3,20.1,20.7,3.6,0.6,8905.0,0.44,45.01,23.09,31.9,49.17,38.8,55.3,36.0,6.3,58.2,39.4,66.0,8.0
-México,Mexico,MEX,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,16.7,17.8,20.1,21.4,4.7,1.3,15810.0,0.63,44.97,21.08,33.95,50.36,29.7,51.7,21.3,9.7,55.6,38.8,68.0,10.9
-Ecuador,Ecuador,ECU,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,17.0,17.7,19.5,20.3,3.3,0.8,9820.0,0.58,38.63,38.64,22.73,49.38,37.3,53.7,24.9,10.1,58.8,37.1,58.0,-0.8
-Brasil,Brazil,BRA,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,15.6,17.1,19.1,20.2,4.6,1.1,15156.0,0.96,57.35,11.52,31.12,51.18,35.3,51.9,24.5,11.0,61.0,37.2,50.0,-9.6
-Moldova,Moldova,MDA,Europa,Medio-bajo (Q2),Con datos de Claude,16.6,17.0,18.5,19.1,2.5,0.6,7838.0,1.45,36.7,25.14,38.16,50.77,22.6,49.9,20.8,6.3,65.8,37.5,39.0,-23.2
-Albania,Albania,ALB,Europa,Medio-alto (Q3),Con datos de Claude,15.8,16.5,18.5,19.2,3.4,0.7,12792.0,1.02,42.01,20.97,37.02,48.41,18.9,42.5,17.5,6.8,61.3,41.0,31.0,-30.3
-El Salvador,El Salvador,SLV,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,14.6,16.2,18.3,20.1,5.5,1.8,9438.0,0.59,43.34,27.67,28.99,52.38,26.7,52.8,22.8,9.4,55.6,40.4,79.0,18.5
-Azerbaijan,Azerbaijan,AZE,Asia,Medio-alto (Q3),Con datos de Claude,14.2,15.5,17.7,18.7,4.5,1.0,17034.0,0.43,36.25,18.88,44.87,48.58,18.9,43.0,16.2,8.5,53.8,33.3,1.0,-62.9
-India,India,IND,Asia,Medio-bajo (Q2),Con datos de Claude,14.2,15.7,17.6,18.5,4.3,0.9,7350.0,0.3,44.14,19.95,35.92,51.87,33.3,45.6,20.3,10.0,43.3,32.8,87.0,22.3
-Romania,Romania,ROU,Europa,Medio-alto (Q3),Con datos de Claude,15.3,16.2,17.5,18.0,2.7,0.5,26334.0,1.37,38.96,18.05,42.99,47.88,21.1,40.4,16.7,6.2,58.6,36.3,49.0,-16.5
-Türkiye,Türkiye,TUR,Asia,Medio-alto (Q3),Con datos de Claude,13.4,14.6,17.4,18.9,5.5,1.5,27407.0,0.64,40.37,16.29,43.34,50.0,19.3,42.6,15.4,7.7,52.1,38.0,55.0,-8.0
-Mongolia,Mongolia,MNG,Asia,Medio-alto (Q3),Con datos de Claude,12.6,14.3,16.7,17.9,5.3,1.2,13234.0,1.37,32.84,34.11,33.05,57.44,20.2,45.1,20.3,6.3,51.3,38.9,61.0,-5.4
-China,China,CHN,Asia,Medio-alto (Q3),Sin datos de Claude,15.4,16.3,16.4,17.5,2.1,1.1,18921.0,,,,,,,,,,,,,
-Guatemala,Guatemala,GTM,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,13.7,14.8,16.4,17.3,3.6,0.9,8193.0,0.37,39.3,32.03,28.67,51.75,33.0,54.4,23.5,10.7,55.8,37.3,86.0,18.3
-Perú,Peru,PER,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,13.4,14.7,16.4,17.3,3.9,0.9,10207.0,1.05,36.17,41.87,21.96,47.58,41.4,52.8,26.9,10.7,56.6,37.5,54.0,-13.7
-Kazakhstan,Kazakhstan,KAZ,Asia,Medio-alto (Q3),Con datos de Claude,12.7,13.7,15.9,16.9,4.2,1.0,25138.0,0.71,36.37,23.06,40.57,49.26,21.8,48.0,22.2,6.3,50.1,36.1,45.0,-23.9
-Namibia,Namibia,NAM,África,Medio-bajo (Q2),Con datos de Claude,13.0,13.8,15.1,15.4,2.4,0.3,7564.0,0.44,35.85,36.38,27.78,52.91,35.0,,29.7,7.6,62.2,34.5,90.0,17.7
-Libya,Libya,LBY,África,Medio-alto (Q3),Sin datos de Claude,12.7,13.7,15.0,15.5,2.8,0.5,12659.0,,,,,,14.9,45.6,18.5,8.6,51.8,33.3,67.0,-4.0
-Gabon,Gabon,GAB,África,Medio-alto (Q3),Sin datos de Claude,12.3,13.4,15.0,15.7,3.4,0.7,14825.0,,,,,,,,,,,,121.0,51.2
-Botswana,Botswana,BWA,África,Medio-alto (Q3),Con datos de Claude,12.8,13.7,14.8,15.0,2.2,0.2,16105.0,0.52,35.48,37.33,27.19,51.52,37.2,,29.2,6.2,,32.8,91.0,17.9
-Egypt,Egypt,EGY,África,Medio-alto (Q3),Con datos de Claude,12.5,13.4,14.8,15.5,3.0,0.7,12968.0,0.36,40.78,28.15,31.07,50.87,23.9,43.9,18.2,8.1,50.6,36.3,84.0,13.0
-Nepal,Nepal,NPL,Asia,Bajo (Q1),Con datos de Claude,12.3,13.0,14.2,14.6,2.3,0.4,3229.0,0.41,34.07,31.95,33.98,51.27,23.4,43.5,23.0,6.8,49.4,32.2,83.0,8.2
-Indonesia,Indonesia,IDN,Asia,Medio-bajo (Q2),Con datos de Claude,11.7,12.7,14.1,14.8,3.1,0.7,12553.0,0.46,29.41,45.88,24.71,47.51,40.6,53.6,29.2,9.0,60.8,36.2,85.0,11.0
-Honduras,Honduras,HND,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,12.4,13.1,14.0,14.5,2.1,0.5,4753.0,0.26,46.47,21.92,31.61,52.74,26.7,54.1,21.0,10.8,61.6,39.2,89.0,13.3
-Senegal,Senegal,SEN,África,Bajo (Q1),Con datos de Claude,12.4,12.9,13.9,14.4,2.0,0.5,2941.0,0.41,36.99,34.91,28.1,51.82,30.7,45.7,27.8,7.6,49.6,31.6,101.0,24.5
-Tunisia,Tunisia,TUN,África,Medio-bajo (Q2),Con datos de Claude,12.3,12.7,13.5,13.9,1.6,0.4,10682.0,1.4,27.94,51.52,20.54,49.79,23.6,43.0,23.5,7.0,58.5,33.7,64.0,-13.4
-Algeria,Algeria,DZA,África,Medio-alto (Q3),Con datos de Claude,11.3,12.0,13.2,13.8,2.5,0.6,13101.0,0.56,21.8,47.12,31.08,47.43,16.6,41.8,19.5,7.7,58.8,33.8,72.0,-6.2
-Zambia,Zambia,ZMB,África,Bajo (Q1),Con datos de Claude,11.7,12.3,13.1,13.3,1.6,0.2,3398.0,0.15,36.41,34.72,28.87,54.12,32.9,48.0,23.9,6.2,52.0,32.6,112.0,30.9
-Cote D'Ivoire,Cote D'Ivoire,CIV,África,Bajo (Q1),Con datos de Claude,10.8,11.7,13.1,13.7,2.9,0.6,3996.0,0.3,40.62,27.57,31.81,52.94,28.2,48.1,31.3,7.1,44.5,35.0,107.0,28.0
-Bolivia,Bolivia,BOL,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,10.9,11.6,12.7,13.3,2.4,0.6,6472.0,0.56,33.71,43.26,23.02,51.56,33.3,54.8,23.7,10.4,55.0,35.8,75.0,-6.1
-Iran,Iran,IRN,Asia,Medio-alto (Q3),Sin datos de Claude,9.6,10.7,12.6,12.8,3.2,0.2,17562.0,,,,,,,,,,,,,
-Iraq,Iraq,IRQ,Asia,Medio-bajo (Q2),Con datos de Claude,10.3,11.2,12.5,13.0,2.7,0.5,11973.0,0.24,23.54,34.54,41.92,49.44,12.8,42.5,16.1,8.7,48.6,36.2,73.0,-9.4
-Thailand,Thailand,THA,Asia,Medio-alto (Q3),Con datos de Claude,9.1,10.7,12.4,13.4,4.3,1.0,15671.0,0.73,53.12,9.84,37.04,52.54,31.9,49.6,25.6,9.4,48.6,36.6,76.0,-3.9
-Paraguay,Paraguay,PRY,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,10.1,11.0,12.2,12.6,2.5,0.4,9634.0,0.59,48.79,17.3,33.91,52.29,32.4,52.9,23.1,10.6,59.3,38.6,74.0,-9.3
-Nicaragua,Nicaragua,NIC,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,10.0,10.7,11.8,12.5,2.5,0.7,4868.0,,,,,,26.6,54.5,22.3,9.5,58.1,34.1,81.0,-3.1
-Morocco,Morocco,MAR,África,Medio-bajo (Q2),Con datos de Claude,10.5,10.9,11.7,12.0,1.5,0.3,8349.0,0.9,34.51,34.89,30.6,47.71,25.2,42.8,24.1,7.0,52.5,37.0,69.0,-15.9
-Gambia,Gambia,GMB,África,Bajo (Q1),Sin datos de Claude,10.6,10.9,11.4,11.5,0.9,0.1,1766.0,,,,,,22.4,,34.2,5.2,,,102.0,15.4
-Pakistan,Pakistan,PAK,Asia,Medio-bajo (Q2),Con datos de Claude,9.7,10.3,11.4,11.9,2.2,0.5,5412.0,0.31,40.32,29.74,29.94,50.69,31.1,51.8,25.8,9.0,36.4,34.1,93.0,7.2
-Angola,Angola,AGO,África,Medio-bajo (Q2),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,4444.0,0.1,37.46,28.51,34.02,54.54,33.8,49.5,27.1,8.6,40.8,37.4,118.0,29.3
-Madagascar,Madagascar,MDG,África,Bajo (Q1),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,1268.0,0.1,45.5,25.59,28.91,52.27,30.6,45.0,29.3,7.9,54.6,37.7,116.0,27.3
-Malawi,Malawi,MWI,África,Bajo (Q1),Sin datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,1287.0,,,,,,34.5,44.1,24.4,7.6,45.3,32.0,129.0,40.3
-Mozambique,Mozambique,MOZ,África,Bajo (Q1),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,963.0,0.08,31.88,43.32,24.8,52.13,37.0,51.4,28.8,8.3,43.0,36.1,122.0,33.3
-Guyana,Guyana,GUY,América Latina y el Caribe,,Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,,,,,,,32.5,,21.2,7.4,58.5,36.2,77.0,-14.3
-Surinam,Suriname,SUR,América Latina y el Caribe,,Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,,,,,,,31.3,,27.6,4.6,,37.3,65.0,-26.3
-Venezuela,Venezuela,VEN,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,5305.0,,,,,,,,,,,,,
-Benin,Benin,BEN,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,2419.0,0.39,39.95,27.03,33.02,47.37,33.8,51.8,32.2,9.9,40.3,37.4,104.0,6.8
-Burkina Faso,Burkina Faso,BFA,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1658.0,0.15,30.98,38.76,30.26,52.6,34.0,47.7,23.8,9.1,39.8,36.6,124.0,26.8
-Ghana,Ghana,GHA,África,Medio-bajo (Q2),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,4387.0,0.38,37.78,29.57,32.64,54.68,30.5,48.0,28.5,6.6,47.2,34.7,97.0,-0.2
-Guinea,Guinea,GIN,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1685.0,,,,,,29.3,,28.2,7.8,35.3,35.2,125.0,27.8
-Guinea-Bissau,Guinea-Bissau,GNB,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1548.0,,,,,,,,,,,,,
-Liberia,Liberia,LBR,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,788.0,,,,,,29.6,,27.8,9.7,,41.0,119.0,21.8
-Mali,Mali,MLI,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1324.0,,,,,,29.8,,27.6,8.7,39.6,29.5,131.0,33.8
-Mauritania,Mauritania,MRT,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,3215.0,,,,,,22.6,,22.6,7.8,,36.7,109.0,11.8
-Niger,Niger,NER,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,979.0,,,,,,25.9,,28.5,11.2,,36.1,135.0,37.8
-Nigeria,Nigeria,NGA,África,Medio-bajo (Q2),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,5084.0,0.24,47.64,17.63,34.73,51.7,28.3,51.0,35.0,6.9,41.2,36.8,96.0,-1.2
-Sierra Leone,Sierra Leone,SLE,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1411.0,,,,,,26.2,,29.7,9.7,45.4,40.0,120.0,22.8
-Togo,Togo,TGO,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1768.0,0.22,39.53,26.3,34.17,52.28,31.9,,27.0,9.1,40.4,37.8,117.0,19.8
-Myanmar,Myanmar,MMR,Asia,Medio-bajo (Q2),Sin datos de Claude,8.4,9.1,10.0,10.4,2.0,0.4,5414.0,,,,,,16.2,41.7,22.0,9.4,44.9,32.0,106.0,8.8
-Lesotho,Lesotho,LSO,África,Bajo (Q1),Sin datos de Claude,8.8,9.1,9.8,9.9,1.1,0.1,2083.0,,,,,,,,,,,,114.0,10.5
-Belarus,Belarus,BLR,Europa,Medio-alto (Q3),Sin datos de Claude,7.6,8.4,9.6,10.3,2.7,0.7,19162.0,,,,,,,,,,,,,
-Kyrgyzstan,Kyrgyzstan,KGZ,Asia,Medio-bajo (Q2),Con datos de Claude,7.6,8.2,9.5,10.0,2.4,0.5,4558.0,0.35,32.53,22.76,44.71,50.95,19.4,50.5,22.7,7.3,44.2,33.3,71.0,-31.6
-Russia,Russia,RUS,Europa,Medio-alto (Q3),Sin datos de Claude,7.6,8.0,9.5,9.9,2.3,0.4,25632.0,,,,,,,,,,,,,
-Ukraine,Ukraine,UKR,Europa,Medio-bajo (Q2),Con datos de Claude,9.1,9.0,9.4,9.5,0.4,0.1,7532.0,0.78,40.61,18.77,40.61,48.9,23.7,48.1,20.2,7.0,59.1,38.4,63.0,-41.3
-Kenya,Kenya,KEN,África,Bajo (Q1),Con datos de Claude,7.8,8.1,8.7,8.9,1.1,0.2,3509.0,0.34,51.15,18.8,30.05,54.61,33.4,47.6,25.0,5.9,53.1,34.2,92.0,-18.2
-Cameroon,Cameroon,CMR,África,Bajo (Q1),Con datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,2994.0,0.38,32.4,41.1,26.5,55.19,34.5,50.1,29.1,8.1,48.9,35.9,111.0,4.1
-Central African Republic,Central African Republic,CAF,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,736.0,,,,,,,,,,,,133.0,26.1
-Chad,Chad,TCD,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,1307.0,,,,,,,,32.5,13.2,,,134.0,27.1
-Congo,Congo,COG,África,Bajo (Q1),Con datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,3924.0,0.24,33.77,31.38,34.85,53.34,28.7,,30.2,9.5,50.6,34.2,108.0,1.1
-Congo (DRC),Congo (DRC),COD,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,892.0,,,,,,24.7,49.0,31.0,7.8,39.3,35.2,127.0,20.1
-Haití,Haiti,HTI,América Latina y el Caribe,Bajo (Q1),Con datos de Claude,7.1,7.6,8.5,8.9,1.8,0.4,1526.0,0.14,29.88,29.3,40.81,52.26,20.7,48.9,30.6,6.9,41.2,34.2,100.0,-10.2
-Zimbabwe,Zimbabwe,ZWE,África,Bajo (Q1),Con datos de Claude,6.9,7.6,8.5,8.9,2.0,0.4,1612.0,0.2,38.14,39.57,22.29,57.63,41.1,48.9,24.1,9.4,55.8,34.4,113.0,2.8
-Bangladesh,Bangladesh,BGD,Asia,Medio-bajo (Q2),Con datos de Claude,6.5,7.1,7.8,8.0,1.5,0.2,5066.0,0.11,36.45,27.07,36.48,50.75,21.6,47.9,23.8,9.0,36.8,33.5,94.0,-21.7
-Laos,Laos,LAO,Asia,Medio-bajo (Q2),Sin datos de Claude,6.0,6.7,7.8,8.4,2.4,0.6,7270.0,,,,,,22.7,,36.8,5.2,,35.7,110.0,-1.9
-Papua New Guinea,Papua New Guinea,PNG,Oceanía,,Sin datos de Claude,7.2,7.3,7.7,7.6,0.4,-0.1,,,,,,,39.5,,28.9,8.4,41.4,30.0,128.0,6.4
-Burundi,Burundi,BDI,África,Bajo (Q1),Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,689.0,,,,,,24.9,,30.9,8.2,,34.0,132.0,16.3
-Eritrea,Eritrea,ERI,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,,,,,,,,
-Ethiopia,Ethiopia,ETH,África,Bajo (Q1),Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,2153.0,,,,,,28.2,43.0,21.4,7.9,42.4,41.3,126.0,10.3
-Somalia,Somalia,SOM,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,15.7,45.8,25.9,7.6,44.4,33.0,99.0,-16.7
-South Sudan,South Sudan,SSD,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,,,,,,,136.0,20.3
-Sudan,Sudan,SDN,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,23.0,47.0,22.4,8.2,52.2,33.0,130.0,14.3
-Tanzania,Tanzania,TZA,África,Bajo (Q1),Con datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,3063.0,0.07,44.55,30.18,25.26,54.86,30.0,44.6,23.1,7.5,46.0,36.0,115.0,-0.7
-Uganda,Uganda,UGA,África,Bajo (Q1),Con datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,2156.0,0.11,42.06,33.12,24.82,56.02,39.2,46.4,25.8,6.8,47.4,36.0,123.0,7.3
-Syria,Syria,SYR,Asia,Bajo (Q1),Sin datos de Claude,6.7,7.1,7.5,7.4,0.7,-0.1,2331.0,,,,,,,,,,,,,
-Armenia,Armenia,ARM,Asia,Medio-alto (Q3),Con datos de Claude,6.2,6.6,7.4,7.7,1.5,0.3,13788.0,0.95,46.18,14.08,39.74,48.0,23.7,45.0,22.4,7.3,60.4,37.4,40.0,-79.5
-Sri Lanka,Sri Lanka,LKA,Asia,Medio-bajo (Q2),Con datos de Claude,6.2,6.6,7.3,7.6,1.4,0.3,11156.0,0.56,38.98,34.98,26.04,52.19,36.0,49.5,27.7,9.2,56.7,34.8,80.0,-41.6
-Uzbekistan,Uzbekistan,UZB,Asia,Medio-bajo (Q2),Con datos de Claude,5.7,6.3,7.2,7.6,1.9,0.4,11265.0,0.3,22.81,32.67,44.52,53.38,17.3,46.0,21.0,7.8,49.9,30.9,78.0,-43.6
-Rwanda,Rwanda,RWA,África,Bajo (Q1),Con datos de Claude,6.0,6.3,7.2,7.6,1.6,0.4,2085.0,0.2,41.62,34.76,23.62,55.68,31.9,51.7,28.1,7.8,47.9,33.3,105.0,-16.6
-Cuba,Cuba,CUB,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,5.7,6.1,6.7,6.8,1.1,0.1,7609.0,,,,,,,,,,,,,
-Afghanistan,Afghanistan,AFG,Asia,Bajo (Q1),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,1314.0,,,,,,15.1,48.1,23.3,10.3,29.6,33.2,103.0,-21.1
-Tajikistan,Tajikistan,TJK,Asia,Medio-bajo (Q2),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,4964.0,,,,,,14.3,53.5,19.9,9.8,27.3,30.9,95.0,-29.1
-Turkmenistan,Turkmenistan,TKM,Asia,Medio-alto (Q3),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,13486.0,,,,,,,,,,,,,
-Cambodia,Cambodia,KHM,Asia,Bajo (Q1),Con datos de Claude,4.6,5.1,5.7,6.1,1.5,0.4,3787.0,0.21,45.64,19.67,34.69,52.29,31.6,49.1,30.3,8.0,45.7,40.1,98.0,-27.4
+pais,pais_en,iso,region,ingreso,claude,h1_25,h2_25,q1_26,q2_26,g12,gq,gdp_pc,aui,work,coursework,personal,autom,oai_work,oai_doing,oai_writing,oai_multimedia,oai_fem,oai_2534,oai_rank,oai_rank_gap,ocde
+Emiratos Árabes Unidos,United Arab Emirates,ARE,Asia,Alto (Q4),Con datos de Claude,59.4,64.0,70.1,73.3,13.9,3.2,76127.0,2.84,54.63,9.09,36.28,50.28,37.2,48.7,29.4,6.8,47.1,46.8,4.0,-7.6,No miembro
+Singapur,Singapore,SGP,Asia,Alto (Q4),Con datos de Claude,58.6,60.9,63.4,64.3,5.7,0.9,81736.0,5.81,46.75,10.97,42.28,46.3,44.1,44.2,28.4,6.6,46.9,43.1,2.0,-10.4,No miembro
+Noruega,Norway,NOR,Europa,Alto (Q4),Con datos de Claude,45.3,46.4,48.6,49.4,4.1,0.8,88390.0,4.04,31.17,26.38,42.45,41.26,25.2,38.0,20.0,5.6,50.2,32.5,8.0,-7.0,Miembro OCDE
+Irlanda,Ireland,IRL,Europa,Alto (Q4),Con datos de Claude,41.7,44.6,48.4,49.9,8.2,1.5,60350.0,3.23,36.26,15.8,47.94,46.74,28.6,41.3,20.8,5.4,52.8,34.3,18.0,4.7,Miembro OCDE
+Francia,France,FRA,Europa,Alto (Q4),Con datos de Claude,40.9,44.0,47.8,49.6,8.7,1.8,40309.0,3.97,34.23,17.65,48.11,45.6,26.1,41.7,20.2,6.3,55.2,34.7,13.0,-1.1,Miembro OCDE
+España,Spain,ESP,Europa,Alto (Q4),Con datos de Claude,39.7,41.8,44.2,45.1,5.4,0.9,33979.0,2.69,42.28,19.22,38.5,48.1,27.5,42.5,18.7,7.2,55.4,33.2,21.0,5.2,Miembro OCDE
+New Zealand,New Zealand,NZL,Oceanía,Alto (Q4),Con datos de Claude,37.6,40.5,43.0,44.1,6.5,1.1,39091.0,4.84,43.16,19.57,37.27,46.33,35.8,43.0,26.7,5.5,54.5,34.6,30.0,13.3,Miembro OCDE
+Reino Unido,United Kingdom,GBR,Europa,Alto (Q4),Con datos de Claude,36.4,38.9,42.2,43.7,7.3,1.5,38358.0,3.35,39.02,17.5,43.47,44.81,31.3,43.1,22.6,6.2,52.3,33.9,28.0,10.5,Miembro OCDE
+Netherlands,Netherlands,NLD,Europa,Alto (Q4),Con datos de Claude,36.3,38.9,42.1,43.5,7.2,1.4,49128.0,3.9,40.82,14.64,44.54,45.27,30.0,45.1,21.8,7.0,51.5,36.6,3.0,-15.8,Miembro OCDE
+Qatar,Qatar,QAT,Asia,Alto (Q4),Con datos de Claude,35.7,38.3,41.8,43.5,7.8,1.7,131991.0,1.66,50.85,11.65,37.51,48.08,32.3,46.7,28.3,6.4,41.9,44.2,23.0,4.2,No miembro
+Australia,Australia,AUS,Oceanía,Alto (Q4),Con datos de Claude,34.5,36.9,39.5,40.7,6.2,1.2,51305.0,6.4,42.67,20.69,36.64,45.5,37.6,44.3,26.1,5.6,54.7,36.1,15.0,-5.0,Miembro OCDE
+Belgium,Belgium,BEL,Europa,Alto (Q4),Con datos de Claude,33.5,36.0,39.0,40.3,6.8,1.3,42062.0,3.8,32.84,28.26,38.9,42.7,26.4,42.7,22.0,5.9,54.0,34.5,22.0,0.3,Miembro OCDE
+Israel,Israel,ISR,Asia,Alto (Q4),Con datos de Claude,33.9,36.1,38.1,38.7,4.8,0.6,36990.0,3.05,53.32,9.42,37.26,51.94,24.2,43.0,18.7,6.2,48.8,32.4,6.0,-17.4,Miembro OCDE
+Switzerland,Switzerland,CHE,Europa,Alto (Q4),Con datos de Claude,32.4,34.8,37.8,39.1,6.7,1.3,63623.0,5.02,38.78,17.3,43.92,44.15,30.9,43.4,25.6,5.8,52.5,33.7,5.0,-17.6,Miembro OCDE
+Canadá,Canada,CAN,Norteamérica,Alto (Q4),Con datos de Claude,33.5,35.0,37.3,38.5,5.0,1.2,45369.0,4.13,42.11,8.25,49.64,47.33,31.5,41.9,23.6,5.7,53.5,34.6,19.0,-5.2,Miembro OCDE
+Corea del Sur,South Korea,KOR,Asia,Alto (Q4),Con datos de Claude,25.9,30.7,37.1,40.6,14.7,3.5,41280.0,3.78,47.24,14.9,37.86,43.76,32.0,38.7,21.8,5.2,59.8,33.2,14.0,-6.9,Miembro OCDE
+Sweden,Sweden,SWE,Europa,Alto (Q4),Con datos de Claude,31.2,33.3,36.1,37.3,6.1,1.2,47125.0,2.98,38.11,16.93,44.96,44.3,27.0,39.7,20.6,5.4,50.9,34.6,9.0,-16.1,Miembro OCDE
+Austria,Austria,AUT,Europa,Alto (Q4),Con datos de Claude,29.1,31.4,34.1,35.4,6.3,1.3,43997.0,2.61,37.2,18.17,44.62,45.94,26.2,42.4,22.2,5.6,53.8,36.7,25.0,-0.9,Miembro OCDE
+Hungary,Hungary,HUN,Europa,Alto (Q4),Con datos de Claude,27.9,29.8,32.2,33.3,5.4,1.1,29469.0,1.07,37.87,17.02,45.11,48.1,20.3,39.0,15.7,6.3,52.5,35.1,32.0,4.4,Miembro OCDE
+Taiwan,Taiwan,TWN,Asia,Alto (Q4),Con datos de Claude,26.4,28.4,31.8,33.8,7.4,2.0,53282.0,2.08,47.06,12.04,40.9,49.66,33.7,42.0,22.8,7.4,47.8,37.4,47.0,20.2,No miembro
+Estados Unidos,United States,USA,Norteamérica,Alto (Q4),Con datos de Claude,26.3,28.3,31.3,33.0,6.7,1.7,57075.0,3.87,41.32,8.94,49.74,49.59,32.1,43.5,22.2,7.0,53.5,33.2,33.0,4.5,Miembro OCDE
+Denmark,Denmark,DNK,Europa,Alto (Q4),Con datos de Claude,26.6,28.7,31.2,32.4,5.8,1.2,50726.0,3.57,35.36,25.31,39.33,42.27,29.5,42.1,23.6,5.2,53.9,33.3,24.0,-5.3,Miembro OCDE
+Alemania,Germany,DEU,Europa,Alto (Q4),Con datos de Claude,26.5,28.6,31.1,32.3,5.8,1.2,46495.0,2.4,37.62,13.65,48.73,45.22,25.8,41.7,22.3,6.6,52.8,36.8,10.0,-20.6,Miembro OCDE
+Poland,Poland,POL,Europa,Alto (Q4),Con datos de Claude,26.4,28.5,31.0,32.3,5.9,1.3,32070.0,1.33,41.77,12.31,45.92,47.85,24.4,44.1,18.4,6.4,58.8,39.3,36.0,5.4,Miembro OCDE
+Italia,Italy,ITA,Europa,Alto (Q4),Con datos de Claude,25.8,27.8,30.2,31.4,5.6,1.2,35828.0,1.7,42.89,16.19,40.93,46.36,29.8,42.6,21.9,6.7,55.6,33.4,62.0,29.7,Miembro OCDE
+Czech Republic,Czech Republic,CZE,Europa,Alto (Q4),Con datos de Claude,26.0,27.8,30.1,31.2,5.2,1.1,32133.0,1.84,39.61,15.29,45.1,48.52,22.4,39.8,17.3,5.8,59.9,34.6,26.0,-7.9,Miembro OCDE
+Bulgaria,Bulgaria,BGR,Europa,Medio-alto (Q3),Con datos de Claude,25.4,27.3,29.7,30.7,5.3,1.0,20274.0,1.36,46.14,10.66,43.2,48.61,22.2,42.3,16.5,6.8,47.2,34.1,38.0,2.8,No miembro
+Jordan,Jordan,JOR,Asia,Medio-bajo (Q2),Con datos de Claude,25.4,27.0,29.7,31.2,5.8,1.5,8820.0,0.64,37.1,30.02,32.88,48.93,21.6,44.1,18.4,7.8,51.4,35.7,60.0,26.1,No miembro
+Finland,Finland,FIN,Europa,Alto (Q4),Con datos de Claude,25.6,27.3,29.5,30.6,5.0,1.1,40607.0,2.19,38.49,12.85,48.67,45.91,29.6,40.4,21.0,6.5,52.1,35.8,12.0,-24.0,Miembro OCDE
+Saudi Arabia,Saudi Arabia,SAU,Asia,Alto (Q4),Con datos de Claude,23.7,26.2,29.4,31.4,7.7,2.0,56686.0,0.93,47.26,16.59,36.16,48.61,23.1,45.0,21.8,7.2,44.0,44.3,34.0,1.7,No miembro
+Slovenia,Slovenia,SVN,Europa,Alto (Q4),Con datos de Claude,24.6,26.5,29.0,30.1,5.5,1.1,32803.0,2.13,41.55,18.19,40.27,48.69,24.7,40.8,17.5,5.8,58.5,32.8,11.0,-25.9,Miembro OCDE
+Costa Rica,Costa Rica,CRI,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,25.1,26.5,28.5,29.7,4.6,1.2,15811.0,1.57,45.48,21.21,33.31,48.93,31.6,49.1,21.3,9.9,56.6,37.0,37.0,-0.7,Miembro OCDE
+Lebanon,Lebanon,LBN,Asia,Medio-bajo (Q2),Con datos de Claude,24.8,25.7,27.3,27.7,2.9,0.4,8485.0,0.96,43.89,25.52,30.59,45.52,22.2,46.5,19.7,7.6,57.0,36.0,48.0,8.6,No miembro
+Oman,Oman,OMN,Asia,Alto (Q4),Con datos de Claude,22.6,24.2,26.5,27.6,5.0,1.1,37494.0,0.73,43.16,25.03,31.81,50.08,27.3,49.6,25.8,7.7,48.9,42.2,57.0,16.7,No miembro
+Vietnam,Vietnam,VNM,Asia,Medio-bajo (Q2),Con datos de Claude,21.2,23.5,26.5,27.9,6.7,1.4,8365.0,0.53,53.13,20.38,26.5,51.38,34.3,48.6,28.9,7.1,51.6,39.4,70.0,31.4,No miembro
+Portugal,Portugal,PRT,Europa,Alto (Q4),Con datos de Claude,22.4,24.2,26.4,27.4,5.0,1.0,28387.0,3.32,43.8,17.91,38.29,47.49,31.4,44.8,22.2,7.4,56.0,36.9,20.0,-21.1,Miembro OCDE
+Slovakia,Slovakia,SVK,Europa,Alto (Q4),Con datos de Claude,22.1,23.8,26.1,27.1,5.0,1.0,27472.0,1.43,37.27,18.05,44.68,48.3,21.6,44.0,16.6,6.2,57.4,36.5,41.0,-1.8,Miembro OCDE
+Croatia,Croatia,HRV,Europa,Medio-alto (Q3),Con datos de Claude,21.8,23.7,26.1,27.2,5.4,1.1,26180.0,1.8,43.57,13.53,42.9,49.03,22.5,42.5,16.5,5.6,58.1,35.8,16.0,-25.9,No miembro
+Rep. Dominicana,Dominican Republic,DOM,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,22.0,22.7,24.8,25.8,3.8,1.0,17023.0,0.67,46.5,18.37,35.13,52.1,27.7,50.0,21.6,9.2,59.0,40.2,59.0,14.5,No miembro
+Uruguay,Uruguay,URY,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.9,22.5,24.6,25.7,4.8,1.1,20368.0,1.89,46.76,17.11,36.13,48.01,28.4,43.7,18.2,9.6,59.0,37.0,29.0,-16.3,No miembro
+Colombia,Colombia,COL,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.4,22.0,24.5,25.9,5.5,1.4,14355.0,1.18,45.4,30.08,24.52,50.02,37.6,53.2,25.5,10.4,59.9,39.5,56.0,12.4,Miembro OCDE
+Lithuania,Lithuania,LTU,Europa,Alto (Q4),Con datos de Claude,21.0,22.4,24.3,25.1,4.1,0.8,30109.0,2.28,38.72,17.48,43.8,47.99,27.0,43.3,19.2,5.8,51.8,38.1,7.0,-40.0,Miembro OCDE
+Serbia,Serbia,SRB,Europa,Medio-alto (Q3),Con datos de Claude,19.7,21.5,24.1,25.3,5.6,1.2,17204.0,1.31,46.02,11.66,42.32,45.59,21.1,38.8,15.9,5.8,59.7,35.9,35.0,-11.2,No miembro
+Jamaica,Jamaica,JAM,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,22.2,22.1,24.0,25.0,2.8,1.0,7051.0,0.66,43.29,18.73,37.98,49.49,34.8,50.4,24.7,8.9,63.0,44.0,82.0,34.2,No miembro
+Panamá,Panama,PAN,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,20.3,21.5,23.3,24.2,3.9,0.9,21533.0,1.28,44.87,22.08,33.05,50.85,31.0,52.9,22.1,11.8,57.7,37.2,52.0,2.5,No miembro
+South Africa,South Africa,ZAF,África,Medio-bajo (Q2),Con datos de Claude,19.3,21.1,23.1,23.9,4.6,0.8,11600.0,0.46,44.13,25.67,30.2,51.43,40.3,48.8,28.0,8.0,56.5,33.2,88.0,36.8,No miembro
+Chile,Chile,CHL,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,19.6,20.8,22.7,24.0,4.4,1.3,22929.0,1.84,47.89,21.73,30.38,48.82,35.7,49.3,21.9,9.3,56.7,37.8,44.0,-6.4,Miembro OCDE
+Japón,Japan,JPN,Asia,Alto (Q4),Con datos de Claude,16.7,19.1,22.5,24.7,8.0,2.2,38197.0,1.91,47.0,5.85,47.15,47.45,28.4,34.0,19.3,5.1,45.6,33.1,43.0,-5.7,Miembro OCDE
+Bosnia And Herzegovina,Bosnia And Herzegovina,BIH,Europa,Medio-alto (Q3),Con datos de Claude,18.2,19.5,22.1,23.2,5.0,1.1,14687.0,0.61,43.38,14.91,41.71,50.91,17.6,42.4,15.0,6.0,61.1,36.6,42.0,-10.9,No miembro
+Argentina,Argentina,ARG,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,17.8,19.6,21.9,23.4,5.6,1.5,18827.0,1.48,46.87,19.32,33.81,47.87,28.8,47.6,18.7,10.4,60.6,34.6,51.0,-1.1,No miembro
+Malaysia,Malaysia,MYS,Asia,Medio-alto (Q3),Con datos de Claude,18.3,19.7,21.8,22.6,4.3,0.8,25294.0,0.87,46.28,19.82,33.9,47.2,34.7,47.8,27.9,7.2,51.3,37.7,46.0,-8.2,No miembro
+Kuwait,Kuwait,KWT,Asia,Alto (Q4),Con datos de Claude,17.7,19.1,21.1,22.6,4.9,1.5,47709.0,0.92,40.06,15.11,44.83,48.86,19.5,47.7,19.0,7.9,46.9,41.7,53.0,-1.2,No miembro
+Greece,Greece,GRC,Europa,Medio-alto (Q3),Con datos de Claude,17.7,19.1,20.8,21.5,3.8,0.7,25344.0,1.51,47.13,13.57,39.3,47.81,24.5,39.0,17.1,5.8,52.5,33.4,27.0,-29.3,Miembro OCDE
+Georgia,Georgia,GEO,Asia,Medio-alto (Q3),Con datos de Claude,17.3,18.2,20.5,21.6,4.3,1.1,18586.0,1.8,41.99,12.29,45.72,48.09,17.3,42.7,18.2,5.9,57.6,37.0,17.0,-38.4,No miembro
+Philippines,Philippines,PHL,Asia,Medio-bajo (Q2),Con datos de Claude,17.1,18.3,20.1,20.7,3.6,0.6,8905.0,0.44,45.01,23.09,31.9,49.17,38.8,55.3,36.0,6.3,58.2,39.4,66.0,8.0,No miembro
+México,Mexico,MEX,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,16.7,17.8,20.1,21.4,4.7,1.3,15810.0,0.63,44.97,21.08,33.95,50.36,29.7,51.7,21.3,9.7,55.6,38.8,68.0,10.9,Miembro OCDE
+Ecuador,Ecuador,ECU,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,17.0,17.7,19.5,20.3,3.3,0.8,9820.0,0.58,38.63,38.64,22.73,49.38,37.3,53.7,24.9,10.1,58.8,37.1,58.0,-0.8,No miembro
+Brasil,Brazil,BRA,América Latina y el Caribe,Medio-alto (Q3),Con datos de Claude,15.6,17.1,19.1,20.2,4.6,1.1,15156.0,0.96,57.35,11.52,31.12,51.18,35.3,51.9,24.5,11.0,61.0,37.2,50.0,-9.6,No miembro
+Moldova,Moldova,MDA,Europa,Medio-bajo (Q2),Con datos de Claude,16.6,17.0,18.5,19.1,2.5,0.6,7838.0,1.45,36.7,25.14,38.16,50.77,22.6,49.9,20.8,6.3,65.8,37.5,39.0,-23.2,No miembro
+Albania,Albania,ALB,Europa,Medio-alto (Q3),Con datos de Claude,15.8,16.5,18.5,19.2,3.4,0.7,12792.0,1.02,42.01,20.97,37.02,48.41,18.9,42.5,17.5,6.8,61.3,41.0,31.0,-30.3,No miembro
+El Salvador,El Salvador,SLV,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,14.6,16.2,18.3,20.1,5.5,1.8,9438.0,0.59,43.34,27.67,28.99,52.38,26.7,52.8,22.8,9.4,55.6,40.4,79.0,18.5,No miembro
+Azerbaijan,Azerbaijan,AZE,Asia,Medio-alto (Q3),Con datos de Claude,14.2,15.5,17.7,18.7,4.5,1.0,17034.0,0.43,36.25,18.88,44.87,48.58,18.9,43.0,16.2,8.5,53.8,33.3,1.0,-62.9,No miembro
+India,India,IND,Asia,Medio-bajo (Q2),Con datos de Claude,14.2,15.7,17.6,18.5,4.3,0.9,7350.0,0.3,44.14,19.95,35.92,51.87,33.3,45.6,20.3,10.0,43.3,32.8,87.0,22.3,No miembro
+Romania,Romania,ROU,Europa,Medio-alto (Q3),Con datos de Claude,15.3,16.2,17.5,18.0,2.7,0.5,26334.0,1.37,38.96,18.05,42.99,47.88,21.1,40.4,16.7,6.2,58.6,36.3,49.0,-16.5,No miembro
+Türkiye,Türkiye,TUR,Asia,Medio-alto (Q3),Con datos de Claude,13.4,14.6,17.4,18.9,5.5,1.5,27407.0,0.64,40.37,16.29,43.34,50.0,19.3,42.6,15.4,7.7,52.1,38.0,55.0,-8.0,Miembro OCDE
+Mongolia,Mongolia,MNG,Asia,Medio-alto (Q3),Con datos de Claude,12.6,14.3,16.7,17.9,5.3,1.2,13234.0,1.37,32.84,34.11,33.05,57.44,20.2,45.1,20.3,6.3,51.3,38.9,61.0,-5.4,No miembro
+China,China,CHN,Asia,Medio-alto (Q3),Sin datos de Claude,15.4,16.3,16.4,17.5,2.1,1.1,18921.0,,,,,,,,,,,,,,No miembro
+Guatemala,Guatemala,GTM,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,13.7,14.8,16.4,17.3,3.6,0.9,8193.0,0.37,39.3,32.03,28.67,51.75,33.0,54.4,23.5,10.7,55.8,37.3,86.0,18.3,No miembro
+Perú,Peru,PER,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,13.4,14.7,16.4,17.3,3.9,0.9,10207.0,1.05,36.17,41.87,21.96,47.58,41.4,52.8,26.9,10.7,56.6,37.5,54.0,-13.7,No miembro
+Kazakhstan,Kazakhstan,KAZ,Asia,Medio-alto (Q3),Con datos de Claude,12.7,13.7,15.9,16.9,4.2,1.0,25138.0,0.71,36.37,23.06,40.57,49.26,21.8,48.0,22.2,6.3,50.1,36.1,45.0,-23.9,No miembro
+Namibia,Namibia,NAM,África,Medio-bajo (Q2),Con datos de Claude,13.0,13.8,15.1,15.4,2.4,0.3,7564.0,0.44,35.85,36.38,27.78,52.91,35.0,,29.7,7.6,62.2,34.5,90.0,17.7,No miembro
+Libya,Libya,LBY,África,Medio-alto (Q3),Sin datos de Claude,12.7,13.7,15.0,15.5,2.8,0.5,12659.0,,,,,,14.9,45.6,18.5,8.6,51.8,33.3,67.0,-4.0,No miembro
+Gabon,Gabon,GAB,África,Medio-alto (Q3),Sin datos de Claude,12.3,13.4,15.0,15.7,3.4,0.7,14825.0,,,,,,,,,,,,121.0,51.2,No miembro
+Botswana,Botswana,BWA,África,Medio-alto (Q3),Con datos de Claude,12.8,13.7,14.8,15.0,2.2,0.2,16105.0,0.52,35.48,37.33,27.19,51.52,37.2,,29.2,6.2,,32.8,91.0,17.9,No miembro
+Egypt,Egypt,EGY,África,Medio-alto (Q3),Con datos de Claude,12.5,13.4,14.8,15.5,3.0,0.7,12968.0,0.36,40.78,28.15,31.07,50.87,23.9,43.9,18.2,8.1,50.6,36.3,84.0,13.0,No miembro
+Nepal,Nepal,NPL,Asia,Bajo (Q1),Con datos de Claude,12.3,13.0,14.2,14.6,2.3,0.4,3229.0,0.41,34.07,31.95,33.98,51.27,23.4,43.5,23.0,6.8,49.4,32.2,83.0,8.2,No miembro
+Indonesia,Indonesia,IDN,Asia,Medio-bajo (Q2),Con datos de Claude,11.7,12.7,14.1,14.8,3.1,0.7,12553.0,0.46,29.41,45.88,24.71,47.51,40.6,53.6,29.2,9.0,60.8,36.2,85.0,11.0,No miembro
+Honduras,Honduras,HND,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,12.4,13.1,14.0,14.5,2.1,0.5,4753.0,0.26,46.47,21.92,31.61,52.74,26.7,54.1,21.0,10.8,61.6,39.2,89.0,13.3,No miembro
+Senegal,Senegal,SEN,África,Bajo (Q1),Con datos de Claude,12.4,12.9,13.9,14.4,2.0,0.5,2941.0,0.41,36.99,34.91,28.1,51.82,30.7,45.7,27.8,7.6,49.6,31.6,101.0,24.5,No miembro
+Tunisia,Tunisia,TUN,África,Medio-bajo (Q2),Con datos de Claude,12.3,12.7,13.5,13.9,1.6,0.4,10682.0,1.4,27.94,51.52,20.54,49.79,23.6,43.0,23.5,7.0,58.5,33.7,64.0,-13.4,No miembro
+Algeria,Algeria,DZA,África,Medio-alto (Q3),Con datos de Claude,11.3,12.0,13.2,13.8,2.5,0.6,13101.0,0.56,21.8,47.12,31.08,47.43,16.6,41.8,19.5,7.7,58.8,33.8,72.0,-6.2,No miembro
+Zambia,Zambia,ZMB,África,Bajo (Q1),Con datos de Claude,11.7,12.3,13.1,13.3,1.6,0.2,3398.0,0.15,36.41,34.72,28.87,54.12,32.9,48.0,23.9,6.2,52.0,32.6,112.0,30.9,No miembro
+Cote D'Ivoire,Cote D'Ivoire,CIV,África,Bajo (Q1),Con datos de Claude,10.8,11.7,13.1,13.7,2.9,0.6,3996.0,0.3,40.62,27.57,31.81,52.94,28.2,48.1,31.3,7.1,44.5,35.0,107.0,28.0,No miembro
+Bolivia,Bolivia,BOL,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,10.9,11.6,12.7,13.3,2.4,0.6,6472.0,0.56,33.71,43.26,23.02,51.56,33.3,54.8,23.7,10.4,55.0,35.8,75.0,-6.1,No miembro
+Iran,Iran,IRN,Asia,Medio-alto (Q3),Sin datos de Claude,9.6,10.7,12.6,12.8,3.2,0.2,17562.0,,,,,,,,,,,,,,No miembro
+Iraq,Iraq,IRQ,Asia,Medio-bajo (Q2),Con datos de Claude,10.3,11.2,12.5,13.0,2.7,0.5,11973.0,0.24,23.54,34.54,41.92,49.44,12.8,42.5,16.1,8.7,48.6,36.2,73.0,-9.4,No miembro
+Thailand,Thailand,THA,Asia,Medio-alto (Q3),Con datos de Claude,9.1,10.7,12.4,13.4,4.3,1.0,15671.0,0.73,53.12,9.84,37.04,52.54,31.9,49.6,25.6,9.4,48.6,36.6,76.0,-3.9,No miembro
+Paraguay,Paraguay,PRY,América Latina y el Caribe,Medio-bajo (Q2),Con datos de Claude,10.1,11.0,12.2,12.6,2.5,0.4,9634.0,0.59,48.79,17.3,33.91,52.29,32.4,52.9,23.1,10.6,59.3,38.6,74.0,-9.3,No miembro
+Nicaragua,Nicaragua,NIC,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,10.0,10.7,11.8,12.5,2.5,0.7,4868.0,,,,,,26.6,54.5,22.3,9.5,58.1,34.1,81.0,-3.1,No miembro
+Morocco,Morocco,MAR,África,Medio-bajo (Q2),Con datos de Claude,10.5,10.9,11.7,12.0,1.5,0.3,8349.0,0.9,34.51,34.89,30.6,47.71,25.2,42.8,24.1,7.0,52.5,37.0,69.0,-15.9,No miembro
+Gambia,Gambia,GMB,África,Bajo (Q1),Sin datos de Claude,10.6,10.9,11.4,11.5,0.9,0.1,1766.0,,,,,,22.4,,34.2,5.2,,,102.0,15.4,No miembro
+Pakistan,Pakistan,PAK,Asia,Medio-bajo (Q2),Con datos de Claude,9.7,10.3,11.4,11.9,2.2,0.5,5412.0,0.31,40.32,29.74,29.94,50.69,31.1,51.8,25.8,9.0,36.4,34.1,93.0,7.2,No miembro
+Angola,Angola,AGO,África,Medio-bajo (Q2),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,4444.0,0.1,37.46,28.51,34.02,54.54,33.8,49.5,27.1,8.6,40.8,37.4,118.0,29.3,No miembro
+Madagascar,Madagascar,MDG,África,Bajo (Q1),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,1268.0,0.1,45.5,25.59,28.91,52.27,30.6,45.0,29.3,7.9,54.6,37.7,116.0,27.3,No miembro
+Malawi,Malawi,MWI,África,Bajo (Q1),Sin datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,1287.0,,,,,,34.5,44.1,24.4,7.6,45.3,32.0,129.0,40.3,No miembro
+Mozambique,Mozambique,MOZ,África,Bajo (Q1),Con datos de Claude,8.9,9.7,10.9,11.4,2.5,0.5,963.0,0.08,31.88,43.32,24.8,52.13,37.0,51.4,28.8,8.3,43.0,36.1,122.0,33.3,No miembro
+Guyana,Guyana,GUY,América Latina y el Caribe,,Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,,,,,,,32.5,,21.2,7.4,58.5,36.2,77.0,-14.3,No miembro
+Surinam,Suriname,SUR,América Latina y el Caribe,,Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,,,,,,,31.3,,27.6,4.6,,37.3,65.0,-26.3,No miembro
+Venezuela,Venezuela,VEN,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,8.3,9.0,10.3,11.3,3.0,1.0,5305.0,,,,,,,,,,,,,,No miembro
+Benin,Benin,BEN,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,2419.0,0.39,39.95,27.03,33.02,47.37,33.8,51.8,32.2,9.9,40.3,37.4,104.0,6.8,No miembro
+Burkina Faso,Burkina Faso,BFA,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1658.0,0.15,30.98,38.76,30.26,52.6,34.0,47.7,23.8,9.1,39.8,36.6,124.0,26.8,No miembro
+Ghana,Ghana,GHA,África,Medio-bajo (Q2),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,4387.0,0.38,37.78,29.57,32.64,54.68,30.5,48.0,28.5,6.6,47.2,34.7,97.0,-0.2,No miembro
+Guinea,Guinea,GIN,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1685.0,,,,,,29.3,,28.2,7.8,35.3,35.2,125.0,27.8,No miembro
+Guinea-Bissau,Guinea-Bissau,GNB,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1548.0,,,,,,,,,,,,,,No miembro
+Liberia,Liberia,LBR,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,788.0,,,,,,29.6,,27.8,9.7,,41.0,119.0,21.8,No miembro
+Mali,Mali,MLI,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1324.0,,,,,,29.8,,27.6,8.7,39.6,29.5,131.0,33.8,No miembro
+Mauritania,Mauritania,MRT,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,3215.0,,,,,,22.6,,22.6,7.8,,36.7,109.0,11.8,No miembro
+Niger,Niger,NER,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,979.0,,,,,,25.9,,28.5,11.2,,36.1,135.0,37.8,No miembro
+Nigeria,Nigeria,NGA,África,Medio-bajo (Q2),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,5084.0,0.24,47.64,17.63,34.73,51.7,28.3,51.0,35.0,6.9,41.2,36.8,96.0,-1.2,No miembro
+Sierra Leone,Sierra Leone,SLE,África,Bajo (Q1),Sin datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1411.0,,,,,,26.2,,29.7,9.7,45.4,40.0,120.0,22.8,No miembro
+Togo,Togo,TGO,África,Bajo (Q1),Con datos de Claude,8.7,9.3,10.1,10.4,1.7,0.3,1768.0,0.22,39.53,26.3,34.17,52.28,31.9,,27.0,9.1,40.4,37.8,117.0,19.8,No miembro
+Myanmar,Myanmar,MMR,Asia,Medio-bajo (Q2),Sin datos de Claude,8.4,9.1,10.0,10.4,2.0,0.4,5414.0,,,,,,16.2,41.7,22.0,9.4,44.9,32.0,106.0,8.8,No miembro
+Lesotho,Lesotho,LSO,África,Bajo (Q1),Sin datos de Claude,8.8,9.1,9.8,9.9,1.1,0.1,2083.0,,,,,,,,,,,,114.0,10.5,No miembro
+Belarus,Belarus,BLR,Europa,Medio-alto (Q3),Sin datos de Claude,7.6,8.4,9.6,10.3,2.7,0.7,19162.0,,,,,,,,,,,,,,No miembro
+Kyrgyzstan,Kyrgyzstan,KGZ,Asia,Medio-bajo (Q2),Con datos de Claude,7.6,8.2,9.5,10.0,2.4,0.5,4558.0,0.35,32.53,22.76,44.71,50.95,19.4,50.5,22.7,7.3,44.2,33.3,71.0,-31.6,No miembro
+Russia,Russia,RUS,Europa,Medio-alto (Q3),Sin datos de Claude,7.6,8.0,9.5,9.9,2.3,0.4,25632.0,,,,,,,,,,,,,,No miembro
+Ukraine,Ukraine,UKR,Europa,Medio-bajo (Q2),Con datos de Claude,9.1,9.0,9.4,9.5,0.4,0.1,7532.0,0.78,40.61,18.77,40.61,48.9,23.7,48.1,20.2,7.0,59.1,38.4,63.0,-41.3,No miembro
+Kenya,Kenya,KEN,África,Bajo (Q1),Con datos de Claude,7.8,8.1,8.7,8.9,1.1,0.2,3509.0,0.34,51.15,18.8,30.05,54.61,33.4,47.6,25.0,5.9,53.1,34.2,92.0,-18.2,No miembro
+Cameroon,Cameroon,CMR,África,Bajo (Q1),Con datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,2994.0,0.38,32.4,41.1,26.5,55.19,34.5,50.1,29.1,8.1,48.9,35.9,111.0,4.1,No miembro
+Central African Republic,Central African Republic,CAF,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,736.0,,,,,,,,,,,,133.0,26.1,No miembro
+Chad,Chad,TCD,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,1307.0,,,,,,,,32.5,13.2,,,134.0,27.1,No miembro
+Congo,Congo,COG,África,Bajo (Q1),Con datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,3924.0,0.24,33.77,31.38,34.85,53.34,28.7,,30.2,9.5,50.6,34.2,108.0,1.1,No miembro
+Congo (DRC),Congo (DRC),COD,África,Bajo (Q1),Sin datos de Claude,7.0,7.8,8.7,9.1,2.1,0.4,892.0,,,,,,24.7,49.0,31.0,7.8,39.3,35.2,127.0,20.1,No miembro
+Haití,Haiti,HTI,América Latina y el Caribe,Bajo (Q1),Con datos de Claude,7.1,7.6,8.5,8.9,1.8,0.4,1526.0,0.14,29.88,29.3,40.81,52.26,20.7,48.9,30.6,6.9,41.2,34.2,100.0,-10.2,No miembro
+Zimbabwe,Zimbabwe,ZWE,África,Bajo (Q1),Con datos de Claude,6.9,7.6,8.5,8.9,2.0,0.4,1612.0,0.2,38.14,39.57,22.29,57.63,41.1,48.9,24.1,9.4,55.8,34.4,113.0,2.8,No miembro
+Bangladesh,Bangladesh,BGD,Asia,Medio-bajo (Q2),Con datos de Claude,6.5,7.1,7.8,8.0,1.5,0.2,5066.0,0.11,36.45,27.07,36.48,50.75,21.6,47.9,23.8,9.0,36.8,33.5,94.0,-21.7,No miembro
+Laos,Laos,LAO,Asia,Medio-bajo (Q2),Sin datos de Claude,6.0,6.7,7.8,8.4,2.4,0.6,7270.0,,,,,,22.7,,36.8,5.2,,35.7,110.0,-1.9,No miembro
+Papua New Guinea,Papua New Guinea,PNG,Oceanía,,Sin datos de Claude,7.2,7.3,7.7,7.6,0.4,-0.1,,,,,,,39.5,,28.9,8.4,41.4,30.0,128.0,6.4,No miembro
+Burundi,Burundi,BDI,África,Bajo (Q1),Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,689.0,,,,,,24.9,,30.9,8.2,,34.0,132.0,16.3,No miembro
+Eritrea,Eritrea,ERI,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,,,,,,,,,No miembro
+Ethiopia,Ethiopia,ETH,África,Bajo (Q1),Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,2153.0,,,,,,28.2,43.0,21.4,7.9,42.4,41.3,126.0,10.3,No miembro
+Somalia,Somalia,SOM,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,15.7,45.8,25.9,7.6,44.4,33.0,99.0,-16.7,No miembro
+South Sudan,South Sudan,SSD,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,,,,,,,136.0,20.3,No miembro
+Sudan,Sudan,SDN,África,,Sin datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,,,,,,,23.0,47.0,22.4,8.2,52.2,33.0,130.0,14.3,No miembro
+Tanzania,Tanzania,TZA,África,Bajo (Q1),Con datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,3063.0,0.07,44.55,30.18,25.26,54.86,30.0,44.6,23.1,7.5,46.0,36.0,115.0,-0.7,No miembro
+Uganda,Uganda,UGA,África,Bajo (Q1),Con datos de Claude,6.4,6.8,7.6,8.0,1.6,0.4,2156.0,0.11,42.06,33.12,24.82,56.02,39.2,46.4,25.8,6.8,47.4,36.0,123.0,7.3,No miembro
+Syria,Syria,SYR,Asia,Bajo (Q1),Sin datos de Claude,6.7,7.1,7.5,7.4,0.7,-0.1,2331.0,,,,,,,,,,,,,,No miembro
+Armenia,Armenia,ARM,Asia,Medio-alto (Q3),Con datos de Claude,6.2,6.6,7.4,7.7,1.5,0.3,13788.0,0.95,46.18,14.08,39.74,48.0,23.7,45.0,22.4,7.3,60.4,37.4,40.0,-79.5,No miembro
+Sri Lanka,Sri Lanka,LKA,Asia,Medio-bajo (Q2),Con datos de Claude,6.2,6.6,7.3,7.6,1.4,0.3,11156.0,0.56,38.98,34.98,26.04,52.19,36.0,49.5,27.7,9.2,56.7,34.8,80.0,-41.6,No miembro
+Uzbekistan,Uzbekistan,UZB,Asia,Medio-bajo (Q2),Con datos de Claude,5.7,6.3,7.2,7.6,1.9,0.4,11265.0,0.3,22.81,32.67,44.52,53.38,17.3,46.0,21.0,7.8,49.9,30.9,78.0,-43.6,No miembro
+Rwanda,Rwanda,RWA,África,Bajo (Q1),Con datos de Claude,6.0,6.3,7.2,7.6,1.6,0.4,2085.0,0.2,41.62,34.76,23.62,55.68,31.9,51.7,28.1,7.8,47.9,33.3,105.0,-16.6,No miembro
+Cuba,Cuba,CUB,América Latina y el Caribe,Medio-bajo (Q2),Sin datos de Claude,5.7,6.1,6.7,6.8,1.1,0.1,7609.0,,,,,,,,,,,,,,No miembro
+Afghanistan,Afghanistan,AFG,Asia,Bajo (Q1),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,1314.0,,,,,,15.1,48.1,23.3,10.3,29.6,33.2,103.0,-21.1,No miembro
+Tajikistan,Tajikistan,TJK,Asia,Medio-bajo (Q2),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,4964.0,,,,,,14.3,53.5,19.9,9.8,27.3,30.9,95.0,-29.1,No miembro
+Turkmenistan,Turkmenistan,TKM,Asia,Medio-alto (Q3),Sin datos de Claude,5.1,5.6,6.1,6.3,1.2,0.2,13486.0,,,,,,,,,,,,,,No miembro
+Cambodia,Cambodia,KHM,Asia,Bajo (Q1),Con datos de Claude,4.6,5.1,5.7,6.1,1.5,0.4,3787.0,0.21,45.64,19.67,34.69,52.29,31.6,49.1,30.3,8.0,45.7,40.1,98.0,-27.4,No miembro

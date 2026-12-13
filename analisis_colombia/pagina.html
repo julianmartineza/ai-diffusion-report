@@ -37,7 +37,7 @@
 <div class="wrap">
 
 <header class="mast">
-  <p class="kicker">Análisis · IA generativa en Colombia · T2 2026</p>
+  <p class="kicker">Análisis · IA generativa en Colombia · T2 2026 · con capítulo OCDE</p>
   <h1>Colombia es el segundo país de América Latina en uso de IA y la usa sobre todo para trabajar y estudiar</h1>
   <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con los datos de uso de Claude (Anthropic Economic Index) y de ChatGPT (OpenAI Signals v3.0), y con el PIB per cápita de cada país para ver dónde está Colombia, qué tan rápido avanza y para qué usa la IA.</p>
   <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · Anthropic · OpenAI · Our World in Data</span><span>Cifras en formato es-CO</span></div>
@@ -54,6 +54,7 @@
       <li><b>Usa más IA de lo que su ingreso predice:</b> por su PIB per cápita se esperaría alrededor de 23,2 %, y está en 25,9 %.</li>
       <li><b>Colombia usa la IA para trabajar más que casi cualquier país, y lo confirman dos fuentes:</b> en ChatGPT, el 37,6 % de los mensajes es de trabajo (puesto 9 de 131; mediana mundial 28,4 %). En Claude, el uso personal es apenas 24,5 %, el 7.º más bajo de 109 países.</li>
       <li><b>En ChatGPT, Colombia delega:</b> 53,2 % de sus mensajes de trabajo piden a la IA hacer una tarea, no solo responder una pregunta (puesto 9 de 115). Además, 60 % de los mensajes vienen de nombres femeninos (puesto 11 de 123).</li>
+      <li><b>En la OCDE, la historia cambia:</b> Colombia es de los últimos en cuántos usan la IA (28 de 34), pero el primero (empatado con Australia) en la porción de ChatGPT que dedica al trabajo. Lo confirma la encuesta de la propia OCDE (<a href="#ocde">ver capítulo</a>).</li>
       <li><b>Muchos usuarios, intensidad media:</b> en ChatGPT por persona, Colombia queda 12 puestos por debajo de lo que predice su adopción. En Claude está donde se espera. Uruguay, Chile y Argentina sacan más uso por persona.</li>
     </ul>
   </div>
@@ -208,11 +209,76 @@
   </div>
 </article>
 
+<!-- ============ Capítulo OCDE ============ -->
+<p class="seccion" id="ocde">Capítulo OCDE · Colombia frente a los 38 países miembros</p>
+<div class="pasa" style="margin-bottom:28px">
+  <h2>En la OCDE, la historia cambia</h2>
+  <ul>
+    <li><b>En América Latina, Colombia va adelante; en la OCDE, va atrás en cuántos usan la IA.</b> Es el puesto 28 de 34 en adopción (Microsoft) y el 32 en uso de ChatGPT por persona.</li>
+    <li><b>Pero es primera en para qué la usa:</b> nadie en la OCDE dedica una porción mayor de ChatGPT al trabajo (37,6 %, empatada con Australia) ni pide más tareas (53,2 %).</li>
+    <li><b>La encuesta de la propia OCDE dice lo mismo:</b> solo 26,6 % de los colombianos usa IA para trabajar (el 10.º más bajo de 38), pero 7,46 % la usa a diario (4.º de 38; promedio 6 %).</li>
+  </ul>
+</div>
+
+<article class="finding card" id="o1">
+  <span class="num">OCDE 1 · POSICIÓN</span>
+  <h2>Colombia está entre los últimos de la OCDE en cuántos usan la IA y entre los primeros en cuánto la usan para trabajar</h2>
+  <p class="sub">Percentil de Colombia dentro de la OCDE en cada indicador (100 = el valor más alto entre los miembros con dato; 50 = la mediana).</p>
+  <div class="leyenda"><span><i style="background:var(--s1)"></i>Cuántos usan y con qué intensidad</span><span><i style="background:var(--res)"></i>Para qué la usan</span></div>
+  <div class="chart md" id="co1"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras divergentes desde la mediana:</b> el mensaje es la desviación de Colombia respecto al país típico de la OCDE, y se grafica directamente (Essentials p.128-129). Se usan percentiles porque las fuentes tienen unidades distintas y no se pueden poner en un mismo eje de valores (Essentials p.139: normalizar). Dos colores separan las dos preguntas: cuántos y para qué.</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>En las cuatro medidas de cuántos usan la IA y con qué intensidad, Colombia queda en el percentil 24 o menos. En las cuatro de para qué la usa, queda en el 92 o más: 1.ª en % de ChatGPT para trabajo (empatada con Australia) y en pedir tareas, 1.ª en menor uso personal de Claude y 4.ª en uso diario para trabajar. Solo en crecimiento está en la mitad (18.ª de 34).</p></div>
+    <div><h3>Qué significa</h3><p>La OCDE titula su estudio "la adopción es amplia pero superficial". Colombia es lo contrario: la adopción es estrecha, pero profunda. El reto no es convencer a los que ya usan la IA, sino llegar a los que no la usan. Ahí pesan la conectividad, el ingreso y la formación.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Un percentil no dice cuánta distancia hay: el 1.º puede estar a décimas del 2.º. La encuesta de la OCDE tiene márgenes de error amplios (ver OCDE 3). Las fuentes de uso cubren 34 de los 38 miembros, y la encuesta los 38.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="to1"></div></details>
+  <p class="source">Fuentes: Microsoft AI Diffusion T2 2026; Anthropic Economic Index (jun. 2026); OpenAI Signals v3.0 (abr.-sep. 2026); OCDE, Global Economic Survey on AI (Filippucci et al., 2026, Figura 1 y prensa). Percentil = 100 × (N − puesto) / (N − 1).</p>
+</article>
+
+<article class="finding card" id="o2">
+  <span class="num">OCDE 2 · CORRELACIÓN</span>
+  <h2>En la OCDE, tener más usuarios no implica usar más la IA para trabajar, y Colombia es el caso extremo</h2>
+  <p class="sub" id="subo2">Cada punto es un país de la OCDE: % de la población que usó IA (Microsoft) frente al % de mensajes de ChatGPT que son de trabajo.</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-o2="oai_work" aria-pressed="true">ChatGPT: % de trabajo</button>
+    <button class="btn" data-o2="oai_doing" aria-pressed="false">ChatGPT: % que pide hacer tareas</button>
+    <button class="btn" data-o2="personal" aria-pressed="false">Claude: % personal</button>
+  </div>
+  <div class="leyenda"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>Otros latinoamericanos de la OCDE</span><span><i style="background:var(--ctx)"></i>Resto de la OCDE</span><span>╌ <span id="ro2"></span></span></div>
+  <div class="chart" id="co2"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Dispersión con tendencia:</b> la pregunta es si dos medidas van juntas y quién se aparta (Camm p.128-130). Aquí la línea es casi plana: dentro de la OCDE, el número de usuarios dice poco sobre para qué se usa la IA. Eso hace más visible a Colombia.</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Colombia tiene la adopción más baja del grupo que más usa la IA para trabajar: 25,9 % de usuarios frente a una mediana OCDE de 32,7 %, y 37,6 % de mensajes de trabajo frente a 28,5 %. Al pedir tareas, la distancia es mayor: 53,2 % frente a 42,6 %. En la OCDE, las dos medidas casi no se relacionan (r = 0,14 y −0,26).</p></div>
+    <div><h3>Qué significa</h3><p>Los demás latinoamericanos de la OCDE (Chile, México, Costa Rica) se parecen a Colombia: menos usuarios, más orientados a tareas. Es un patrón regional que en Colombia es más marcado. Para una empresa colombiana, el usuario de IA promedio ya es un usuario "de trabajo": la formación debe partir de ahí.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>ChatGPT excluye cuentas empresariales, y en los países ricos más uso laboral puede ir por esas cuentas. Eso bajaría su % de trabajo en estos datos. Parte de la diferencia puede deberse a eso y no a un uso distinto.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="to2"></div></details>
+  <p class="source">Fuentes: Microsoft AI Diffusion T2 2026; OpenAI Signals v3.0 (abr.-sep. 2026); Anthropic Economic Index (jun. 2026). 34 miembros con datos (sin Estonia, Islandia, Letonia ni Luxemburgo).</p>
+</article>
+
+<article class="finding card" id="o3">
+  <span class="num">OCDE 3 · ENCUESTA</span>
+  <h2>La encuesta de la OCDE pone a Colombia 4.ª en uso diario para trabajar, pero ese puesto tiene un margen de error amplio</h2>
+  <p class="sub">Global Economic Survey on AI (OCDE, con Google e Ipsos), febrero a julio de 2026: personas de 18 años o más.</p>
+  <div id="to3"></div>
+  <details class="why"><summary>Por qué una tabla</summary>
+    <p>Solo hay cifras exactas para Colombia y rangos para la OCDE: las de otros países están solo en las gráficas del documento. Una gráfica con valores leídos a ojo daría una precisión falsa. Con valores individuales y rangos, lo indicado es una tabla (Essentials p.125; Camm p.117).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>66,9 % de los colombianos encuestados ha usado IA, en línea con la mayoría de la OCDE (60-75 %). 26,6 % la usa para trabajar, cerca del piso del rango OCDE (19-41 %). 7,46 % la usa a diario para trabajar, por encima del promedio (6 %).</p></div>
+    <div><h3>Qué significa</h3><p>Es la tercera fuente independiente que muestra la misma forma: menos personas usan la IA para trabajar, pero las que la usan lo hacen a diario. En los países de ingreso alto y medio-alto, la OCDE encuentra que las barreras principales son la privacidad (~29 % de los usuarios) y el riesgo de sesgos (~28 %), no la falta de formación.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Colombia lleva asterisco: su muestra se aleja de la población en nivel educativo. Fue solo en línea, con 79 % de penetración de internet, así que deja por fuera a quienes no están conectados y probablemente infla el uso. La OCDE advierte que solo difieren de forma significativa los países lejanos en el ranking: "4.ª" se lee como "en el grupo alto".</p></div>
+  </div>
+  <p class="source">Fuente: Filippucci, F. et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI", <i>OECD Artificial Intelligence Papers</i>, N.º 71, OECD Publishing, París, <a href="https://doi.org/10.1787/ab2795bf-en">doi.org/10.1787/ab2795bf-en</a> (CC BY 4.0). Cifras exactas de Colombia según La República (dic. 2026); puestos leídos del orden de la Figura 1.</p>
+</article>
+
 <!-- ============ Explorador ============ -->
 <p class="seccion">Explorador</p>
 <article class="card finding" id="explorador">
   <h2 style="margin-top:0">Explora los 146 países con todas las métricas</h2>
-  <p class="sub">Filtra por región, grupo de ingreso o disponibilidad de datos de Claude, elige la métrica y cómo agrupar. Colombia siempre va resaltada cuando está en la selección.</p>
+  <p class="sub">Filtra por pertenencia a la OCDE, región, grupo de ingreso o disponibilidad de datos de Claude, elige la métrica y cómo agrupar. Colombia siempre va resaltada cuando está en la selección.</p>
   <div id="filtros"></div>
   <div class="ctrl">
     <span><label for="met">Métrica</label><select id="met"></select></span>
@@ -220,6 +286,7 @@
       <option value="pais">Países (ranking)</option>
       <option value="region">Mediana por región</option>
       <option value="ingreso">Mediana por grupo de ingreso</option>
+      <option value="ocde">Mediana OCDE vs resto</option>
     </select></span>
   </div>
   <div class="resumen" id="resumen"></div>
@@ -248,6 +315,7 @@
   <p><b>Fuentes.</b>
   Microsoft AI Economy Institute, <i>AI Diffusion Report</i> S1 2025, S2 2025, T1 2026 y T2 2026 ·
   Anthropic, <a href="https://www.anthropic.com/economic-index">Anthropic Economic Index</a> (junio 2026) ·
+  Filippucci, F. et al. (2026), <a href="https://doi.org/10.1787/ab2795bf-en">"AI adoption is widespread but still shallow"</a>, OECD AI Papers N.º 71 (CC BY 4.0) ·
   Chatterji, Cunningham, Deming, Hitzig, Johnston, Richmond, Ong, Shan y Wadman, <a href="https://openai.com/signals/data-download/">OpenAI Signals v3.0</a> (OpenAI, 2026; CC BY 4.0) ·
   Our World in Data, <a href="https://github.com/owid/co2-data">owid/co2-data</a> (PIB y población, Maddison Project) ·
   Estudios empresariales: ver la tabla del hallazgo 6.</p>
@@ -288,6 +356,10 @@ const SUB4 = {mezcla:"Distribución de las conversaciones con Claude por propós
 const SUB5 = {disp:"Eje X: % de la población que usó IA (Microsoft). Eje Y: índice de uso de Claude por persona (1 = uso proporcional a su población en edad de trabajar; escala logarítmica).",
   rank:"Índice de uso de Claude por persona en América Latina (1 = uso proporcional a su población en edad de trabajar).",
   chatgpt:"Puestos por encima (+) o por debajo (−) de lo que predice la adopción de cada país, en el ranking de uso de ChatGPT por persona (T3 2026, 136 países). Sin Surinam ni Guyana, cuyas cifras de Microsoft parecen estimadas."};
+const SUBO2 = {oai_work:"Cada punto es un país de la OCDE: % de la población que usó IA (Microsoft) frente al % de mensajes de ChatGPT que son de trabajo.",
+  oai_doing:"Cada punto es un país de la OCDE: % de la población que usó IA (Microsoft) frente al % de mensajes de trabajo en ChatGPT que piden hacer una tarea.",
+  personal:"Cada punto es un país de la OCDE: % de la población que usó IA (Microsoft) frente al % de conversaciones personales en Claude (aquí, más abajo es más orientado al trabajo)."};
+estado.o2 = "oai_work";
 
 // ---------------- KPIs
 function kpis(){
@@ -510,6 +582,57 @@ function h6b(){
   document.getElementById("t6b").innerHTML = tabla(["Indicador","Base","Colombia","Puesto","Mediana AL","Mediana mundial"], IND.map(x=>[x[1], x[2], pc(col[x[0]]), rk(x[0]), pc(med(lat.map(r=>r[x[0]]))), pc(med(FILAS.map(r=>r[x[0]])))]));
 }
 
+// ---------------- Capítulo OCDE
+const OC = FILAS.filter(r=>r.ocde==="Miembro OCDE");
+function puesto(k, asc){ const vs = OC.filter(r=>r[k]!=null); const c = col[k]; return {p: vs.filter(r=> asc ? r[k]<c : r[k]>c).length+1, n: vs.length}; }
+function o1(){
+  const pct = (x)=> Math.round(100*(x.n-x.p)/(x.n-1));
+  const IND = [
+    ["Uso de IA, Microsoft", puesto("q2_26"), "a"],
+    ["Uso de ChatGPT por persona", puesto("oai_rank", true), "a"],
+    ["Índice de uso de Claude por persona", puesto("aui"), "a"],
+    ["Usa IA para trabajar, encuesta OCDE", {p:29, n:38}, "a"],
+    ["Usa IA a diario para trabajar, encuesta OCDE", {p:4, n:38}, "b"],
+    ["ChatGPT: % de mensajes de trabajo", puesto("oai_work"), "b"],
+    ["ChatGPT: % de trabajo que pide tareas", puesto("oai_doing"), "b"],
+    ["Claude: menor % de uso personal", puesto("personal", true), "b"],
+  ];
+  const it = IND.map(x=>({l:x[0], v:pct(x[1]), p:x[1], g:x[2]})).reverse();
+  const o = baseOpt(); o.grid.right=72; o.grid.left=12; o.grid.bottom=28;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}};
+  o.tooltip.formatter=(ps)=>{ const x = it[ps[0].dataIndex]; return `<b>${x.l}</b><br>Percentil ${x.v} · puesto ${x.p.p} de ${x.p.n}`; };
+  const angosto = innerWidth < 640;
+  o.yAxis = axC(it.map(x=>x.l), {axisLabel:{color:v("--ink-2"),fontSize: angosto?10.5:12,interval:0,width: angosto?120:260,overflow:"break"}});
+  o.xAxis = axV({min:0, max:100, name:"percentil dentro de la OCDE (50 = mediana)", nameLocation:"middle", nameGap:28});
+  o.series = [{type:"bar", barMaxWidth:20, data: it.map(x=>({value:[x.v-50, x.l], itemStyle:{color: x.g==="b"?v("--res"):v("--s1"), borderRadius: x.v>=50?[0,4,4,0]:[4,0,0,4]}, label:{position: x.v>=50?"right":"insideLeft", color: x.v<50?"#fff":v("--ink-2")}})),
+    encode:{x:0,y:1}, label:{show:!angosto, color:v("--ink-2"), fontSize:11.5, formatter:(p)=>`${it[p.dataIndex].p.p}.º de ${it[p.dataIndex].p.n}`}}];
+  o.xAxis = axV({min:-50, max:50, interval:25, name:"percentil dentro de la OCDE (centro = mediana)", nameLocation:"middle", nameGap:28, axisLabel:{color:v("--muted"),formatter:(x)=>String(x+50)}});
+  o.series[0].markLine = {silent:true, symbol:"none", lineStyle:{color:v("--axis"),type:"solid",width:1}, label:{show:false}, data:[{xAxis:0}]};
+  ch("co1").setOption(o, true);
+  document.getElementById("to1").innerHTML = tabla(["Indicador","Puesto de Colombia","Países","Percentil"], IND.map(x=>[x[0], x[1].p, x[1].n, pct(x[1])]));
+}
+function o2(){
+  const k = estado.o2; document.getElementById("subo2").textContent = SUBO2[k];
+  const pts = OC.filter(r=>r[k]!=null).map(r=>({x:r.q2_26, y:r[k], p:r.pais, grupo: r.iso==="COL"?"col":(r.region===LAT?"lat":"otro")}));
+  disp("co2", pts, {xn:"% que usó IA, T2 2026 (Microsoft)", yn: MX[k].t, fx:pc, fxa:(x)=>x+" %", fy:pc, fya:(y)=>y+" %", xmin:15, xmax:55, rEl:"ro2", colPos:"top",
+    etiquetas:["Chile","México","Costa Rica"]});
+  // etiquetar también algunos países de referencia de la OCDE
+  const c = ch("co2"), op = c.getOption();
+  const ref = ["Australia","Estados Unidos","Irlanda","Noruega","Japón","España","Turquía"];
+  op.series[0].label = {show:true, position:"right", color:v("--muted"), fontSize:10.5, formatter:(p)=> ref.includes(p.data.p) ? p.data.p : ""};
+  c.setOption(op, true);
+  const med_ = med(OC.map(r=>r[k]));
+  document.getElementById("to2").innerHTML = `<p>Mediana OCDE: ${pc(med_)}.</p>` + tabla(["País","Uso IA (Microsoft)", MX[k].t], OC.filter(r=>r[k]!=null).sort((a,b)=>b[k]-a[k]).map(r=>[r.pais, pc(r.q2_26), pc(r[k])]));
+}
+function o3(){
+  const F = [["Ha usado IA generativa (cualquier propósito)","66,9 %","La mayoría de la OCDE: 60-75 %","—"],
+    ["Usa IA para trabajar (cualquier frecuencia)","26,6 %","Rango OCDE: 19-41 %","29.º de 38 (10.º más bajo)"],
+    ["Usa IA a diario para trabajar","7,46 %","Promedio OCDE: 6 %","4.º de 38"],
+    ["Tamaño de muestra en Colombia","~1.000","1.000 a 2.000 por país","—"],
+    ["Modo de encuesta en Colombia","En línea","Internet: 79 % de la población","Muestra con asterisco (*)"]];
+  document.getElementById("to3").innerHTML = tabla(["Indicador","Colombia","Referencia OCDE","Puesto"], F);
+}
+
 // ---------------- H6 (tabla)
 function h6(){
   const F = [
@@ -530,8 +653,8 @@ const MX = {q2_26:{t:"Uso de IA T2 2026 (%)", f:pc}, g12:{t:"Crecimiento S1 2025
 const selMet = document.getElementById("met");
 selMet.innerHTML = Object.entries(MX).map(([k,m])=>`<option value="${k}">${m.t}</option>`).join("");
 selMet.onchange = explorar; document.getElementById("vista").onchange = explorar;
-AVD.cargar(FILAS, {dims:["region","ingreso","claude"]});
-AVD.barra(document.getElementById("filtros"), {dims:["region","ingreso","claude"], etiquetas:{region:"Región", ingreso:"Ingreso (cuartil PIB pc)", claude:"Datos de Claude"}});
+AVD.cargar(FILAS, {dims:["ocde","region","ingreso","claude"]});
+AVD.barra(document.getElementById("filtros"), {dims:["ocde","region","ingreso","claude"], etiquetas:{ocde:"OCDE", region:"Región", ingreso:"Ingreso (cuartil PIB pc)", claude:"Datos de Claude"}});
 function explorar(){
   const k = selMet.value, M = MX[k], vista = document.getElementById("vista").value;
   const fs = AVD.filas().filter(r=>r[k]!=null);
@@ -548,7 +671,7 @@ function explorar(){
   } else {
     const gr = AVD.agrupar(fs, vista, {m:(gg)=>med(gg.map(r=>r[k])), n:"cuenta"});
     it = gr.map(x=>({p:`${x.clave} (n=${x.n})`, v:x.m, c: col && fs.includes(col) && String(col[vista])===x.clave, n:x.n})).sort((a,b)=>a.v-b.v);
-    cab = [vista==="region"?"Región":"Grupo de ingreso","Países","Mediana"]; filasT = gr.map(x=>[x.clave, x.n, M.f(x.m)]);
+    cab = [vista==="region"?"Región":(vista==="ocde"?"Grupo":"Grupo de ingreso"),"Países","Mediana"]; filasT = gr.map(x=>[x.clave, x.n, M.f(x.m)]);
   }
   o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0,width:190,overflow:"truncate", formatter:(s)=> s.startsWith("Colombia")?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
   const vals = it.map(x=>x.v); const neg = vals.some(x=>x<0);
@@ -559,14 +682,15 @@ function explorar(){
   const m = med(fs.map(r=>r[k]));
   if (!fs.length){ document.getElementById("resumen").innerHTML = "Ningún país de la selección tiene dato para esta métrica (los países sin datos de Claude no tienen las métricas de Claude)."; ch("cx").clear(); document.getElementById("tx").innerHTML=""; return; }
   document.getElementById("resumen").innerHTML = `Selección: <b>${fs.length} países</b> con dato · mediana <b>${M.f(m)}</b>` +
-    (posCol>=0 ? ` · Colombia: <b>${M.f(col[k])}</b>, puesto <b>${posCol+1} de ${fs.length}</b>` : " · Colombia no está en la selección") +
+    (posCol>=0 ? ` · Colombia: <b>${M.f(col[k])}</b>, puesto <b>${fs.filter(r=>r[k]>col[k]).length+1} de ${fs.length}</b>${fs.some(r=>r.iso!=="COL"&&r[k]===col[k])?" (empatado)":""}` : " · Colombia no está en la selección") +
     (vista!=="pais" ? " · Las barras con menos de 5 países van atenuadas." : "");
   document.getElementById("tx").innerHTML = tabla(cab, filasT);
 }
 AVD.alCambiar(explorar);
 
 // ---------------- tema y arranque
-function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); h6b(); explorar(); }
+function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); h6b(); o1(); o2(); explorar(); }
+tabs("o2", (x)=>{estado.o2=x; o2();});
 tabs("h1", (x)=>{estado.h1=x; h1();}); tabs("h2", (x)=>{estado.h2=x; h2();}); tabs("h3", (x)=>{estado.h3=x; h3();});
 tabs("h4", (x)=>{estado.h4=x; h4();}); tabs("h5", (x)=>{estado.h5=x; h5();});
 (function(){ const bar=document.createElement("div"); bar.className="toolbar"; const b=document.createElement("button"); b.className="btn"; b.textContent="◐ Tema";
@@ -574,5 +698,5 @@ tabs("h4", (x)=>{estado.h4=x; h4();}); tabs("h5", (x)=>{estado.h5=x; h5();});
   bar.appendChild(b); document.body.appendChild(bar); })();
 matchMedia("(prefers-color-scheme: dark)").addEventListener("change", todo);
 addEventListener("resize", ()=>document.querySelectorAll(".chart,.spark").forEach(el=>{const c=echarts.getInstanceByDom(el); c&&c.resize();}));
-h6(); todo();
+h6(); o3(); todo();
 </script></body></html>
