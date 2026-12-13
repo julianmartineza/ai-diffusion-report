@@ -39,8 +39,8 @@
 <header class="mast">
   <p class="kicker">Análisis · IA generativa en Colombia · T2 2026</p>
   <h1>Colombia es el segundo país de América Latina en uso de IA y la usa sobre todo para trabajar y estudiar</h1>
-  <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con el Anthropic Economic Index (uso de Claude en 109 de ellas) y el PIB per cápita de cada país para ver dónde está Colombia, qué tan rápido avanza y para qué usa la IA.</p>
-  <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · Anthropic · Our World in Data</span><span>Cifras en formato es-CO</span></div>
+  <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con los datos de uso de Claude (Anthropic Economic Index) y de ChatGPT (OpenAI Signals v3.0), y con el PIB per cápita de cada país para ver dónde está Colombia, qué tan rápido avanza y para qué usa la IA.</p>
+  <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · Anthropic · OpenAI · Our World in Data</span><span>Cifras en formato es-CO</span></div>
 </header>
 
 <section class="kpis" id="kpis"></section>
@@ -52,8 +52,9 @@
       <li><b>1 de cada 4 colombianos de 15 a 64 años (25,9 %) usó IA generativa en el T2 2026.</b> El promedio mundial es 18,8 % y el del Sur Global, 16,2 %.</li>
       <li><b>Es el 2.º de América Latina y el Caribe, detrás de Costa Rica (29,7 %), y le está recortando distancia:</b> la brecha bajó de 4,7 a 3,8 puntos en cuatro mediciones.</li>
       <li><b>Usa más IA de lo que su ingreso predice:</b> por su PIB per cápita se esperaría alrededor de 23,2 %, y está en 25,9 %.</li>
-      <li><b>En Claude, el uso personal es de los más bajos del mundo:</b> 24,5 % de las conversaciones, el 7.º valor más bajo de 109 países. El resto es trabajo (45,4 %) y estudio (30,1 %). Perú, Ecuador y Bolivia muestran el mismo patrón.</li>
-      <li><b>La adopción es amplia y la intensidad de uso es la esperada:</b> Colombia usa Claude lo que su adopción general predice. Uruguay, Chile y Argentina tienen menos usuarios de IA, pero los que hay la usan con más intensidad.</li>
+      <li><b>Colombia usa la IA para trabajar más que casi cualquier país, y lo confirman dos fuentes:</b> en ChatGPT, el 37,6 % de los mensajes es de trabajo (puesto 9 de 131; mediana mundial 28,4 %). En Claude, el uso personal es apenas 24,5 %, el 7.º más bajo de 109 países.</li>
+      <li><b>En ChatGPT, Colombia delega:</b> 53,2 % de sus mensajes de trabajo piden a la IA hacer una tarea, no solo responder una pregunta (puesto 9 de 115). Además, 60 % de los mensajes vienen de nombres femeninos (puesto 11 de 123).</li>
+      <li><b>Muchos usuarios, intensidad media:</b> en ChatGPT por persona, Colombia queda 12 puestos por debajo de lo que predice su adopción. En Claude está donde se espera. Uruguay, Chile y Argentina sacan más uso por persona.</li>
     </ul>
   </div>
 </div>
@@ -127,52 +128,74 @@
 <!-- ============ H4 ============ -->
 <article class="finding card" id="h4">
   <span class="num">HALLAZGO 4 · COMPOSICIÓN</span>
-  <h2>En Claude, los colombianos casi no hacen consultas personales: 75 % de su uso es trabajo o estudio</h2>
-  <p class="sub">Distribución de las conversaciones con Claude por propósito. Países de América Latina con datos y la mediana mundial (109 países).</p>
+  <h2>Los colombianos usan la IA para trabajar más que casi nadie: lo confirman Claude y ChatGPT</h2>
+  <p class="sub" id="sub4">Distribución de las conversaciones con Claude por propósito. Países de América Latina con datos y la mediana mundial (109 países).</p>
   <div class="switch"><span class="tag">Ver</span>
-    <button class="btn" data-h4="mezcla" aria-pressed="true">Mezcla de uso</button>
-    <button class="btn" data-h4="ingreso" aria-pressed="false">Uso personal vs ingreso</button>
+    <button class="btn" data-h4="mezcla" aria-pressed="true">Claude: mezcla de uso</button>
+    <button class="btn" data-h4="ingreso" aria-pressed="false">Claude: personal vs ingreso</button>
+    <button class="btn" data-h4="chatgpt" aria-pressed="false">ChatGPT: % de trabajo</button>
   </div>
   <div class="leyenda" id="ley4"></div>
   <div class="chart tall" id="c4"></div>
   <details class="why"><summary>Por qué esta gráfica</summary>
     <p><b>Barras apiladas al 100 %:</b> el mensaje es la composición de cada país, con solo tres partes que suman el todo (Essentials p.126; Camm p.142 la admite con pocas partes). Están ordenadas por uso personal, que es el hallazgo. El trabajo va primero para que su base sea común.</p>
-    <p><b>Pestaña "vs ingreso":</b> dispersión, porque el uso personal sube con el ingreso (r = 0,62) y hay que ver si Colombia se aparta de eso (Camm p.128-130).</p></details>
+    <p><b>Pestaña "vs ingreso":</b> dispersión, porque el uso personal sube con el ingreso (r = 0,62) y hay que ver si Colombia se aparta de eso (Camm p.128-130).</p>
+    <p><b>Pestaña "ChatGPT":</b> barras ordenadas con la mediana mundial como referencia, para ver el puesto de Colombia en una segunda fuente independiente (Camm p.136-137).</p></details>
   <div class="explain">
-    <div><h3>Qué dice el dato</h3><p>Colombia: 45,4 % trabajo, 30,1 % estudio y 24,5 % personal. La mediana mundial de uso personal es 36,2 %. Colombia es el 7.º valor más bajo de 109, y por su ingreso se esperaría 36,2 %: queda 11,7 puntos por debajo. Perú (22,0 %), Ecuador (22,7 %) y Bolivia (23,0 %) tienen el mismo patrón.</p></div>
+    <div><h3>Qué dice el dato</h3><p>En Claude: 45,4 % trabajo, 30,1 % estudio y 24,5 % personal. El uso personal es el 7.º más bajo de 109 países, 11,7 puntos por debajo de lo que predice su ingreso. En ChatGPT, 37,6 % de los mensajes es de trabajo: puesto 9 de 131 y 2.º de la región, detrás de Perú (41,4 %). Perú y Ecuador repiten el patrón en ambas fuentes.</p></div>
     <div><h3>Qué significa</h3><p>En Colombia la IA avanzada se usa como herramienta productiva y de formación, no de entretenimiento. Coincide con Microsoft, que ve el aprendizaje sobrerrepresentado en el Sur Global (+29 % aprendizaje autodirigido y +32 % tareas académicas frente a la mezcla global). Es una señal de demanda de formación y casos de uso laborales.</p></div>
-    <div class="warn"><h3>Cuidado con</h3><p>Es un solo producto (Claude) con una base de usuarios de nicho y temprana: no representa a todos los usuarios de IA del país. La clasificación de propósito la hace un modelo de Anthropic. No se publica el número de conversaciones por país.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Las dos fuentes clasifican el propósito con modelos propios y definiciones distintas: no se comparan las cifras entre sí, solo la posición de Colombia. ChatGPT excluye cuentas empresariales, así que subestima el uso laboral. Ninguna publica el número de conversaciones por país.</p></div>
   </div>
   <details class="data"><summary>Ver los datos</summary><div id="t4"></div></details>
-  <p class="source">Fuente: Anthropic Economic Index, datos por país publicados en anthropic.com/economic-index (actualización del 26 de junio de 2026). Patrón del Sur Global: Microsoft AI Diffusion Report T2 2026, p. 5.</p>
+  <p class="source">Fuentes: Anthropic Economic Index, datos por país publicados en anthropic.com/economic-index (actualización del 26 de junio de 2026). OpenAI Signals v3.0 (CC BY 4.0), promedio de abril a septiembre de 2026, cuentas de consumo. Patrón del Sur Global: Microsoft AI Diffusion Report T2 2026, p. 5.</p>
 </article>
 
 <!-- ============ H5 ============ -->
 <article class="finding card" id="h5">
   <span class="num">HALLAZGO 5 · CORRELACIÓN</span>
-  <h2>Colombia usa Claude con la intensidad que predice su adopción; Uruguay, Chile y Argentina lo usan más intensamente con menos usuarios</h2>
-  <p class="sub">Eje X: % de la población que usó IA (Microsoft). Eje Y: índice de uso de Claude por persona (1 = uso proporcional a su población en edad de trabajar; escala logarítmica).</p>
+  <h2>Muchos usuarios, intensidad media: en ChatGPT por persona, Colombia queda 12 puestos por debajo de lo que predice su adopción</h2>
+  <p class="sub" id="sub5">Eje X: % de la población que usó IA (Microsoft). Eje Y: índice de uso de Claude por persona (1 = uso proporcional a su población en edad de trabajar; escala logarítmica).</p>
   <div class="switch"><span class="tag">Ver</span>
-    <button class="btn" data-h5="disp" aria-pressed="true">Adopción vs intensidad</button>
+    <button class="btn" data-h5="disp" aria-pressed="true">Claude: adopción vs intensidad</button>
+    <button class="btn" data-h5="chatgpt" aria-pressed="false">ChatGPT: puestos vs lo esperado</button>
     <button class="btn" data-h5="rank" aria-pressed="false">Índice Claude en la región</button>
   </div>
-  <div class="leyenda"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>América Latina y el Caribe</span><span><i style="background:var(--ctx)"></i>Resto del mundo</span><span>╌ <span id="r5"></span></span></div>
+  <div class="leyenda" id="ley5"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>América Latina y el Caribe</span><span><i style="background:var(--ctx)"></i>Resto del mundo</span><span>╌ <span id="r5"></span></span></div>
   <div class="chart" id="c5"></div>
   <details class="why"><summary>Por qué esta gráfica</summary>
     <p><b>Dispersión con tendencia:</b> se pregunta si dos medidas van juntas y quién se aparta (Camm p.128-130). El índice va en escala logarítmica porque es una razón, y 0,5 y 2 están igual de lejos de 1 (práctica común).</p>
-    <p><b>Pestaña "Índice en la región":</b> barras ordenadas con una línea de referencia en 1 para el ranking exacto (Camm p.136-137).</p></details>
+    <p><b>Pestaña "Índice en la región":</b> barras ordenadas con una línea de referencia en 1 para el ranking exacto (Camm p.136-137).</p>
+    <p><b>Pestaña "ChatGPT":</b> barras divergentes de la diferencia entre el puesto real y el esperado, porque el mensaje es la desviación, y se grafica directamente (Essentials p.128-129).</p></details>
   <div class="explain">
-    <div><h3>Qué dice el dato</h3><p>Colombia tiene un índice de 1,18: usa Claude 18 % más de lo que le correspondería por población. Es el puesto 46 de 109, frente al 39 en adopción general, y queda prácticamente sobre la línea. Uruguay (1,89), Chile (1,84) y Argentina (1,48) tienen menos adopción general pero más intensidad.</p></div>
-    <div><h3>Qué significa</h3><p>La hipótesis de una adopción "amplia pero superficial" no se sostiene a nivel mundial. Dentro de la región, sin embargo, el Cono Sur saca más provecho por usuario. El margen para Colombia está en profundizar el uso, no solo en sumar usuarios.</p></div>
-    <div class="warn"><h3>Cuidado con</h3><p>El índice refleja un solo proveedor, y la cuota de mercado de cada herramienta varía por país (precio, idioma, promoción local). El índice de Anthropic no cubre 37 de las 146 economías de Microsoft, entre ellas China, Rusia y Venezuela.</p></div>
+    <div><h3>Qué dice el dato</h3><p>En ChatGPT por persona, Colombia es el puesto 56 de 136. Por su adopción (39.º) se esperaría el 44: queda 12 puestos por debajo. En Claude tiene un índice de 1,18 (puesto 46 de 109), prácticamente sobre la línea. Uruguay (16 puestos mejor de lo esperado en ChatGPT; 1,89 en Claude) y Chile (1,84) sacan más uso por persona.</p></div>
+    <div><h3>Qué significa</h3><p>Colombia tiene una base amplia de usuarios, pero cada uno usa la IA con una intensidad media. La brecha se ve más en ChatGPT, la herramienta masiva. El margen para Colombia está en profundizar el uso, no solo en sumar usuarios.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>El índice refleja un solo proveedor, y la cuota de mercado de cada herramienta varía por país (precio, idioma, promoción local). El índice de Anthropic no cubre 37 de las 146 economías de Microsoft, y OpenAI no cubre 10. El puesto de OpenAI usa la población total de 2023, y el de Microsoft, la de 15 a 64 años.</p></div>
   </div>
   <details class="data"><summary>Ver los datos</summary><div id="t5"></div></details>
-  <p class="source">Fuentes: Microsoft AI Diffusion Report T2 2026; Anthropic Economic Index (usage_per_capita_index, junio 2026). 109 países con datos en ambas fuentes. Recta: log₁₀(índice) sobre uso Microsoft.</p>
+  <p class="source">Fuentes: Microsoft AI Diffusion Report T2 2026; Anthropic Economic Index (usage_per_capita_index, junio 2026; 109 países en común); OpenAI Signals v3.0 (puesto por persona del T3 2026, reordenado entre los 136 países en común). Esperado: recta del puesto de ChatGPT sobre el puesto de Microsoft (correlación 0,84).</p>
 </article>
 
-<!-- ============ H6 ============ -->
+<!-- ============ H6 ChatGPT ============ -->
+<article class="finding card" id="h6b">
+  <span class="num">HALLAZGO 6 · COMPARACIÓN</span>
+  <h2>En ChatGPT, Colombia no solo pregunta: 53&nbsp;% de sus mensajes de trabajo le piden a la IA hacer una tarea</h2>
+  <p class="sub">Perfil de uso de ChatGPT, promedio de abril a septiembre de 2026: Colombia frente a la mediana de América Latina y la mediana mundial. Cada indicador tiene su propia base (ver la tabla).</p>
+  <div class="leyenda"><span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--s4)"></i>Mediana América Latina</span><span><i style="background:var(--ctx)"></i>Mediana mundial</span></div>
+  <div class="chart" id="c6"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras agrupadas:</b> pocas medidas por indicador (Colombia, región y mundo) para comparar en la misma escala de porcentaje (Camm p.142). La región va aparte del mundo para separar lo que es colombiano de lo que es latinoamericano.</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Trabajo: 37,6 % de los mensajes (mediana mundial 28,4 %). De esos, 53,2 % piden hacer algo, como redactar, programar o armar un documento (mundo 45,6 %, región 52,8 %). 60 % de los mensajes vienen de nombres femeninos (mundo 52,5 %) y 39,5 % de personas de 25 a 34 años (mundo 36,0 %).</p></div>
+    <div><h3>Qué significa</h3><p>El usuario típico de ChatGPT en Colombia es un profesional joven que delega tareas de trabajo. Delegar y la mayor presencia femenina son rasgos de toda la región. El peso del trabajo es más propio de Colombia. Para formación y consultoría, el punto de partida no es "qué es la IA", sino cómo llevar esas tareas a procesos.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Solo cuentas de consumo de mayores de 18 años (sin ChatGPT Enterprise). El género se infiere del nombre (más de 95 % de coincidencia), no es autodeclarado. Los datos tienen ruido de privacidad diferencial: las diferencias de 1 o 2 puntos no son concluyentes.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="t6b"></div></details>
+  <p class="source">Fuente: OpenAI Signals v3.0 (Chatterji, Cunningham, Deming et al., 2026), licencia CC BY 4.0. Archivos por país y mes: work_related, ask_do_express, topic, gender y age_group.</p>
+</article>
+
+<!-- ============ H7 ============ -->
 <article class="finding card" id="h6">
-  <span class="num">HALLAZGO 6 · CONTEXTO</span>
+  <span class="num">HALLAZGO 7 · CONTEXTO</span>
   <h2>Las personas van por delante de las empresas: 1 de cada 4 colombianos usa IA, pero pocas empresas la tienen integrada con estrategia</h2>
   <p class="sub">Otros estudios recientes sobre Colombia. Cada uno mide algo distinto, con muestras y métodos propios: se leen uno por uno, no se suman ni se comparan entre sí.</p>
   <div id="t6"></div>
@@ -202,7 +225,7 @@
   <div class="resumen" id="resumen"></div>
   <div class="chart tall" id="cx"></div>
   <details class="data"><summary>Ver los datos de la selección</summary><div id="tx"></div></details>
-  <p class="source">Fuentes: las mismas de los hallazgos 1 a 5. Grupos de ingreso: cuartiles del PIB per cápita 2022 entre los 139 países con dato. Se excluye la Guayana Francesa (territorio francés). Venezuela, Surinam y Guyana tienen valores idénticos en todos los periodos, lo que sugiere una estimación común: tómelos con cautela.</p>
+  <p class="source">Fuentes: las mismas de los hallazgos 1 a 6. Grupos de ingreso: cuartiles del PIB per cápita 2022 entre los 139 países con dato. Se excluye la Guayana Francesa (territorio francés). Venezuela, Surinam y Guyana tienen valores idénticos en todos los periodos, lo que sugiere una estimación común: tómelos con cautela.</p>
 </article>
 
 <div class="cierre">
@@ -215,6 +238,7 @@
   <div class="card"><h2>Método</h2><ul>
     <li>Microsoft: % de personas de 15 a 64 años que usaron un producto de IA generativa, estimado con telemetría anónima y ajustado por cuota de dispositivos, internet y población.</li>
     <li>Anthropic: datos por país extraídos de la página pública del índice (junio 2026). Se unieron por código ISO-3 (109 países en común).</li>
+    <li>OpenAI Signals v3.0: muestra de 1 millón de mensajes de consumo por mes, con privacidad diferencial. Se promediaron los meses de abril a septiembre de 2026 (136 países en común).</li>
     <li>Ingreso: PIB per cápita 2022 (Maddison vía Our World in Data). Relaciones con regresión lineal sobre el logaritmo, con el r de Pearson.</li>
     <li>Las cifras del texto se recalcularon contra los datos embebidos en esta página.</li>
   </ul></div>
@@ -224,6 +248,7 @@
   <p><b>Fuentes.</b>
   Microsoft AI Economy Institute, <i>AI Diffusion Report</i> S1 2025, S2 2025, T1 2026 y T2 2026 ·
   Anthropic, <a href="https://www.anthropic.com/economic-index">Anthropic Economic Index</a> (junio 2026) ·
+  Chatterji, Cunningham, Deming, Hitzig, Johnston, Richmond, Ong, Shan y Wadman, <a href="https://openai.com/signals/data-download/">OpenAI Signals v3.0</a> (OpenAI, 2026; CC BY 4.0) ·
   Our World in Data, <a href="https://github.com/owid/co2-data">owid/co2-data</a> (PIB y población, Maddison Project) ·
   Estudios empresariales: ver la tabla del hallazgo 6.</p>
   <p>Análisis preparado con datos públicos. Diciembre de 2026.</p>
@@ -257,6 +282,12 @@ function linreg(xs, ys){ const n=xs.length, mx=xs.reduce((a,b)=>a+b,0)/n, my=ys.
 function tabla(cab, filas){ return `<table class="t"><thead><tr>${cab.map(c=>`<th>${c}</th>`).join("")}</tr></thead><tbody>${filas.map(r=>`<tr>${r.map((c,i)=>`<td${i===0?' class="izq"':''}>${c}</td>`).join("")}</tr>`).join("")}</tbody></table>`; }
 function tabs(attr, fn){ document.querySelectorAll(`[data-${attr}]`).forEach(b => b.onclick = () => { document.querySelectorAll(`[data-${attr}]`).forEach(x=>x.setAttribute("aria-pressed", x===b)); fn(b.dataset[attr]); }); }
 const estado = {h1:"q2_26", h2:"nivel", h3:"todos", h4:"mezcla", h5:"disp"};
+const SUB4 = {mezcla:"Distribución de las conversaciones con Claude por propósito. Países de América Latina con datos y la mediana mundial (109 países).",
+  ingreso:"Cada punto es un país: PIB per cápita frente al % de conversaciones personales en Claude.",
+  chatgpt:"% de los mensajes de ChatGPT clasificados como de trabajo, promedio de abril a septiembre de 2026. América Latina; la línea es la mediana mundial (131 países)."};
+const SUB5 = {disp:"Eje X: % de la población que usó IA (Microsoft). Eje Y: índice de uso de Claude por persona (1 = uso proporcional a su población en edad de trabajar; escala logarítmica).",
+  rank:"Índice de uso de Claude por persona en América Latina (1 = uso proporcional a su población en edad de trabajar).",
+  chatgpt:"Puestos por encima (+) o por debajo (−) de lo que predice la adopción de cada país, en el ranking de uso de ChatGPT por persona (T3 2026, 136 países). Sin Surinam ni Guyana, cuyas cifras de Microsoft parecen estimadas."};
 
 // ---------------- KPIs
 function kpis(){
@@ -376,6 +407,14 @@ function h3(){
 // ---------------- H4
 function h4(){
   const ley = document.getElementById("ley4");
+  document.getElementById("sub4").textContent = SUB4[estado.h4];
+  if (estado.h4==="chatgpt"){
+    ley.innerHTML = `<span><i style="background:var(--res)"></i>Colombia</span><span><i style="background:var(--ctx)"></i>Otros países de la región</span>`;
+    barrasLat("c4", "oai_work", pc, {v:med(FILAS.map(r=>r.oai_work)), l:"Mediana mundial"}, "% de mensajes de trabajo");
+    const ord = lat.filter(r=>r.oai_work!=null).sort((a,b)=>b.oai_work-a.oai_work);
+    document.getElementById("t4").innerHTML = tabla(["País","ChatGPT: % trabajo","Claude: % trabajo","Claude: % personal"], ord.map(r=>[r.pais, pc(r.oai_work), pc(r.work), pc(r.personal)]));
+    return;
+  }
   if (estado.h4==="mezcla"){
     ley.innerHTML = `<span><i style="background:var(--s1)"></i>Trabajo</span><span><i style="background:var(--s3)"></i>Estudio</span><span><i style="background:var(--s4)"></i>Personal</span>`;
     const mundo = {pais:"Mediana mundial (109)", work:med(FILAS.map(r=>r.work)), coursework:med(FILAS.map(r=>r.coursework)), personal:med(FILAS.map(r=>r.personal))};
@@ -405,6 +444,22 @@ function h4(){
 // ---------------- H5
 function h5(){
   const base = FILAS.filter(r=>r.aui!=null);
+  document.getElementById("sub5").textContent = SUB5[estado.h5];
+  document.getElementById("ley5").style.display = estado.h5==="disp" ? "" : "none";
+  if (estado.h5==="chatgpt"){
+    const it = lat.filter(r=>r.oai_rank_gap!=null && !["Surinam","Guyana"].includes(r.pais)).map(r=>({p:r.pais, v:+(-r.oai_rank_gap).toFixed(1)})).sort((a,b)=>a.v-b.v);
+    const o = baseOpt(); o.grid.right=60; o.grid.left=12; o.grid.bottom=24;
+    o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=(x)=>(x>0?"+":"")+N1.format(x)+" puestos";
+    o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia"?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+    o.xAxis = axV({name:"puestos mejor (+) o peor (−) de lo esperado", nameLocation:"middle", nameGap:26});
+    o.series = [{type:"bar", barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.p==="Colombia"?v("--res"):v("--ctx"), borderRadius: x.v>=0?[0,4,4,0]:[4,0,0,4]}, label:{position: x.v>=0?"right":"left"}})),
+      label:{show:true, color:v("--ink-2"), fontSize:11.5, formatter:(p)=>(p.value>0?"+":"")+N1.format(p.value).replace(",0","")},
+      markLine:{silent:true, symbol:"none", lineStyle:{color:v("--axis"),type:"solid",width:1}, label:{show:false}, data:[{xAxis:0}]}}];
+    ch("c5").setOption(o, true);
+    const ord = lat.filter(r=>r.oai_rank!=null).sort((a,b)=>a.oai_rank-b.oai_rank);
+    document.getElementById("t5").innerHTML = tabla(["País","Uso IA (Microsoft)","Puesto ChatGPT (de 136)","Diferencia vs esperado","Índice Claude"], ord.map(r=>[r.pais, pc(r.q2_26), r.oai_rank, (r.oai_rank_gap<0?"+":"−")+N1.format(Math.abs(r.oai_rank_gap)), ix(r.aui)]));
+    return;
+  }
   if (estado.h5==="disp"){
     disp("c5", base.map(r=>({x:r.q2_26, y:r.aui, p:r.pais, grupo:g(r)})), {ylog:true, xn:"% que usó IA, T2 2026 (Microsoft)", yn:"Índice de uso de Claude por persona (log)", fx:pc, fxa:(x)=>x+" %", fy:ix, fya:(y)=>N2.format(y).replace(/,00$/,""), xmin:0, xmax:80, ymin:0.05, ymax:10, rEl:"r5", colPos:"bottom", pos:{"Chile":"left","Argentina":"left","Uruguay":"top"}, etiquetas:["Uruguay","Chile","Argentina","Costa Rica","México","Rep. Dominicana","Perú","Honduras"],
       anot:(ye,y)=>`Esperado ${ix(ye)} · real ${ix(y)}`, anotPos:"right"});
@@ -423,6 +478,38 @@ function h5(){
   document.getElementById("t5").innerHTML = tabla(["País","Uso IA (Microsoft)","Índice Claude","Puesto Claude (de 109)"], ord.map(o=>[o.r.pais, pc(o.r.q2_26), ix(o.r.aui), o.i]));
 }
 
+// ---------------- barras de la región para una métrica
+function barrasLat(id, k, f, ref, eje){
+  const it = lat.filter(r=>r[k]!=null).map(r=>({p:r.pais, v:r[k]})).sort((a,b)=>a.v-b.v);
+  const o = baseOpt(); o.grid.right=70; o.grid.top=36; o.grid.bottom=24;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=f;
+  o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia"?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+  o.xAxis = axV({min:0, name:eje, nameLocation:"middle", nameGap:26, axisLabel:{color:v("--muted"),formatter:(x)=>x+" %"}});
+  o.series = [{type:"bar", barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.p==="Colombia"?v("--res"):v("--ctx"), borderRadius:[0,4,4,0]}})),
+    label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>f(p.value)},
+    markLine:{silent:true, symbol:"none", lineStyle:{color:v("--ink-2"),type:[4,4],width:1}, label:{color:v("--ink-2"),fontSize:11,position:"end",formatter:`${ref.l} ${f(ref.v)}`}, data:[{xAxis:ref.v}]}}];
+  ch(id).setOption(o, true);
+}
+
+// ---------------- H6 perfil ChatGPT
+function h6b(){
+  const IND = [["oai_work","Mensajes de trabajo","% de todos los mensajes"],["oai_doing","Trabajo: piden hacer una tarea","% de los mensajes de trabajo"],
+    ["oai_fem","Nombres femeninos","% de mensajes con género inferible"],["oai_2534","Personas de 25 a 34 años","% de mensajes con edad declarada"],
+    ["oai_writing","Tema: escritura","% de todos los mensajes"],["oai_multimedia","Tema: imágenes y multimedia","% de todos los mensajes"]];
+  const S = [["Colombia", (k)=>col[k], v("--res")], ["Mediana América Latina", (k)=>med(lat.map(r=>r[k])), v("--s4")], ["Mediana mundial", (k)=>med(FILAS.map(r=>r[k])), v("--ctx")]];
+  const cats = IND.map(x=>x[1]).reverse();
+  const o = baseOpt(); o.grid.right=60; o.grid.bottom=24;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=pc;
+  const angosto = innerWidth < 640;
+  o.yAxis = axC(cats, {axisLabel:{color:v("--ink-2"),fontSize: angosto?11:12,interval:0,width: angosto?100:170,overflow:"break"}});
+  o.xAxis = axV({min:0, name:"%", nameLocation:"middle", nameGap:26, axisLabel:{show:!angosto, color:v("--muted"),formatter:(x)=>x+" %"}});
+  o.series = S.map(([n,fn,c])=>({type:"bar", name:n, barMaxWidth:14, barGap:"15%", data: IND.slice().reverse().map(x=>+fn(x[0]).toFixed(1)), itemStyle:{color:c, borderRadius:[0,3,3,0]},
+    label:{show:true, position:"right", color: n==="Colombia"?v("--ink"):v("--muted"), fontWeight: n==="Colombia"?700:400, fontSize:11, formatter:(p)=>N1.format(p.value)}}));
+  ch("c6").setOption(o, true);
+  const rk = (k)=>{ const vals = FILAS.map(r=>r[k]).filter(x=>x!=null); return `${vals.filter(x=>x>col[k]).length+1} de ${vals.length}`; };
+  document.getElementById("t6b").innerHTML = tabla(["Indicador","Base","Colombia","Puesto","Mediana AL","Mediana mundial"], IND.map(x=>[x[1], x[2], pc(col[x[0]]), rk(x[0]), pc(med(lat.map(r=>r[x[0]]))), pc(med(FILAS.map(r=>r[x[0]])))]));
+}
+
 // ---------------- H6 (tabla)
 function h6(){
   const F = [
@@ -438,7 +525,8 @@ function h6(){
 
 // ---------------- Explorador
 const MX = {q2_26:{t:"Uso de IA T2 2026 (%)", f:pc}, g12:{t:"Crecimiento S1 2025 → T2 2026 (pp)", f:pp}, gq:{t:"Crecimiento último trimestre (pp)", f:pp},
-  aui:{t:"Índice de uso de Claude por persona", f:ix}, work:{t:"Claude: % trabajo", f:pc}, coursework:{t:"Claude: % estudio", f:pc}, personal:{t:"Claude: % personal", f:pc}, gdp_pc:{t:"PIB per cápita 2022 (US$ PPA 2011)", f:usd}};
+  aui:{t:"Índice de uso de Claude por persona", f:ix}, work:{t:"Claude: % trabajo", f:pc}, coursework:{t:"Claude: % estudio", f:pc}, personal:{t:"Claude: % personal", f:pc}, oai_work:{t:"ChatGPT: % mensajes de trabajo", f:pc}, oai_doing:{t:"ChatGPT: % trabajo que pide hacer una tarea", f:pc},
+  oai_multimedia:{t:"ChatGPT: % multimedia", f:pc}, oai_fem:{t:"ChatGPT: % nombres femeninos", f:pc}, gdp_pc:{t:"PIB per cápita 2022 (US$ PPA 2011)", f:usd}};
 const selMet = document.getElementById("met");
 selMet.innerHTML = Object.entries(MX).map(([k,m])=>`<option value="${k}">${m.t}</option>`).join("");
 selMet.onchange = explorar; document.getElementById("vista").onchange = explorar;
@@ -478,7 +566,7 @@ function explorar(){
 AVD.alCambiar(explorar);
 
 // ---------------- tema y arranque
-function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); explorar(); }
+function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); h6b(); explorar(); }
 tabs("h1", (x)=>{estado.h1=x; h1();}); tabs("h2", (x)=>{estado.h2=x; h2();}); tabs("h3", (x)=>{estado.h3=x; h3();});
 tabs("h4", (x)=>{estado.h4=x; h4();}); tabs("h5", (x)=>{estado.h5=x; h5();});
 (function(){ const bar=document.createElement("div"); bar.className="toolbar"; const b=document.createElement("button"); b.className="btn"; b.textContent="◐ Tema";
