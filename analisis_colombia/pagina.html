@@ -37,10 +37,10 @@
 <div class="wrap">
 
 <header class="mast">
-  <p class="kicker">Análisis · IA generativa en Colombia · T2 2026 · con capítulo OCDE</p>
-  <h1>Colombia es el segundo país de América Latina en uso de IA y la usa sobre todo para trabajar y estudiar</h1>
-  <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con los datos de uso de Claude (Anthropic Economic Index) y de ChatGPT (OpenAI Signals v3.0), y con el PIB per cápita de cada país para ver dónde está Colombia, qué tan rápido avanza y para qué usa la IA.</p>
-  <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · Anthropic · OpenAI · Our World in Data</span><span>Cifras en formato es-CO</span></div>
+  <p class="kicker">Análisis · IA generativa en Colombia · T2 2026 · con capítulos OCDE y empresas</p>
+  <h1>Quien usa IA en Colombia la usa para trabajar como en casi ningún otro país; cuántos la usan depende de cómo se mida</h1>
+  <p class="dek">Cruzamos el AI Diffusion Report de Microsoft (146 economías) con los datos de uso de Claude (Anthropic Economic Index) y de ChatGPT (OpenAI Signals v3.0), con la encuesta de hogares y el informe del BID (Desarrollo en las Américas 2026), la encuesta de la OCDE y el PIB per cápita de cada país, para ver dónde está Colombia, qué tan rápido avanza, para qué usa la IA y qué falta en sus empresas.</p>
+  <div class="meta"><span>Datos: S1 2025 – T2 2026</span><span>Fuentes: Microsoft AIEI · BID · OCDE · Anthropic · OpenAI · Our World in Data</span><span>Cifras en formato es-CO</span></div>
 </header>
 
 <section class="kpis" id="kpis"></section>
@@ -49,12 +49,13 @@
   <div class="pasa">
     <h2>Lo que está pasando</h2>
     <ul>
-      <li><b>1 de cada 4 colombianos de 15 a 64 años (25,9 %) usó IA generativa en el T2 2026.</b> El promedio mundial es 18,8 % y el del Sur Global, 16,2 %.</li>
-      <li><b>Es el 2.º de América Latina y el Caribe, detrás de Costa Rica (29,7 %), y le está recortando distancia:</b> la brecha bajó de 4,7 a 3,8 puntos en cuatro mediciones.</li>
-      <li><b>Usa más IA de lo que su ingreso predice:</b> por su PIB per cápita se esperaría alrededor de 23,2 %, y está en 25,9 %.</li>
+      <li><b>Entre 1 de cada 4 y 1 de cada 3 colombianos usa IA generativa:</b> 25,9 % de las personas de 15 a 64 años según Microsoft (T2 2026) y 34 % de los adultos según la encuesta del BID. En Microsoft, el promedio mundial es 18,8 % y el del Sur Global, 16,2 %.</li>
+      <li><b>Su puesto en la región depende de la fuente:</b> con la telemetría de Microsoft es el 2.º, detrás de Costa Rica (29,7 %). En la encuesta de hogares del BID es el 8.º de 16, con 34 % de adultos, justo en el promedio regional (35 %).</li>
+      <li><b>Según Microsoft, usa más IA de lo que su ingreso predice:</b> por su PIB per cápita se esperaría alrededor de 23,2 %, y está en 25,9 %.</li>
       <li><b>Colombia usa la IA para trabajar más que casi cualquier país, y lo confirman dos fuentes:</b> en ChatGPT, el 37,6 % de los mensajes es de trabajo (puesto 9 de 131; mediana mundial 28,4 %). En Claude, el uso personal es apenas 24,5 %, el 7.º más bajo de 109 países.</li>
       <li><b>En ChatGPT, Colombia delega:</b> 53,2 % de sus mensajes de trabajo piden a la IA hacer una tarea, no solo responder una pregunta (puesto 9 de 115). Además, 60 % de los mensajes vienen de nombres femeninos (puesto 11 de 123).</li>
       <li><b>En la OCDE, la historia cambia:</b> Colombia es de los últimos en cuántos usan la IA (28 de 34), pero el primero (empatado con Australia) en la porción de ChatGPT que dedica al trabajo. Lo confirma la encuesta de la propia OCDE (<a href="#ocde">ver capítulo</a>).</li>
+      <li><b>Las empresas van detrás:</b> solo el 8 % de las empresas colombianas usaba IA (DANE, 2020), y la principal barrera para adoptarla en la región es la falta de información (42 %), no el costo. Colombia es el 2.º país que más PIB ganaría con una adopción amplia: +5,7 % en 10 años (<a href="#empresas">ver capítulo</a>).</li>
       <li><b>Muchos usuarios, intensidad media:</b> en ChatGPT por persona, Colombia queda 12 puestos por debajo de lo que predice su adopción. En Claude está donde se espera. Uruguay, Chile y Argentina sacan más uso por persona.</li>
     </ul>
   </div>
@@ -63,23 +64,27 @@
 <!-- ============ H1 ============ -->
 <article class="finding card" id="h1">
   <span class="num">HALLAZGO 1 · RANKING</span>
-  <h2>Colombia es el 2.º país de la región en uso de IA, con 25,9 % de la población en edad de trabajar</h2>
-  <p class="sub">América Latina y el Caribe, 23 países. % de personas de 15 a 64 años que usaron un producto de IA generativa en el periodo.</p>
+  <h2>Microsoft pone a Colombia 2.ª de la región; la encuesta de hogares del BID la deja en el promedio</h2>
+  <p class="sub" id="sub1">Microsoft: % de personas de 15 a 64 años que usaron un producto de IA generativa en el periodo. América Latina y el Caribe, 23 países.</p>
   <div class="switch" role="tablist"><span class="tag">Ver</span>
     <button class="btn" data-h1="q2_26" aria-pressed="true">Uso T2 2026</button>
     <button class="btn" data-h1="g12" aria-pressed="false">Crecimiento desde S1 2025</button>
     <button class="btn" data-h1="gq" aria-pressed="false">Crecimiento último trimestre</button>
+    <button class="btn" data-h1="bid_uso" aria-pressed="false">BID: adultos que usan IA</button>
+    <button class="btn" data-h1="bid_trabajo" aria-pressed="false">BID: trabajadores que la usan para trabajar</button>
+    <button class="btn" data-h1="vs" aria-pressed="false">Microsoft vs BID</button>
   </div>
   <div class="chart tall" id="c1"></div>
   <details class="why"><summary>Por qué esta gráfica</summary>
-    <p><b>Barras horizontales ordenadas:</b> el mensaje es un ranking, y comparar longitudes sobre una misma base es la lectura más precisa (Camm p.136-137; Essentials p.126). Son horizontales porque hay más de 8 países con nombres largos (Olafusi p.83). Colombia va en color y el resto en gris de contexto (Essentials p.135-136).</p></details>
+    <p><b>Barras horizontales ordenadas:</b> el mensaje es un ranking, y comparar longitudes sobre una misma base es la lectura más precisa (Camm p.136-137; Essentials p.126). Son horizontales porque hay más de 8 países con nombres largos (Olafusi p.83). Colombia va en color y el resto en gris de contexto (Essentials p.135-136).</p>
+    <p><b>Pestaña "Microsoft vs BID":</b> dispersión, para ver si las dos fuentes ordenan igual a los países y quién se aparta (Camm p.128-130).</p></details>
   <div class="explain">
-    <div><h3>Qué dice el dato</h3><p id="h1-dice">25,9 % en el T2 2026, detrás de Costa Rica (29,7 %) y apenas por encima de República Dominicana (25,8 %) y Uruguay (25,7 %). En el mundo es el puesto 39 de 147 economías.</p></div>
-    <div><h3>Qué significa</h3><p>Colombia está en el grupo de cabeza de la región y por encima del promedio mundial (18,8 %), aunque todavía lejos del Norte Global (28,8 %). El 2.º puesto es frágil: tres países están a menos de 1 punto.</p></div>
-    <div class="warn"><h3>Cuidado con</h3><p>Las diferencias de décimas entre Colombia, Rep. Dominicana y Uruguay están dentro del margen de un modelo de estimación. La medida es "ha usado IA", no frecuencia ni profundidad de uso. Venezuela, Surinam y Guyana tienen cifras idénticas (11,3 %), probablemente una estimación común.</p></div>
+    <div><h3>Qué dice el dato</h3><p id="h1-dice">Microsoft: 25,9 % en el T2 2026, 2.º de la región detrás de Costa Rica (29,7 %) y apenas por encima de Rep. Dominicana (25,8 %) y Uruguay (25,7 %). En la encuesta de hogares del BID (oct. 2025 a may. 2026): 34 % de los adultos usó IA (8.º de 16; promedio 35 %) y 25 % de los trabajadores la usa para trabajar (9.º de 16; promedio 26 %). Las dos fuentes se parecen poco (r = 0,48).</p></div>
+    <div><h3>Qué significa</h3><p>No se puede afirmar que Colombia lidere la región en cuántos usan IA: está entre el grupo de cabeza y el promedio, según cómo se mida. La encuesta del BID favorece al Cono Sur (Argentina 54 %, Chile 52 %, Uruguay 51 %). Microsoft favorece a Colombia, Rep. Dominicana y Panamá. Lo robusto es que Colombia está por encima del promedio mundial.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Microsoft estima desde telemetría y la ajusta por cuota de dispositivos e internet. El BID pregunta en persona a unos 1.000 adultos de 18 a 64 años por país, con su propio margen de error. Ninguna es "la verdadera": miden cosas distintas. La medida es "ha usado IA", no frecuencia ni profundidad de uso. Venezuela, Surinam y Guyana tienen cifras idénticas (11,3 %), probablemente una estimación común.</p></div>
   </div>
   <details class="data"><summary>Ver los datos</summary><div id="t1"></div></details>
-  <p class="source">Fuente: Microsoft AI Economy Institute, AI Diffusion Report T2 2026 (data/AI_Diffusion_Q22026_Update.csv). Promedio mundial y Norte Global: mismo informe, ponderados por población.</p>
+  <p class="source">Fuentes: Microsoft AI Economy Institute, AI Diffusion Report T2 2026 (data/AI_Diffusion_Q22026_Update.csv); promedio mundial y Norte Global del mismo informe. BID (2026), <i>Desarrollo en las Américas</i>, Figuras 3.9 y 3.11, con datos del LAPOP AmericasBarometer 2025-26 (16 países de la base; el BID incluye también Barbados).</p>
 </article>
 
 <!-- ============ H2 ============ -->
@@ -197,15 +202,15 @@
 <!-- ============ H7 ============ -->
 <article class="finding card" id="h6">
   <span class="num">HALLAZGO 7 · CONTEXTO</span>
-  <h2>Las personas van por delante de las empresas: 1 de cada 4 colombianos usa IA, pero pocas empresas la tienen integrada con estrategia</h2>
-  <p class="sub">Otros estudios recientes sobre Colombia. Cada uno mide algo distinto, con muestras y métodos propios: se leen uno por uno, no se suman ni se comparan entre sí.</p>
+  <h2>Las personas van por delante de las empresas: 1 de cada 3 adultos usa IA, pero solo el 8 % de las empresas la había adoptado</h2>
+  <p class="sub">Estudios sobre Colombia, ordenados de más a menos robustos. Cada uno mide algo distinto: se leen uno por uno, no se suman ni se comparan entre sí. El detalle de empresas está en el capítulo siguiente.</p>
   <div id="t6"></div>
   <details class="why"><summary>Por qué una tabla y no una gráfica</summary>
     <p>Las cifras tienen unidades, muestras y definiciones distintas. Ponerlas en barras sugeriría que son comparables. Con unidades mixtas, lo correcto es una tabla (Essentials p.125; Camm p.117).</p></details>
   <div class="explain">
-    <div><h3>Qué dice el dato</h3><p>Según la definición, la adopción empresarial va de 12,7 % (IA en procesos productivos, ILIA 2026) a 42 % (alguna adopción, AWS). Solo 18 % de las empresas tiene una estrategia integral, y 37,7 % la ha integrado, aunque 61 % la declara prioritaria.</p></div>
+    <div><h3>Qué dice el dato</h3><p>La cifra oficial más sólida es del DANE (ENTIC 2020, 21.630 empresas): el 8 % usaba IA y el 4 % big data. Encuestas privadas más recientes hablan de 12,7 % (ILIA 2026) a 42 % (AWS 2026) según la definición. Solo el 18 % tiene una estrategia integral de IA.</p></div>
     <div><h3>Qué significa</h3><p>Hay una brecha entre el uso individual, que es alto y crece rápido, y la integración en las empresas, que es baja y sin estrategia. Ese hueco es la oportunidad: llevar a procesos lo que los empleados ya hacen por su cuenta.</p></div>
-    <div class="warn"><h3>Cuidado con</h3><p>Estas cifras vienen de notas de prensa y resúmenes, no de los microdatos. Las encuestas a empresas suelen sesgarse hacia firmas grandes y digitalizadas. No hay una cifra reciente del DANE.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>El dato del DANE es de 2020, antes de ChatGPT: la adopción actual es sin duda mayor. Las cifras privadas vienen de notas de prensa, no de microdatos, y suelen sesgarse hacia empresas grandes y digitalizadas.</p></div>
   </div>
 </article>
 
@@ -274,6 +279,73 @@
   <p class="source">Fuente: Filippucci, F. et al. (2026), "AI adoption is widespread but still shallow: Evidence from the new Global Economic Survey on AI", <i>OECD Artificial Intelligence Papers</i>, N.º 71, OECD Publishing, París, <a href="https://doi.org/10.1787/ab2795bf-en">doi.org/10.1787/ab2795bf-en</a> (CC BY 4.0). Cifras exactas de Colombia según La República (dic. 2026); puestos leídos del orden de la Figura 1.</p>
 </article>
 
+<!-- ============ Capítulo Empresas ============ -->
+<p class="seccion" id="empresas">Capítulo empresas y potencial · lo que dice el BID</p>
+<div class="pasa" style="margin-bottom:28px">
+  <h2>El potencial es grande y el cuello de botella está en las empresas</h2>
+  <ul>
+    <li><b>Colombia es el 2.º país de la región que más ganaría con la IA:</b> +5,7 % de PIB en 10 años si la adopción es amplia, frente a +0,3 % si es baja. El rango de la región va de 4,3 % a 6,1 %.</li>
+    <li><b>La informalidad frena ese potencial:</b> el 60,8 % de los trabajadores es informal, y en esos empleos la exposición a la IA cae de 20,2 % a 13,2 %.</li>
+    <li><b>En las empresas, la IA está al final de la escalera:</b> el 95 % usa tecnologías digitales básicas, pero solo el 8 % usaba IA (DANE, 2020).</li>
+    <li><b>La barrera principal es la información, no el costo:</b> el 42 % de las empresas de la región cita la falta de información. Entre las personas que no usan IA, el 41 % dice que no la necesita y el 25 % que no sabe usarla.</li>
+  </ul>
+</div>
+
+<article class="finding card" id="e1">
+  <span class="num">EMPRESAS 1 · POTENCIAL</span>
+  <h2>Con una adopción amplia, Colombia sería el 2.º país de la región que más PIB gana: +5,7 % en 10 años</h2>
+  <p class="sub" id="sube1">Aumento acumulado del PIB en 10 años si la IA se adopta en el 80 % de las tareas expuestas y eleva su productividad en 40 % (escenario alto del BID). 13 países.</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-e1="alto" aria-pressed="true">Escenario alto</button>
+    <button class="btn" data-e1="bajo" aria-pressed="false">Escenario bajo</button>
+    <button class="btn" data-e1="expo" aria-pressed="false">Exposición e informalidad</button>
+  </div>
+  <div class="chart md" id="ce1"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras ordenadas</b> para el ranking de ganancias (Camm p.136-137). La pestaña del escenario bajo usa la misma forma, para que se vea cuánto depende el resultado de la adopción. <b>Dispersión</b> en "Exposición e informalidad", porque la pregunta es si van juntas (Camm p.128-130).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Colombia ganaría 5,7 % de PIB en el escenario alto (2.ª de 13, detrás de Argentina con 6,1 %; región 5,1 %). En el escenario bajo, apenas 0,28 %. Su exposición a la IA es de 17,3 % de la masa salarial (5.ª de 17), por su peso de empleos profesionales, técnicos y administrativos. Pero tiene 60,8 % de informalidad, y la exposición en el empleo informal es de 13,2 %, frente a 20,2 % en el formal.</p></div>
+    <div><h3>Qué significa</h3><p>La diferencia entre +0,3 % y +5,7 % no la decide la tecnología, sino cuánto y qué tan bien se adopte. Colombia tiene la estructura de empleo para ganar mucho, pero la informalidad deja a la mayoría de los trabajadores en tareas poco expuestas. La política (y el mercado) se juega en llevar la IA a las empresas formales y pequeñas.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Son simulaciones con supuestos (Douenne, Pedroni y Schweitzer, en preparación), no pronósticos. La exposición se calcula con datos de 2018 a 2022. Las ganancias son acumuladas en 10 años, no anuales.</p></div>
+  </div>
+  <details class="data"><summary>Ver los datos</summary><div id="te1"></div></details>
+  <p class="source">Fuente: BID (2026), <i>Desarrollo en las Américas</i>, Tablas 1.1, 2.1 y 2.2, con base en Douenne, Pedroni y Schweitzer (en preparación).</p>
+</article>
+
+<article class="finding card" id="e2">
+  <span class="num">EMPRESAS 2 · ESCALERA DIGITAL</span>
+  <h2>En las empresas colombianas, la IA está al final de la escalera: 95 % usa lo básico, 8 % usaba IA</h2>
+  <p class="sub">% de empresas colombianas que usan cada nivel de tecnología. DANE, Encuesta de TIC en Empresas (ENTIC) 2020, 21.630 empresas.</p>
+  <div class="chart sm" id="ce2"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras en su orden natural</b> (de básico a avanzado), no ordenadas por valor, porque el mensaje es la escalera (Albright p.46: respetar el orden de una categoría ordinal).</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>El 95 % de las empresas usa tecnologías básicas, el 13 % intermedias, el 8 % IA y el 4 % big data. Las grandes empresas usan IA hasta 3 veces más que las mipymes, y el 14 % de las empresas de servicios la usa, frente a menos del 7 % en manufactura y comercio. Las empresas bien digitalizadas tienen 4,5 veces más probabilidad de usar IA.</p></div>
+    <div><h3>Qué significa</h3><p>La IA no se adopta aislada: llega a las empresas que ya tienen datos, sistemas integrados y rutinas digitales. Para la mayoría de las mipymes, el primer paso no es la IA, sino subir los escalones intermedios. Es la oportunidad más clara para formación y consultoría: diagnóstico digital, integración de sistemas y luego IA.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>El dato es de 2020, antes de la IA generativa masiva: la adopción actual es mayor. ENTIC clasifica unas 30 tecnologías como básicas, así que su escalón intermedio no es comparable con otros países (nota 5 del capítulo 13 del BID).</p></div>
+  </div>
+  <p class="source">Fuente: BID (2026), <i>Desarrollo en las Américas</i>, capítulo 13, con datos de DANE ENTIC 2020 y Gutiérrez, Gallego y Herrera Giraldo (2025).</p>
+</article>
+
+<article class="finding card" id="e3">
+  <span class="num">EMPRESAS 3 · BARRERAS</span>
+  <h2>La barrera principal no es el costo, sino no saber para qué sirve la IA ni cómo usarla</h2>
+  <p class="sub" id="sube3">Principal obstáculo para adoptar IA citado por las empresas. Encuesta ConnectAmericas del BID, 1.549 empresas de 25 países de la región, 2025.</p>
+  <div class="switch"><span class="tag">Ver</span>
+    <button class="btn" data-e3="empresas" aria-pressed="true">Empresas</button>
+    <button class="btn" data-e3="personas" aria-pressed="false">Personas que no usan IA</button>
+  </div>
+  <div class="chart sm" id="ce3"></div>
+  <details class="why"><summary>Por qué esta gráfica</summary>
+    <p><b>Barras ordenadas:</b> parte-todo con varias categorías, donde importa cuál pesa más (Camm p.136; Essentials p.126). En vez de una torta, porque son más de tres partes.</p></details>
+  <div class="explain">
+    <div><h3>Qué dice el dato</h3><p>Empresas: falta de información (42 %), costos (24 %), conectividad y calidad de datos (15 %), habilidades técnicas (12 %). Personas que no usan IA: no la necesitan (41 %), no saben usarla (25 %), no sabían que existía (14 %), privacidad o seguridad (14 %).</p></div>
+    <div><h3>Qué significa</h3><p>Ocho de cada diez personas que no usan IA, y más de la mitad de las empresas (información, 42 %, más habilidades, 12 %), tienen un problema de conocimiento, no de acceso ni de rechazo. Es la barrera más barata de bajar: casos de uso concretos, demostraciones por sector y formación práctica.</p></div>
+    <div class="warn"><h3>Cuidado con</h3><p>Son promedios regionales, sin dato propio de Colombia. ConnectAmericas no es representativa: sus empresas están más digitalizadas que el promedio, y Colombia es de los países con más respuestas. La encuesta de personas es representativa (LAPOP, 16 países más Barbados).</p></div>
+  </div>
+  <p class="source">Fuente: BID (2026), <i>Desarrollo en las Américas</i>, Figuras 13.7 (empresas, ConnectAmericas 2025) y 3.13 (personas, LAPOP AmericasBarometer 2025-26).</p>
+</article>
+
 <!-- ============ Explorador ============ -->
 <p class="seccion">Explorador</p>
 <article class="card finding" id="explorador">
@@ -297,6 +369,7 @@
 
 <div class="cierre">
   <div class="card"><h2>Lo que estos datos no dicen</h2><ul>
+    <li><b>Una sola cifra de cuántos usan IA.</b> Microsoft y la encuesta del BID ordenan distinto a los países (r = 0,48): el puesto de Colombia en la región va del 2.º al 8.º.</li>
     <li><b>Nada por región dentro de Colombia.</b> Microsoft publica condados y estados solo para EE. UU. No sabemos si Bogotá o Medellín explican la cifra.</li>
     <li><b>Ni frecuencia ni calidad de uso.</b> "Usó IA en el periodo" cuenta igual a quien la usa a diario y a quien la probó una vez.</li>
     <li><b>Ni el efecto en productividad o empleo.</b> Son medidas de uso, no de impacto.</li>
@@ -306,6 +379,7 @@
     <li>Microsoft: % de personas de 15 a 64 años que usaron un producto de IA generativa, estimado con telemetría anónima y ajustado por cuota de dispositivos, internet y población.</li>
     <li>Anthropic: datos por país extraídos de la página pública del índice (junio 2026). Se unieron por código ISO-3 (109 países en común).</li>
     <li>OpenAI Signals v3.0: muestra de 1 millón de mensajes de consumo por mes, con privacidad diferencial. Se promediaron los meses de abril a septiembre de 2026 (136 países en común).</li>
+    <li>BID: cifras por país leídas de las tablas y gráficas del informe <i>Desarrollo en las Américas 2026</i> (encuesta LAPOP 2025-26, ENTIC del DANE y estimaciones de Douenne, Pedroni y Schweitzer).</li>
     <li>Ingreso: PIB per cápita 2022 (Maddison vía Our World in Data). Relaciones con regresión lineal sobre el logaritmo, con el r de Pearson.</li>
     <li>Las cifras del texto se recalcularon contra los datos embebidos en esta página.</li>
   </ul></div>
@@ -315,6 +389,7 @@
   <p><b>Fuentes.</b>
   Microsoft AI Economy Institute, <i>AI Diffusion Report</i> S1 2025, S2 2025, T1 2026 y T2 2026 ·
   Anthropic, <a href="https://www.anthropic.com/economic-index">Anthropic Economic Index</a> (junio 2026) ·
+  Cristia, J. P., Keefer, P., Rocha, N. P. y Volpe Martincus, C. (eds.) (2026), <a href="https://doi.org/10.18235/0014610"><i>De la digitalización a la inteligencia artificial: cómo transformar las promesas en productividad</i></a>, BID (CC BY 4.0) ·
   Filippucci, F. et al. (2026), <a href="https://doi.org/10.1787/ab2795bf-en">"AI adoption is widespread but still shallow"</a>, OECD AI Papers N.º 71 (CC BY 4.0) ·
   Chatterji, Cunningham, Deming, Hitzig, Johnston, Richmond, Ong, Shan y Wadman, <a href="https://openai.com/signals/data-download/">OpenAI Signals v3.0</a> (OpenAI, 2026; CC BY 4.0) ·
   Our World in Data, <a href="https://github.com/owid/co2-data">owid/co2-data</a> (PIB y población, Maddison Project) ·
@@ -365,9 +440,9 @@ estado.o2 = "oai_work";
 function kpis(){
   const sp = [col.h1_25, col.h2_25, col.q1_26, col.q2_26];
   document.getElementById("kpis").innerHTML = [
-    {lab:"Uso de IA, T2 2026", val:"25,9 %", d:`<b class="up">+1,4 pp</b> vs T1 2026 · mundo 18,8 %`, spark:true},
-    {lab:"Puesto mundial", val:"39 <small>de 147</small>", d:"Economías medidas por Microsoft"},
-    {lab:"Puesto en América Latina", val:"2.º <small>de 23</small>", d:"Detrás de Costa Rica (29,7 %)"},
+    {lab:"Uso de IA, T2 2026 (Microsoft)", val:"25,9 %", d:`<b class="up">+1,4 pp</b> vs T1 2026 · mundo 18,8 %`, spark:true},
+    {lab:"Puesto mundial (Microsoft)", val:"39 <small>de 147</small>", d:"Economías medidas por Microsoft"},
+    {lab:"Puesto en América Latina", val:"2.º <small>u 8.º</small>", d:"2.º según Microsoft · 8.º de 16 según la encuesta del BID"},
     {lab:"Crecimiento desde S1 2025", val:"+5,5 pp", d:`Puesto 28 de 146 · mediana mundial +3,0 pp`},
   ].map((k,i)=>`<div class="kpi"><div class="lab">${k.lab}</div><div class="val">${k.val}</div><div class="delta">${k.d}</div>${k.spark?'<div class="spark" id="sp"></div>':''}</div>`).join("");
   const c = ch("sp"); c.setOption({grid:{left:2,right:2,top:4,bottom:4}, xAxis:{type:"category",show:false,data:["S1 25","S2 25","T1 26","T2 26"]}, yAxis:{type:"value",show:false,min:18},
@@ -377,22 +452,38 @@ function kpis(){
 // ---------------- H1
 const MET1 = {q2_26:{t:"Uso T2 2026", f:pc, ref:[{v:18.8,l:"Mundo 18,8 %"},{v:28.8,l:"Norte Global 28,8 %"}]},
               g12:{t:"Crecimiento S1 2025 → T2 2026", f:pp, ref:[{v:3.0,l:"Mediana mundial +3,0 pp"}]},
-              gq:{t:"Crecimiento T1 → T2 2026", f:pp, ref:[{v:0.7,l:"Mediana mundial +0,7 pp"}]}};
+              gq:{t:"Crecimiento T1 → T2 2026", f:pp, ref:[{v:0.7,l:"Mediana mundial +0,7 pp"}]},
+              bid_uso:{t:"BID: adultos que usan IA", f:pc, ref:[{v:35,l:"Promedio regional 35 %"},{v:43,l:"OCDE Europa 43 %"}]},
+              bid_trabajo:{t:"BID: trabajadores que la usan para trabajar", f:pc, ref:[{v:26,l:"Promedio regional 26 %"},{v:43,l:"EE. UU. 43 %"}]}};
+const SUB1 = {q2_26:"Microsoft: % de personas de 15 a 64 años que usaron un producto de IA generativa en el periodo. América Latina y el Caribe, 23 países.",
+  g12:"Microsoft: puntos porcentuales ganados entre el S1 2025 y el T2 2026.", gq:"Microsoft: puntos porcentuales ganados entre el T1 y el T2 2026.",
+  bid_uso:"BID / LAPOP: % de adultos de 18 a 64 años que usaron IA generativa en los tres meses previos. Encuesta presencial de hogares, oct. 2025 a may. 2026.",
+  bid_trabajo:"BID / LAPOP: % de trabajadores de 18 a 64 años que usaron IA generativa para trabajar en los tres meses previos.",
+  vs:"Cada punto es un país: uso según Microsoft (T2 2026) frente al uso según la encuesta de hogares del BID. La línea punteada es la tendencia."};
 function h1(){
-  const m = estado.h1, M = MET1[m];
-  const it = lat.map(r=>({p:r.pais, v:r[m]})).sort((a,b)=>a.v-b.v);
+  const m = estado.h1;
+  document.getElementById("sub1").textContent = SUB1[m];
+  if (m==="vs"){
+    const pts = lat.filter(r=>r.bid_uso!=null).map(r=>({x:r.q2_26, y:r.bid_uso, p:r.pais, grupo: r.iso==="COL"?"col":"lat"}));
+    disp("c1", pts, {xn:"% que usó IA según Microsoft (T2 2026)", yn:"% de adultos que usó IA según el BID", fx:pc, fxa:(x)=>x+" %", fy:pc, fya:(y)=>y+" %", xmin:10, xmax:32, ymin:10, ymax:60, colPos:"bottom"});
+    const ord = lat.filter(r=>r.bid_uso!=null).sort((a,b)=>b.bid_uso-a.bid_uso);
+    document.getElementById("t1").innerHTML = tabla(["País","Microsoft T2 2026","BID: adultos","BID: trabajadores"], ord.map(r=>[r.pais, pc(r.q2_26), pc(r.bid_uso), pc(r.bid_trabajo)]));
+    return;
+  }
+  const M = MET1[m];
+  const it = lat.filter(r=>r[m]!=null).map(r=>({p:r.pais, v:r[m]})).sort((a,b)=>a.v-b.v);
   const o = baseOpt(); o.grid.right = 70; o.grid.top = 36;
   o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=M.f;
   o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0, formatter:(s)=> s==="Colombia" ? `{b|${s}}` : s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
-  o.xAxis = axV({min:0, name: m==="q2_26" ? "% de la población de 15 a 64 años" : "puntos porcentuales", nameLocation:"middle", nameGap:26, axisLabel:{color:v("--muted"),formatter:(x)=>N1.format(x).replace(",0","")}});
+  o.xAxis = axV({min:0, name: m==="q2_26" ? "% de la población de 15 a 64 años" : (m.startsWith("bid") ? "% de adultos / trabajadores (BID)" : "puntos porcentuales"), nameLocation:"middle", nameGap:26, axisLabel:{color:v("--muted"),formatter:(x)=>N1.format(x).replace(",0","")}});
   o.grid.bottom = 24;
   o.series = [{type:"bar", name:M.t, barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.p==="Colombia" ? v("--res") : v("--ctx"), borderRadius:[0,4,4,0]}})),
     label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>M.f(p.value)},
     markLine:{silent:true, symbol:"none", lineStyle:{color:v("--ink-2"),type:[4,4],width:1}, label:{color:v("--ink-2"),fontSize:11,position:"end",formatter:(p)=>p.data.l},
       data: M.ref.map(r=>({xAxis:r.v, l: innerWidth<640 ? r.l.split(" ")[0] : r.l}))}}];
   ch("c1").setOption(o, true);
-  const ord = lat.slice().sort((a,b)=>b[m]-a[m]);
-  document.getElementById("t1").innerHTML = tabla(["País","Uso T2 2026","Crec. desde S1 2025","Crec. último trimestre"], ord.map(r=>[r.pais, pc(r.q2_26), pp(r.g12), pp(r.gq)]));
+  const ord = lat.filter(r=>r[m]!=null).sort((a,b)=>b[m]-a[m]);
+  document.getElementById("t1").innerHTML = tabla(["País","Uso T2 2026","Crec. desde S1 2025","Crec. último trimestre","BID: adultos","BID: trabajadores"], ord.map(r=>[r.pais, pc(r.q2_26), pp(r.g12), pp(r.gq), pc(r.bid_uso), pc(r.bid_trabajo)]));
 }
 
 // ---------------- H2
@@ -633,10 +724,57 @@ function o3(){
   document.getElementById("to3").innerHTML = tabla(["Indicador","Colombia","Referencia OCDE","Puesto"], F);
 }
 
+// ---------------- Capítulo empresas (BID)
+const PIB = [["Argentina",0.29,6.07],["Colombia",0.28,5.73],["Costa Rica",0.27,5.57],["Chile",0.26,5.40],["Perú",0.25,5.20],["Rep. Dominicana",0.25,5.15],["Brasil",0.25,5.12],["Panamá",0.25,5.09],["México",0.24,5.04],["Honduras",0.24,4.92],["El Salvador",0.23,4.69],["Guatemala",0.21,4.37],["Ecuador",0.21,4.32]];
+const EXPO = [["Surinam",18.98,44.83],["Uruguay",18.40,22.67],["Costa Rica",18.23,24.93],["Argentina",18.23,50.71],["Colombia",17.28,60.79],["Chile",16.61,26.10],["Brasil",16.45,36.06],["Perú",16.26,77.97],["Rep. Dominicana",16.08,55.47],["México",16.05,66.33],["Panamá",15.92,50.50],["Honduras",15.68,82.66],["El Salvador",15.12,68.83],["Guatemala",14.92,79.58],["Guyana",14.30,55.85],["Ecuador",13.89,61.42],["Bolivia",13.38,78.25]];
+estado.e1="alto"; estado.e3="empresas";
+function barrasSimples(id, items, f, ej, opt){
+  opt = opt||{};
+  const it = opt.orden===false ? items.slice().reverse() : items.slice().sort((a,b)=>a.v-b.v);
+  const o = baseOpt(); o.grid.right=70; o.grid.bottom=24; o.grid.top = opt.ref?36:20;
+  o.tooltip.trigger="axis"; o.tooltip.axisPointer={type:"shadow",shadowStyle:{color:v("--grid"),opacity:.4}}; o.tooltip.valueFormatter=f;
+  o.yAxis = axC(it.map(x=>x.p), {axisLabel:{color:v("--ink-2"),fontSize:12,interval:0,width: innerWidth<640?120:230,overflow:"break", formatter:(s)=> s==="Colombia"?`{b|${s}}`:s, rich:{b:{fontWeight:700,color:v("--ink")}}}});
+  o.xAxis = axV({min:0, max:opt.max, name:ej, nameLocation:"middle", nameGap:26});
+  o.series = [{type:"bar", barMaxWidth:22, data: it.map(x=>({value:x.v, itemStyle:{color: x.c || (x.p==="Colombia"?v("--res"):(opt.color||v("--ctx"))), borderRadius:[0,4,4,0]}})),
+    label:{show:true, position:"right", color:v("--ink-2"), fontSize:11.5, formatter:(p)=>f(p.value)},
+    markLine: opt.ref ? {silent:true, symbol:"none", lineStyle:{color:v("--ink-2"),type:[4,4],width:1}, label:{color:v("--ink-2"),fontSize:11,position:"end",formatter:opt.ref.l}, data:[{xAxis:opt.ref.v}]} : undefined}];
+  ch(id).setOption(o, true);
+}
+const SUBE1 = {alto:"Aumento acumulado del PIB en 10 años si la IA se adopta en el 80 % de las tareas expuestas y eleva su productividad en 40 % (escenario alto del BID). 13 países.",
+  bajo:"Aumento acumulado del PIB en 10 años si la IA se adopta en el 11,5 % de las tareas expuestas y eleva su productividad en 13,5 % (escenario bajo del BID). 13 países.",
+  expo:"Cada punto es un país: tasa de informalidad frente a la exposición a la IA (% de la masa salarial en tareas expuestas), 2018-22. 17 países."};
+function e1(){
+  const k = estado.e1; document.getElementById("sube1").textContent = SUBE1[k];
+  const f2 = (x)=>N2.format(x)+" %";
+  if (k==="expo"){
+    disp("ce1", EXPO.map(r=>({x:r[2], y:r[1], p:r[0], grupo: r[0]==="Colombia"?"col":"lat"})), {xn:"Informalidad (% de trabajadores sin seguridad social)", yn:"Exposición a la IA (%)", fx:pc, fxa:(x)=>x+" %", fy:pc, fya:(y)=>y+" %", xmin:15, xmax:90, ymin:12, ymax:20, colPos:"top", etiquetas:["Uruguay","Surinam","Argentina","Chile","Perú","Honduras","Bolivia","México","Ecuador","Brasil"]});
+  } else {
+    const i = k==="alto"?2:1;
+    barrasSimples("ce1", PIB.map(r=>({p:r[0], v:r[i]})), k==="alto"?pc:f2, "aumento acumulado del PIB en 10 años (%)", {ref:{v: k==="alto"?5.13:0.25, l: k==="alto"?"Región 5,1 %":"Región 0,25 %"}});
+  }
+  document.getElementById("te1").innerHTML = tabla(["País","PIB, escenario bajo","PIB, escenario alto","Exposición a la IA","Informalidad"], EXPO.map(r=>{ const g = PIB.find(x=>x[0]===r[0]); return [r[0], g?f2(g[1]):"—", g?f2(g[2]):"—", f2(r[1]), f2(r[2])]; }));
+}
+function e2(){
+  barrasSimples("ce2", [{p:"Tecnologías básicas",v:95,c:v("--s1")},{p:"Tecnologías intermedias",v:13,c:v("--s1")},{p:"Inteligencia artificial",v:8,c:v("--res")},{p:"Big data",v:4,c:v("--s1")}], (x)=>x+" %", "% de empresas (ENTIC 2020)", {orden:false, max:100});
+}
+const SUBE3 = {empresas:"Principal obstáculo para adoptar IA citado por las empresas. Encuesta ConnectAmericas del BID, 1.549 empresas de 25 países de la región, 2025.",
+  personas:"Principal razón para no usar IA generativa, entre adultos que no la usaron en los últimos tres meses. LAPOP 2025-26, promedio de 17 países."};
+function e3(){
+  const k = estado.e3; document.getElementById("sube3").textContent = SUBE3[k];
+  const D = k==="empresas" ? [["Falta de información",42],["Costos de financiación o implementación",24],["Conectividad o calidad de datos",15],["Conocimiento o habilidades técnicas",12],["Seguridad o regulación",3],["Cambio organizacional",3],["Poca adopción de clientes o socios",1]]
+    : [["No la necesitaba",41],["No sabía cómo usarla",25],["No sabía que existía",14],["Privacidad o seguridad",14],["Otra razón",6]];
+  const conocimiento = k==="empresas" ? ["Falta de información","Conocimiento o habilidades técnicas"] : ["No la necesitaba","No sabía cómo usarla","No sabía que existía"];
+  barrasSimples("ce3", D.map(r=>({p:r[0], v:r[1], c: conocimiento.includes(r[0]) ? v("--res") : v("--ctx")})), (x)=>x+" %", k==="empresas"?"% de empresas":"% de quienes no usan IA", {max:50});
+}
+tabs("e1", (x)=>{estado.e1=x; e1();}); tabs("e3", (x)=>{estado.e3=x; e3();});
+
 // ---------------- H6 (tabla)
 function h6(){
   const F = [
-    ["Uso individual de IA generativa (personas de 15 a 64 años)","25,9 %","Microsoft AI Diffusion, T2 2026","Telemetría ajustada","#h1"],
+    ["Adultos que usaron IA generativa (18 a 64 años)","34 %","BID / LAPOP AmericasBarometer, 2025-26","Encuesta presencial de hogares, ~1.000 personas","#h1"],
+    ["Uso individual de IA generativa (15 a 64 años)","25,9 %","Microsoft AI Diffusion, T2 2026","Telemetría ajustada","#h1"],
+    ["Empresas que usaban IA / big data","8 % / 4 %","DANE, ENTIC 2020 (citado por el BID, 2026)","21.630 empresas, encuesta oficial","#empresas"],
+    ["Docentes que usan IA en su trabajo","52-56 %","OCDE TALIS 2024 (citado por el BID, 2026)","Brasil, Chile, Colombia y Costa Rica; OCDE: 36 %","#empresas"],
     ["Empresas con IA en procesos productivos","12,7 %","ILIA 2026 (CEPAL y CENIA)","Índice regional; Colombia 4.º de 20 (56,8/100)","https://ecosistemastartup.com/colombia-solo-127-de-empresas-usa-ia-segun-ilia-2026/"],
     ["Empresas que adoptaron IA (2025 → 2026)","34 % → 42 %","Strand Partners para AWS, julio 2026","Encuesta a empresas","https://www.infobae.com/tecno/2026/08/03/colombia-adopta-ia-a-toda-velocidad-una-empresa-cada-cinco-minutos-se-suma-a-la-tendencia/"],
     ["Empresas con estrategia integral de IA","18 %","Strand Partners para AWS, julio 2026","Encuesta a empresas","https://www.infobae.com/tecno/2026/08/03/colombia-adopta-ia-a-toda-velocidad-una-empresa-cada-cinco-minutos-se-suma-a-la-tendencia/"],
@@ -649,7 +787,7 @@ function h6(){
 // ---------------- Explorador
 const MX = {q2_26:{t:"Uso de IA T2 2026 (%)", f:pc}, g12:{t:"Crecimiento S1 2025 → T2 2026 (pp)", f:pp}, gq:{t:"Crecimiento último trimestre (pp)", f:pp},
   aui:{t:"Índice de uso de Claude por persona", f:ix}, work:{t:"Claude: % trabajo", f:pc}, coursework:{t:"Claude: % estudio", f:pc}, personal:{t:"Claude: % personal", f:pc}, oai_work:{t:"ChatGPT: % mensajes de trabajo", f:pc}, oai_doing:{t:"ChatGPT: % trabajo que pide hacer una tarea", f:pc},
-  oai_multimedia:{t:"ChatGPT: % multimedia", f:pc}, oai_fem:{t:"ChatGPT: % nombres femeninos", f:pc}, gdp_pc:{t:"PIB per cápita 2022 (US$ PPA 2011)", f:usd}};
+  oai_multimedia:{t:"ChatGPT: % multimedia", f:pc}, oai_fem:{t:"ChatGPT: % nombres femeninos", f:pc}, bid_uso:{t:"BID: % de adultos que usan IA", f:pc}, bid_trabajo:{t:"BID: % de trabajadores que la usan para trabajar", f:pc}, gdp_pc:{t:"PIB per cápita 2022 (US$ PPA 2011)", f:usd}};
 const selMet = document.getElementById("met");
 selMet.innerHTML = Object.entries(MX).map(([k,m])=>`<option value="${k}">${m.t}</option>`).join("");
 selMet.onchange = explorar; document.getElementById("vista").onchange = explorar;
@@ -689,7 +827,7 @@ function explorar(){
 AVD.alCambiar(explorar);
 
 // ---------------- tema y arranque
-function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); h6b(); o1(); o2(); explorar(); }
+function todo(){ kpis(); h1(); h2(); h3(); h4(); h5(); h6b(); o1(); o2(); e1(); e2(); e3(); explorar(); }
 tabs("o2", (x)=>{estado.o2=x; o2();});
 tabs("h1", (x)=>{estado.h1=x; h1();}); tabs("h2", (x)=>{estado.h2=x; h2();}); tabs("h3", (x)=>{estado.h3=x; h3();});
 tabs("h4", (x)=>{estado.h4=x; h4();}); tabs("h5", (x)=>{estado.h5=x; h5();});
