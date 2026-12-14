@@ -1,0 +1,553 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="503.036761pt" height="334.688pt" viewBox="0 0 503.036761 334.688" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T15:03:00.728606</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 334.688 
+L 503.036761 334.688 
+L 503.036761 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 86.138125 295.488 
+L 487.898125 295.488 
+L 487.898125 7.2 
+L 86.138125 7.2 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 134.776037 295.488 
+L 134.776037 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m04086af9fe" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m04086af9fe" x="134.776037" y="295.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="134.776037" y="310.363" transform="rotate(-0 134.776037 310.363)">-30</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 207.100069 295.488 
+L 207.100069 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m04086af9fe" x="207.100069" y="295.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="207.100069" y="310.363" transform="rotate(-0 207.100069 310.363)">-20</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 279.424102 295.488 
+L 279.424102 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m04086af9fe" x="279.424102" y="295.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="279.424102" y="310.363" transform="rotate(-0 279.424102 310.363)">-10</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 351.748134 295.488 
+L 351.748134 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m04086af9fe" x="351.748134" y="295.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="351.748134" y="310.363" transform="rotate(-0 351.748134 310.363)">0</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 424.072166 295.488 
+L 424.072166 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m04086af9fe" x="424.072166" y="295.488" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="424.072166" y="310.363" transform="rotate(-0 424.072166 310.363)">10</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="287.018125" y="324.863" transform="rotate(-0 287.018125 324.863)">Puestos mejor (+) o peor (−) de lo que predice su adopción, uso de ChatGPT por persona</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="m48acb18861" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="277.613807" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="281.551307" transform="rotate(-0 79.138125 281.551307)">Jamaica</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="263.583829" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="267.521329" transform="rotate(-0 79.138125 267.521329)">El Salvador</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="249.55385" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="253.49135" transform="rotate(-0 79.138125 253.49135)">Guatemala</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="235.523872" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="239.461372" transform="rotate(-0 79.138125 239.461372)">Rep. Dominicana</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="221.493893" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="225.431393" transform="rotate(-0 79.138125 225.431393)">Honduras</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="207.463914" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-weight: 700; font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="211.401414" transform="rotate(-0 79.138125 211.401414)">Colombia</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="193.433936" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="197.371436" transform="rotate(-0 79.138125 197.371436)">México</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="179.403957" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="183.341457" transform="rotate(-0 79.138125 183.341457)">Panamá</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="165.373979" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="169.311479" transform="rotate(-0 79.138125 169.311479)">Costa Rica</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="151.344" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="155.2815" transform="rotate(-0 79.138125 155.2815)">Ecuador</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="137.314021" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="141.251521" transform="rotate(-0 79.138125 141.251521)">Argentina</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="123.284043" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="127.221543" transform="rotate(-0 79.138125 127.221543)">Nicaragua</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="109.254064" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="113.191564" transform="rotate(-0 79.138125 113.191564)">Bolivia</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="95.224086" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="99.161586" transform="rotate(-0 79.138125 99.161586)">Chile</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="81.194107" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="85.131607" transform="rotate(-0 79.138125 85.131607)">Paraguay</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="67.164128" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="71.101628" transform="rotate(-0 79.138125 71.101628)">Brasil</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="53.13415" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="57.07165" transform="rotate(-0 79.138125 57.07165)">Haití</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="39.104171" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="43.041671" transform="rotate(-0 79.138125 43.041671)">Perú</text>
+     </g>
+    </g>
+    <g id="ytick_19">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m48acb18861" x="86.138125" y="25.074193" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="79.138125" y="29.011693" transform="rotate(-0 79.138125 29.011693)">Uruguay</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 351.748134 282.384 
+L 104.399943 282.384 
+L 104.399943 272.843615 
+L 351.748134 272.843615 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 351.748134 268.354021 
+L 217.948674 268.354021 
+L 217.948674 258.813636 
+L 351.748134 258.813636 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 351.748134 254.324043 
+L 219.395155 254.324043 
+L 219.395155 244.783657 
+L 351.748134 244.783657 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 351.748134 240.294064 
+L 246.878287 240.294064 
+L 246.878287 230.753679 
+L 351.748134 230.753679 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 351.748134 226.264086 
+L 255.557171 226.264086 
+L 255.557171 216.7237 
+L 351.748134 216.7237 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 351.748134 212.234107 
+L 262.066334 212.234107 
+L 262.066334 202.693722 
+L 351.748134 202.693722 
+z
+" clip-path="url(#pba617072be)" style="fill: #ff365b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 351.748134 198.204128 
+L 272.914939 198.204128 
+L 272.914939 188.663743 
+L 351.748134 188.663743 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 351.748134 184.17415 
+L 333.667126 184.17415 
+L 333.667126 174.633764 
+L 351.748134 174.633764 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 351.748134 170.144171 
+L 356.810816 170.144171 
+L 356.810816 160.603786 
+L 351.748134 160.603786 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 351.748134 156.114193 
+L 357.534057 156.114193 
+L 357.534057 146.573807 
+L 351.748134 146.573807 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 351.748134 142.084214 
+L 359.703778 142.084214 
+L 359.703778 132.543829 
+L 351.748134 132.543829 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 351.748134 128.054236 
+L 374.168584 128.054236 
+L 374.168584 118.51385 
+L 351.748134 118.51385 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 351.748134 114.024257 
+L 395.865794 114.024257 
+L 395.865794 104.483872 
+L 351.748134 104.483872 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 351.748134 99.994278 
+L 398.035515 99.994278 
+L 398.035515 90.453893 
+L 351.748134 90.453893 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 351.748134 85.9643 
+L 419.009484 85.9643 
+L 419.009484 76.423914 
+L 351.748134 76.423914 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 351.748134 71.934321 
+L 421.179205 71.934321 
+L 421.179205 62.393936 
+L 351.748134 62.393936 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 351.748134 57.904343 
+L 425.518647 57.904343 
+L 425.518647 48.363957 
+L 351.748134 48.363957 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 351.748134 43.874364 
+L 450.832058 43.874364 
+L 450.832058 34.333979 
+L 351.748134 34.333979 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 351.748134 29.844385 
+L 469.636307 29.844385 
+L 469.636307 20.304 
+L 351.748134 20.304 
+z
+" clip-path="url(#pba617072be)" style="fill: #cccccf"/>
+   </g>
+   <g id="line2d_30">
+    <path d="M 351.748134 295.488 
+L 351.748134 7.2 
+" clip-path="url(#pba617072be)" style="fill: none; stroke: #32313e; stroke-linecap: square"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 86.138125 295.488 
+L 86.138125 7.2 
+" style="fill: none; stroke: #65646e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 86.138125 295.488 
+L 487.898125 295.488 
+" style="fill: none; stroke: #65646e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="98.614021" y="279.863807" transform="rotate(-0 98.614021 279.863807)">−34,2</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="212.162751" y="265.833829" transform="rotate(-0 212.162751 265.833829)">−18,5</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="213.609232" y="251.80385" transform="rotate(-0 213.609232 251.80385)">−18,3</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="241.092364" y="237.773872" transform="rotate(-0 241.092364 237.773872)">−14,5</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="249.771248" y="223.743893" transform="rotate(-0 249.771248 223.743893)">−13,3</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="256.280411" y="209.713914" transform="rotate(-0 256.280411 209.713914)">−12,4</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="267.129016" y="195.683936" transform="rotate(-0 267.129016 195.683936)">−10,9</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="327.881203" y="181.653957" transform="rotate(-0 327.881203 181.653957)">−2,5</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="362.596739" y="167.623979" transform="rotate(-0 362.596739 167.623979)">+0,7</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="363.319979" y="153.594" transform="rotate(-0 363.319979 153.594)">+0,8</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="365.4897" y="139.564021" transform="rotate(-0 365.4897 139.564021)">+1,1</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="379.954507" y="125.534043" transform="rotate(-0 379.954507 125.534043)">+3,1</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="401.651716" y="111.504064" transform="rotate(-0 401.651716 111.504064)">+6,1</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="403.821437" y="97.474086" transform="rotate(-0 403.821437 97.474086)">+6,4</text>
+   </g>
+   <g id="text_40">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="424.795407" y="83.444107" transform="rotate(-0 424.795407 83.444107)">+9,3</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="426.965128" y="69.414128" transform="rotate(-0 426.965128 69.414128)">+9,6</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="431.30457" y="55.38415" transform="rotate(-0 431.30457 55.38415)">+10,2</text>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="456.617981" y="41.354171" transform="rotate(-0 456.617981 41.354171)">+13,7</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="475.422229" y="27.324193" transform="rotate(-0 475.422229 27.324193)">+16,3</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pba617072be">
+   <rect x="86.138125" y="7.2" width="401.76" height="288.288"/>
+  </clipPath>
+ </defs>
+</svg>

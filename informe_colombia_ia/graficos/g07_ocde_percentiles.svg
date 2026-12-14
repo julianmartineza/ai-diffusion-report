@@ -1,0 +1,346 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="615.5725pt" height="314.486pt" viewBox="0 0 615.5725 314.486" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T15:03:00.929213</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 314.486 
+L 615.5725 314.486 
+L 615.5725 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 206.6125 275.286 
+L 608.3725 275.286 
+L 608.3725 31.35 
+L 206.6125 31.35 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <path d="M 245.4925 275.286 
+L 245.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_2">
+      <defs>
+       <path id="m3a08bd545b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m3a08bd545b" x="245.4925" y="275.286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="245.4925" y="290.161" transform="rotate(-0 245.4925 290.161)">0</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_3">
+      <path d="M 326.4925 275.286 
+L 326.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m3a08bd545b" x="326.4925" y="275.286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="326.4925" y="290.161" transform="rotate(-0 326.4925 290.161)">25</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_5">
+      <path d="M 407.4925 275.286 
+L 407.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m3a08bd545b" x="407.4925" y="275.286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="407.4925" y="290.161" transform="rotate(-0 407.4925 290.161)">50</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_7">
+      <path d="M 488.4925 275.286 
+L 488.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m3a08bd545b" x="488.4925" y="275.286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="488.4925" y="290.161" transform="rotate(-0 488.4925 290.161)">75</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_9">
+      <path d="M 569.4925 275.286 
+L 569.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #eaeaec; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m3a08bd545b" x="569.4925" y="275.286" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="569.4925" y="290.161" transform="rotate(-0 569.4925 290.161)">100</text>
+     </g>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: middle" x="407.4925" y="304.661" transform="rotate(-0 407.4925 304.661)">Percentil de Colombia dentro de la OCDE (50 = mediana)</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_11">
+      <defs>
+       <path id="mef8aa507fe" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="255.176268" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="259.113768" transform="rotate(-0 199.6125 259.113768)">Claude: menor % de uso personal</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="226.073906" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="230.011406" transform="rotate(-0 199.6125 230.011406)">ChatGPT: % de trabajo que pide tareas</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="196.971543" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="200.909043" transform="rotate(-0 199.6125 200.909043)">ChatGPT: % de mensajes de trabajo</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="167.869181" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="171.806681" transform="rotate(-0 199.6125 171.806681)">Usa IA a diario para trabajar (encuesta OCDE)</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="138.766819" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="142.704319" transform="rotate(-0 199.6125 142.704319)">Usa IA para trabajar (encuesta OCDE)</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="109.664457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="114.048207" transform="rotate(-0 199.6125 114.048207)">Índice de uso de Claude por persona</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="80.562094" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="84.499594" transform="rotate(-0 199.6125 84.499594)">Uso de ChatGPT por persona</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mef8aa507fe" x="206.6125" y="51.459732" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: end" x="199.6125" y="55.397232" transform="rotate(-0 199.6125 55.397232)">Uso de IA (Microsoft)</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 407.4925 264.198 
+L 569.4925 264.198 
+L 569.4925 246.154535 
+L 407.4925 246.154535 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #ff365b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 407.4925 235.095638 
+L 569.4925 235.095638 
+L 569.4925 217.052173 
+L 407.4925 217.052173 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #ff365b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 407.4925 205.993276 
+L 569.4925 205.993276 
+L 569.4925 187.949811 
+L 407.4925 187.949811 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #ff365b"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 407.4925 176.890913 
+L 543.5725 176.890913 
+L 543.5725 158.847449 
+L 407.4925 158.847449 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #ff365b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 407.4925 147.788551 
+L 323.2525 147.788551 
+L 323.2525 129.745087 
+L 407.4925 129.745087 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #32313e"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 407.4925 118.686189 
+L 274.6525 118.686189 
+L 274.6525 100.642724 
+L 407.4925 100.642724 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #32313e"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 407.4925 89.583827 
+L 264.9325 89.583827 
+L 264.9325 71.540362 
+L 407.4925 71.540362 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #32313e"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 407.4925 60.481465 
+L 303.8125 60.481465 
+L 303.8125 42.438 
+L 407.4925 42.438 
+z
+" clip-path="url(#p815adf47c7)" style="fill: #32313e"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 407.4925 275.286 
+L 407.4925 31.35 
+" clip-path="url(#p815adf47c7)" style="fill: none; stroke: #32313e; stroke-linecap: square"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 206.6125 275.286 
+L 206.6125 31.35 
+" style="fill: none; stroke: #65646e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 206.6125 275.286 
+L 608.3725 275.286 
+" style="fill: none; stroke: #65646e; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="574.3525" y="257.426268" transform="rotate(-0 574.3525 257.426268)">1.º de 34</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="574.3525" y="228.323906" transform="rotate(-0 574.3525 228.323906)">1.º de 34</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="574.3525" y="199.221543" transform="rotate(-0 574.3525 199.221543)">1.º de 34</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: start" x="548.4325" y="170.119181" transform="rotate(-0 548.4325 170.119181)">4.º de 38</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="318.3925" y="141.016819" transform="rotate(-0 318.3925 141.016819)">29.º de 38</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="269.7925" y="111.914457" transform="rotate(-0 269.7925 111.914457)">31.º de 34</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="260.0725" y="82.812094" transform="rotate(-0 260.0725 82.812094)">32.º de 34</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 9px; font-family: 'Carlito'; text-anchor: end" x="298.9525" y="53.709732" transform="rotate(-0 298.9525 53.709732)">28.º de 34</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_13">
+     <path d="M 213.838492 19.275 
+L 234.838492 19.275 
+L 234.838492 11.925 
+L 213.838492 11.925 
+z
+" style="fill: #32313e; stroke: #32313e; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: start" x="243.238492" y="19.275" transform="rotate(-0 243.238492 19.275)">Cuántos la usan y con qué intensidad</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 421.697477 19.275 
+L 442.697477 19.275 
+L 442.697477 11.925 
+L 421.697477 11.925 
+z
+" style="fill: #ff365b; stroke: #ff365b; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10.5px; font-family: 'Carlito'; text-anchor: start" x="451.097477" y="19.275" transform="rotate(-0 451.097477 19.275)">Para qué la usan</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p815adf47c7">
+   <rect x="206.6125" y="31.35" width="401.76" height="243.936"/>
+  </clipPath>
+ </defs>
+</svg>
